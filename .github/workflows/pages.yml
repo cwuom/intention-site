@@ -1,0 +1,80 @@
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # 每小时一次，避开整点的排队高峰
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+          cache: pip
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - uses: actions/configure-pages@v6
+        id: pages
+      - run: pip install -r requirements.txt
+      # 某个来源取不到时，沿用线上那份快照里的对应部分
+      - name: Sync GitHub, blog and Telegram
+        run: python scripts/sync.py --previous "$SITE_URL/live.json"
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Build
+        run: python build.py
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+      - name: Test
+        run: |
+          node --test tests/*.test.cjs
+          python -m unittest discover -s tests
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+          include-hidden-files: true
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: deployment
+
+  # 公开仓库 60 天没有提交，GitHub 会停掉定时任务；每次运行时重新启用一次
+  keepalive:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/pages.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}

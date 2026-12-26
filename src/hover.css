@@ -1,0 +1,150 @@
+/* 悬停的样子。会动的部分由 hover.js 推，这里只写颜色和形状；触屏上整份不生效 */
+.tip{position:fixed;left:0;top:0;z-index:70;padding:5px 12px;border-radius:var(--r-s);background:var(--ink);color:var(--paper);font-size:.9rem;font-weight:600;line-height:1.5;font-variant-numeric:tabular-nums;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .18s}
+.tip.on{opacity:1}
+:root[data-theme="dark"] .tip{background:var(--on-blue);color:var(--blue)}
+
+@media (hover:hover){
+ /* 按钮：一个圆从指针进来的地方铺开 */
+ :is(.button,.ag-trip,.pb-run,.wk-run,.kn-run,.cc-verify,.fc-clean-run){position:relative;overflow:hidden;isolation:isolate}
+ :is(.button,.ag-trip,.pb-run,.wk-run,.kn-run,.cc-verify,.fc-clean-run)::before{content:"";position:absolute;z-index:-1;left:var(--mx,50%);top:var(--my,50%);width:250%;aspect-ratio:1;border-radius:50%;background:var(--fill,var(--ink));translate:-50% -50%;scale:0;transition:scale .5s var(--ease)}
+ :is(.button,.ag-trip,.pb-run,.wk-run,.kn-run,.cc-verify,.fc-clean-run):hover:not(:disabled)::before{scale:1}
+ .button svg use,.text-link svg use{transform-box:view-box;transform-origin:50% 50%}
+ .text-link:hover svg,.contact-row:hover svg{overflow:hidden}
+ :is(.text-link,.contact-row):hover svg use{animation:fly-up .5s var(--ease)}
+ .button:hover svg use[href="#i-down"]{animation:fly-down .5s var(--ease)}
+ .button:hover svg use[href="#i-up"]{animation:fly-up .5s var(--ease)}
+
+ /* 顶栏和分类的滑动线 */
+ .inked{position:relative}
+ .ink-line{position:absolute;left:0;top:-2px;width:1px;height:2px;background:currentColor;transform-origin:0 0;pointer-events:none;transition:translate .42s var(--ease),scale .42s var(--ease),opacity .2s}
+ .filters .ink-line{top:-3px;height:3px;background:var(--blue-text)}
+ .inked :is(a,button){border-color:transparent!important}
+ .filters button{transition:color .2s}
+ .filters button:hover{color:var(--blue-text)}
+ .tool svg{transition:rotate .5s var(--ease),scale .5s var(--ease)}
+ .theme-toggle:hover svg{rotate:40deg}
+ .command-trigger:hover svg{scale:1.18;rotate:-12deg}
+ .brand{transition:letter-spacing .5s var(--ease)}
+ .brand:hover{letter-spacing:.09em}
+
+ /* 标题：底色像荧光笔一样从左扫过去，折行时一行接一行 */
+ :is(.post h3 a,.article h3 a,.case h3 a,.plate h3 a){background:linear-gradient(var(--slab,var(--blue)),var(--slab,var(--blue))) no-repeat 0 50%/0 100%;transition:background-size .5s var(--ease),color .3s}
+ :is(.post,.article,.case):hover h3 a,.plate h3 a:hover{background-size:100% 100%;color:var(--slab-ink,var(--on-blue))}
+ .research{--slab:var(--accent);--slab-ink:var(--block)}
+ .plate{--slab:var(--fg);--slab-ink:var(--bg)}
+ .plate h3 a{margin:0 -.1em;padding:0 .1em;border-radius:.06em}
+ .case:hover .case-figure strong{color:var(--on-block)}
+
+ /* 大标题的字节，平时看不见 */
+ .split .ch{position:relative}
+ .split .ch::after{content:attr(data-hex);position:absolute;left:0;bottom:100%;font:500 .82rem/1 var(--font-mono);letter-spacing:0;white-space:nowrap;color:var(--blue-text);opacity:var(--v,0);pointer-events:none}
+ .hero.covered~.research .dc{pointer-events:auto}
+ .dc.raw .dc-hx{opacity:1!important;transform:none!important}
+ .dc.raw .dc-ch{opacity:0!important}
+ #byte-grid .to-hex{background:var(--accent);color:var(--block)}
+ #byte-grid .to-char{background:var(--accent);color:var(--block)}
+ #byte-grid .to-hex .byte-hx,#byte-grid .to-char .byte-ch{opacity:1!important;transform:none!important}
+ #byte-grid .to-hex .byte-ch,#byte-grid .to-char .byte-hx{opacity:0!important}
+
+ /* 在行与行之间滑动的底色 */
+ .glides{position:relative;isolation:isolate}
+ .glide{position:absolute;z-index:-1;inset:0 -14px;background:var(--blue);clip-path:inset(50%);opacity:0;pointer-events:none;transition:clip-path .36s var(--ease),opacity .2s}
+ .glide.on{opacity:1}
+ .glides :is(.worklog-list a,.contact-row,.channel){transition:color .2s}
+ .glides :is(.worklog-list a,.contact-row,.channel):hover{color:var(--on-blue)}
+ .glides :is(.worklog-list a,.contact-row,.channel) :is(strong,time,span){transition:color .2s}
+ .glides :is(.worklog-list a,.contact-row,.channel):hover strong{color:var(--on-blue)}
+ .glides :is(.worklog-list a,.contact-row,.channel):hover :is(time,span){color:var(--on-blue-2)}
+
+ /* 细节条：上面那根线走一遍 */
+ :is(.plate-points,.np-spec,.np-more,.hard)>div{position:relative}
+ :is(.plate-points,.np-spec,.np-more,.hard)>div::before{content:"";position:absolute;left:0;right:0;top:-2px;height:3px;background:var(--accent);scale:0 1;transform-origin:100% 50%;transition:scale .5s var(--ease)}
+ :is(.plate-points,.np-spec,.np-more,.hard)>div:hover::before{scale:1 1;transform-origin:0 50%}
+ .plate-points dt,.np-more dt,.np-spec dt{transition:color .25s}
+ :is(.plate-points,.np-more,.np-spec)>div:hover dt{color:var(--accent)}
+ .np-rail button:hover{color:var(--fg)}
+
+ /* 调用栈：指到哪一帧，底色从左漫过去，它上面所有调用者的连线都亮起来。文字不动 */
+ .layer{isolation:isolate}
+ .layer::after{content:"";position:absolute;z-index:-1;inset:0;border-radius:inherit;background:var(--ink);opacity:.1;scale:0 1;transform-origin:0 50%;transition:scale .55s var(--ease);pointer-events:none}
+ .layer.deep::after{background:var(--on-blue);opacity:.14}
+ .layer:has(summary:hover)::after{scale:1 1}
+ .layer-no{transition:opacity .25s}
+ .layer:has(~ .layer summary:hover) .layer-no,.layer:has(summary:hover) .layer-no{opacity:1}
+ .layer summary:hover .layer-toggle{rotate:90deg}
+ .layer-toggle{transition:rotate .45s var(--ease)}
+ .layer .tag-list li{transition:color .2s}
+ .layer:not(.deep) .tag-list li:hover{color:var(--blue-text)}
+
+ /* 路线图上的点 */
+ .rm-rider{position:absolute;left:-15px;top:-15px;width:30px;height:30px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 5px var(--paper),0 0 0 8px var(--blue);scale:0;pointer-events:none}
+ .rm-node h4{transition:color .25s}
+ .rm-node.near h4{color:var(--blue-text)}
+ .rm-end{transition:background-color .25s}
+ .rm-node.near .rm-end{background:var(--blue);color:var(--on-blue)}
+
+ /* 分数、泛音、频率响应 */
+ .rs-scores svg{cursor:crosshair}
+ .rs-scores path{transition:fill .2s}
+ .rs-scores path.hot{fill:var(--ink)}
+ .sd-patch path{fill:var(--on-blue)}
+ .contact-mail .mail-part>span{display:inline-block;transition:color .2s}
+ .contact-mail:hover .mail-address{color:inherit}
+ .mail-part>span.hot{color:var(--blue-text)}
+}
+.mail-part{white-space:nowrap}
+.sd-curve{touch-action:pan-y;cursor:crosshair}
+:is(.sd-cross,.sd-at){opacity:0;transition:opacity .15s;pointer-events:none}
+.reading :is(.sd-cross,.sd-at){opacity:1}
+.sd-cross{stroke:var(--fg);stroke-width:1.5}
+.sd-at{fill:var(--blue-text)}
+.sd-at-old{fill:var(--fg-2)}
+
+/* 演示里的悬停 */
+@media (hover:hover){
+ :is(.np-art,.np-clock,.dk-lanes){cursor:ew-resize}
+ .np-phones{perspective:1100px}
+ .dk-stage{perspective:1400px;cursor:zoom-in}
+ .la-line span{cursor:pointer}
+ .la-line:hover{opacity:1}
+ .vs-wave{cursor:pointer}
+ .vs-lane{transition:opacity .35s}
+ .vs.scrubbing .vs-lane{transition:opacity .35s}
+ .vs-wave[data-solo="voice"] .vs-back,.vs-wave[data-solo="back"] .vs-voice{opacity:.16}
+ .pb [data-f]{cursor:default}
+ .pb.linking .pb-bytes span:not(.hot){opacity:.3}
+ .pb-bytes span{transition:background-color .25s,color .25s,opacity .25s,translate .35s var(--ease)}
+ .pb .pb-bytes span.hot:not(.gone){translate:0 -6px}
+ .pb .pb-bytes span.hot:not(.new){background:var(--read);color:var(--block)}
+ .pb-box.hot{box-shadow:0 0 0 2px var(--read)}
+ .pb-seq.hot{box-shadow:0 0 0 2px var(--fg)}
+ .kn-layer{cursor:pointer}
+ .kn-slab{cursor:pointer}
+ .kn-slab:not(.active):hover .kn-top{stroke:var(--on-blue);stroke-width:3}
+ .ag-node rect{stroke:transparent;stroke-width:2;transition:fill .5s,stroke .2s}
+ .ag-node:hover rect{stroke:var(--on-block)}
+ .ag-en0:hover rect{stroke:var(--alert)}
+ .ag-en0:hover,.ag[data-rush] .ag-leak{opacity:1}
+ .ag[data-rush] .ag-leak{stroke:var(--alert)}
+ .kt.linking .kt-task.read :is(mark,dl div){transition:opacity .25s,background-size .3s var(--ease),transform .5s var(--ease)}
+ .kt.linking .kt-task.read :is(mark,dl div):not(.hot){opacity:.28}
+ .kt.linking mark.hot{background-size:100% 100%;background-image:linear-gradient(var(--blue-soft),var(--blue-soft))}
+ .fc-fan{cursor:grab;touch-action:none}
+ .mb-node rect{stroke:transparent;stroke-width:2;transition:fill .5s,stroke .2s}
+ .mb-node:hover rect{stroke:var(--on-block)}
+ .cg-svg{cursor:crosshair}
+ .cg-aim{fill:var(--blue-text);opacity:0;transition:opacity .15s}
+ .cg-lines path{stroke:var(--blue-text);stroke-width:1.5;stroke-dasharray:3 4;opacity:0;transition:opacity .15s}
+ .cg.aiming .cg-aim{opacity:.16}
+ .cg.aiming .cg-lines path{opacity:1}
+ .cg-labels text{transition:fill .15s}
+ .cg-labels text.hot{fill:var(--blue-text);font-weight:600}
+ .cc-card{perspective:900px}
+ .wk-items li{cursor:default;transition:opacity .25s,translate .35s var(--ease)}
+ .wk-items li.hot{translate:0 -8px;box-shadow:0 8px 0 var(--paper-3)}
+ .wk.linking .wk-items li:not(.hot)>*{opacity:.35}
+ .wk.linking .wk-host span:not(.hot){opacity:.35}
+ .wk.linking .wk-host path:not(.hot){opacity:.15}
+}
+@keyframes fly-up{0%{transform:none}45%{transform:translate(100%,-100%);opacity:1}46%{transform:translate(100%,-100%);opacity:0}47%{transform:translate(-100%,100%);opacity:0}48%{opacity:1}to{transform:none}}
+@keyframes fly-down{0%{transform:none}45%{transform:translateY(100%);opacity:1}46%{transform:translateY(100%);opacity:0}47%{transform:translateY(-100%);opacity:0}48%{opacity:1}to{transform:none}}

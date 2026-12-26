@@ -1,0 +1,20 @@
+<div class="cc" data-state="idle" data-pass="{{ccPass}}" data-fail="{{ccFail}}" data-prompt="{{ccPrompt}}">
+ <div class="cc-card">
+  <p class="cc-prompt">{{ccPrompt}}</p>
+  <div class="cc-stage">
+   <svg class="cc-svg" viewBox="0 0 300 230" aria-hidden="true">
+    <g class="cc-bonds"><path d="M40 140 95 108 150 140 205 108 260 140"/><path d="M95 108V58"/><path d="M150 140v53"/></g>
+    <text class="cc-label" x="95" y="48">Br</text>
+   </svg>
+   <button type="button" class="cc-atom" data-atom="1" style="left:13.33%;top:60.87%" aria-pressed="false" aria-label="{{ccAtom}} C1"></button>
+   <button type="button" class="cc-atom" data-atom="2" data-chiral style="left:31.67%;top:46.96%" aria-pressed="false" aria-label="{{ccAtom}} C2"></button>
+   <button type="button" class="cc-atom" data-atom="3" data-chiral style="left:50%;top:60.87%" aria-pressed="false" aria-label="{{ccAtom}} C3"></button>
+   <button type="button" class="cc-atom" data-atom="4" style="left:68.33%;top:46.96%" aria-pressed="false" aria-label="{{ccAtom}} C4"></button>
+   <button type="button" class="cc-atom" data-atom="5" style="left:86.67%;top:60.87%" aria-pressed="false" aria-label="{{ccAtom}} C5"></button>
+   <button type="button" class="cc-atom" data-atom="6" style="left:50%;top:83.91%" aria-pressed="false" aria-label="{{ccAtom}} C6"></button>
+   <span class="cc-cursor" aria-hidden="true"></span>
+  </div>
+  <div class="cc-foot"><span class="cc-name">{{ccName}}</span><button type="button" class="cc-verify">{{ccVerify}}</button></div>
+ </div>
+ <p class="cc-caption">{{ccHint}}</p>
+</div>

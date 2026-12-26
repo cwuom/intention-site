@@ -1,0 +1,21 @@
+<div class="ag" data-state="ok" data-ok="{{agOk}}" data-tripped="{{agTripped}}" data-recover="{{agRecover}}">
+ <div class="ag-head"><span class="ag-dot" aria-hidden="true"></span><span class="ag-label" aria-live="polite">{{agOk}}</span><span class="ag-count" aria-hidden="true"></span></div>
+ <svg class="ag-map" viewBox="0 0 440 270" role="img" aria-label="{{agChart}}">
+  <path class="ag-route" d="M68 140H165C178 140 174 95 186 95H264C290 95 320 70 354 70"/>
+  <path class="ag-wire ag-wire-a" d="M68 140H165C178 140 174 95 186 95H264"/>
+  <path class="ag-wire ag-tail" d="M264 95C290 95 320 70 354 70"/>
+  <path class="ag-wire ag-leak" d="M165 140C180 140 178 215 200 215H300"/>
+  <path class="ag-wire ag-dead" d="M312 215H354"/>
+  <g class="ag-packets"></g>
+  <circle class="ag-ping" r="7" cx="264" cy="95"/>
+  <rect class="ag-wall" x="300" y="28" width="12" height="222"/>
+  <text class="ag-wall-label" x="306" y="18">pf / WFP</text>
+  <g class="ag-block" transform="translate(306 215)"><circle r="11"/><path d="M-4-4 4 4M4-4-4 4"/></g>
+  <g class="ag-node" transform="translate(40 140)"><rect x="-28" y="-15" width="56" height="30"/><text y="4">App</text></g>
+  <g class="ag-node" transform="translate(130 140)"><rect x="-35" y="-15" width="70" height="30"/><text y="4">TUN</text><text class="ag-sub" y="32">198.18.0.2</text></g>
+  <g class="ag-node ag-core" transform="translate(225 95)"><rect x="-39" y="-15" width="78" height="30"/><text y="4">mihomo</text></g>
+  <g class="ag-node ag-egress" transform="translate(392 70)"><rect x="-38" y="-15" width="76" height="30"/><text y="4">egress</text><text class="ag-sub" y="32">{{agEgress}}</text></g>
+  <g class="ag-node ag-en0" transform="translate(392 215)"><rect x="-38" y="-15" width="76" height="30"/><text y="4">en0</text><text class="ag-sub" y="32">{{agDirect}}</text></g>
+ </svg>
+ <div class="ag-foot"><p>{{agCaption}}</p><button class="ag-trip" type="button">{{agTrip}}</button></div>
+</div>

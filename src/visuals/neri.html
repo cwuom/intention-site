@@ -1,0 +1,80 @@
+<div class="np">
+ <article class="np-home">
+  <div class="np-phones" role="img" aria-label="{{np.home.aria}}">
+   <img class="np-phone" src="assets/phone-day-{{shot}}.webp" width="380" height="846" alt="" loading="lazy" decoding="async">
+   <img class="np-phone" src="assets/phone-cat-{{shot}}.webp" width="380" height="846" alt="" loading="lazy" decoding="async">
+   <img class="np-phone" src="assets/phone-star-{{shot}}.webp" width="440" height="980" alt="" loading="lazy" decoding="async">
+  </div>
+  <p class="np-name">{{np.home.name}}</p>
+  <h4 class="hl">{{np.home.hard}}</h4>
+  <!-- NP_SPEC -->
+ </article>
+ <article class="np-card np-ios">
+  <div class="np-art np-fold" role="img" aria-label="{{np.ios.aria}}">
+   <p class="duo-says hl"><span>{{np.ios.closed}}</span><span class="on">{{np.ios.open}}</span><span>{{np.ios.half}}</span></p>
+   <div class="duo">
+    <div class="duo-book">
+     <span class="duo-base"><img src="assets/duo-open-{{shot}}.webp" width="880" height="627" alt="" loading="lazy" decoding="async"></span>
+     <span class="duo-flap"><span class="duo-back"><img src="assets/duo-open-{{shot}}.webp" width="880" height="627" alt="" loading="lazy" decoding="async"></span><img class="duo-front" src="assets/duo-closed-{{shot}}.webp" width="440" height="627" alt="" loading="lazy" decoding="async"></span>
+    </div>
+    <img class="duo-half" src="assets/duo-half-{{shot}}.webp" width="555" height="600" alt="" loading="lazy" decoding="async">
+   </div>
+  </div>
+  <p class="np-name">{{np.ios.name}}</p>
+  <h4 class="hl">{{np.ios.hard}}</h4>
+  <p class="np-how">{{np.ios.how}}</p>
+  <p class="np-num"><strong class="hl">{{np.ios.big}}</strong><span>{{np.ios.unit}}</span></p>
+  <!-- NP_IOS -->
+ </article>
+ <article class="np-usb">
+  <div class="np-clock" role="img" aria-label="{{np.usb.aria}}" data-free="{{np.usb.free}}" data-lock="{{np.usb.lock}}">
+   <p class="np-side"><span>{{np.usb.phone}}</span><span>{{np.usb.dac}}</span></p>
+   <!-- NP_TICKS -->
+   <p class="np-state"></p>
+  </div>
+  <p class="np-name">{{np.usb.name}}</p>
+  <h4 class="hl">{{np.usb.hard}}</h4>
+  <div class="np-two"><p>{{np.usb.why}}</p><p class="np-how">{{np.usb.how}}</p></div>
+  <!-- NP_USB -->
+ </article>
+ <div class="np-rest">
+  <article class="np-card">
+   <div class="np-art np-race" aria-hidden="true" data-sec="{{np.vocal.sec}}"><!-- NP_WAVE --><p data-rate="1" style="--off:92.54%"><span>{{np.vocal.play}}</span><i><!-- NP_RACE --></i><b></b></p><p data-rate="4.2" style="--off:68.66%"><span>CPU</span><i><!-- NP_RACE --></i><b></b></p><p data-rate="13.4"><span>NPU</span><i><!-- NP_RACE --></i><b></b></p></div>
+   <p class="np-name">{{np.vocal.name}}</p>
+   <h4 class="hl">{{np.vocal.hard}}</h4>
+   <p class="np-how">{{np.vocal.how}}</p>
+   <p class="np-num"><strong class="hl">{{np.vocal.big}}</strong><span>{{np.vocal.unit}}</span></p>
+   <!-- NP_VOCAL -->
+  </article>
+  <article class="np-card">
+   <div class="np-art np-merge" aria-hidden="true"><p><b>A</b><i>a1</i><i>a2</i><i class="new">a3</i></p><p><b>B</b><i>a1</i><i class="gone">a2</i><i class="new">b1</i></p><p><b>=</b><i>a1</i><i class="new">a3</i><i class="new">b1</i></p></div>
+   <p class="np-name">{{np.sync.name}}</p>
+   <h4 class="hl">{{np.sync.hard}}</h4>
+   <p class="np-how">{{np.sync.how}}</p>
+   <p class="np-num"><strong class="hl">{{np.sync.big}}</strong><span>{{np.sync.unit}}</span></p>
+   <!-- NP_SYNC -->
+  </article>
+  <article class="np-card">
+   <div class="np-art np-box" aria-hidden="true">
+    <div class="np-cell"><b>{{np.mods.script}}</b><span>{{np.mods.a}}</span><span>{{np.mods.b}}</span><span>{{np.mods.c}}</span><s>Cookie</s></div>
+    <p class="np-pipe"><i></i></p>
+    <p class="np-host"><b>{{np.mods.host}}</b><span>{{np.mods.check}}</span></p>
+    <p class="np-pipe np-out"><i></i></p>
+    <div class="np-screen"><img src="assets/mod-lantern-{{shot}}.webp" width="560" height="1247" alt="" loading="lazy" decoding="async"><img src="assets/mod-stars-{{shot}}.webp" width="560" height="1247" alt="" loading="lazy" decoding="async"><img src="assets/mod-aurora-{{shot}}.webp" width="560" height="1247" alt="" loading="lazy" decoding="async"></div>
+   </div>
+   <p class="np-name">{{np.mods.name}}</p>
+   <h4 class="hl">{{np.mods.hard}}</h4>
+   <p class="np-how">{{np.mods.how}}</p>
+   <p class="np-num"><strong class="hl">{{np.mods.big}}</strong><span>{{np.mods.unit}}</span></p>
+   <!-- NP_MODS -->
+  </article>
+  <article class="np-card">
+   <div class="np-art np-move" aria-hidden="true"><div class="np-track"><!-- NP_FIELD --><em>SIGKILL</em></div><p class="np-count" data-text="{{np.saf.count}}"></p></div>
+   <p class="np-name">{{np.saf.name}}</p>
+   <h4 class="hl">{{np.saf.hard}}</h4>
+   <p class="np-how">{{np.saf.how}}</p>
+   <p class="np-num"><strong class="hl">{{np.saf.big}}</strong><span>{{np.saf.unit}}</span></p>
+   <!-- NP_SAF -->
+  </article>
+ </div>
+</div>

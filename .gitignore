@@ -1,0 +1,42 @@
+# 本地配置
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 构建产物和运行缓存
+/_site/
+/index.html
+/en.html
+/dist/
+/.cache/
+/.runtime/
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# 测试输出
+/output/
+/tests/output/
+/coverage/
+*.log
+
+# 本地资料和交付记录
+/.claude/
+/docs/
+/MANIFEST.json
+/.review-repos/
+/scripts/clone-projects.sh
+
+# 编辑器和系统文件
+.DS_Store
+._*
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

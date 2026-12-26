@@ -1,0 +1,15 @@
+<div class="cg" data-step="2">
+ <svg class="cg-svg" viewBox="0 0 300 250" role="img" aria-label="{{cgAria}}">
+  <g class="cg-grid"><path d="M50 0v250M100 0v250M150 0v250M200 0v250M250 0v250M0 50h300M0 100h300M0 150h300M0 200h300"/></g>
+  <g class="cg-labels"><text x="25" y="246">A</text><text x="75" y="246">B</text><text x="125" y="246">C</text><text x="175" y="246">D</text><text x="225" y="246">E</text><text x="275" y="246">F</text><text x="4" y="29">1</text><text x="4" y="79">2</text><text x="4" y="129">3</text><text x="4" y="179">4</text></g>
+  <rect class="cg-cell" data-cell="1" x="100" y="100" width="50" height="50"/>
+  <rect class="cg-cell" data-cell="2" x="150" y="150" width="50" height="50"/>
+  <line class="cg-scan" x1="0" y1="0" x2="0" y2="250"/>
+  <g class="cg-bonds"><path d="M65 160 120 128 175 160 230 128"/><path d="M120 128V74"/><path d="M175 160v50"/></g>
+  <g class="cg-atoms"><text x="120" y="64">Br</text><text x="175" y="232">Cl</text></g>
+  <circle class="cg-ring" data-cell="1" cx="120" cy="128" r="11"/>
+  <circle class="cg-ring" data-cell="2" cx="175" cy="160" r="11"/>
+ </svg>
+ <div class="cg-readout"><p class="cg-name">{{cgName}}</p><p><span>{{cgAnswer}}</span><strong class="cg-answer"><span data-cell="1">C3</span> <span data-cell="2">D4</span></strong></p><code>.mol → grid</code></div>
+ <p class="cg-caption">{{cgCaption}}</p>
+</div>

@@ -1,0 +1,102 @@
+<div class="fc" data-tab="fan" data-done="{{fcCleanDone}}" data-run="{{fcCleanRun}}">
+ <div class="fc-tabs" role="tablist" aria-label="{{fcTabsAria}}">
+  <button type="button" role="tab" data-tab="fan" aria-selected="true">{{fcTabFan}}</button>
+  <button type="button" role="tab" data-tab="proc" aria-selected="false">{{fcTabProc}}</button>
+  <button type="button" role="tab" data-tab="clean" aria-selected="false">{{fcTabClean}}</button>
+  <button type="button" role="tab" data-tab="finder" aria-selected="false">{{fcTabFinder}}</button>
+  <i class="fc-tab-ink" aria-hidden="true"></i>
+ </div>
+ <div class="fc-panes">
+  <section class="fc-pane on" data-pane="fan" role="tabpanel" aria-label="{{fcTabFan}}">
+   <div class="fc-stage">
+    <svg class="fc-fan" viewBox="-100 -100 200 200" aria-hidden="true"><circle class="fc-ring" r="96"/><circle class="fc-ring fc-ring-inner" r="82"/><g class="fc-blades"><path d="M0-14C18-40 46-62 70-58 52-36 30-20 6-12Z"/><path d="M0-14C18-40 46-62 70-58 52-36 30-20 6-12Z" transform="rotate(40)"/><path d="M0-14C18-40 46-62 70-58 52-36 30-20 6-12Z" transform="rotate(80)"/><path d="M0-14C18-40 46-62 70-58 52-36 30-20 6-12Z" transform="rotate(120)"/><path d="M0-14C18-40 46-62 70-58 52-36 30-20 6-12Z" transform="rotate(160)"/><path d="M0-14C18-40 46-62 70-58 52-36 30-20 6-12Z" transform="rotate(200)"/><path d="M0-14C18-40 46-62 70-58 52-36 30-20 6-12Z" transform="rotate(240)"/><path d="M0-14C18-40 46-62 70-58 52-36 30-20 6-12Z" transform="rotate(280)"/><path d="M0-14C18-40 46-62 70-58 52-36 30-20 6-12Z" transform="rotate(320)"/><circle r="16"/></g></svg>
+    <div class="fc-readout"><strong class="fc-rpm">≤ 2830</strong><span class="fc-unit">RPM</span><p class="fc-desc" aria-live="polite">{{fcLibraryD}}</p><code>steward set <span class="fc-cmd">library</span></code></div>
+   </div>
+   <div class="fc-meter" aria-hidden="true"><i></i><b></b></div>
+   <div class="fc-profiles" role="group" aria-label="{{fcAria}}">
+    <button type="button" data-profile="system" data-rpm="auto" data-level="0.05" data-desc="{{fcSystemD}}" aria-pressed="false">{{fcSystem}}</button>
+    <button type="button" data-profile="library" data-rpm="≤ 2830" data-level="0.12" data-desc="{{fcLibraryD}}" aria-pressed="true">{{fcLibrary}}</button>
+    <button type="button" data-profile="quiet" data-rpm="≤ 3600" data-level="0.30" data-desc="{{fcQuietD}}" aria-pressed="false">{{fcQuiet}}</button>
+    <button type="button" data-profile="balanced" data-rpm="{{fcCurve}}" data-level="0.5" data-desc="{{fcBalancedD}}" aria-pressed="false">{{fcBalanced}}</button>
+    <button type="button" data-profile="performance" data-rpm="{{fcCurve}}" data-level="0.72" data-desc="{{fcPerformanceD}}" aria-pressed="false">{{fcPerformance}}</button>
+    <button type="button" data-profile="max" data-rpm="6574" data-level="1" data-desc="{{fcMaxD}}" aria-pressed="false">{{fcMax}}</button>
+   </div>
+  </section>
+  <section class="fc-pane" data-pane="proc" role="tabpanel" aria-label="{{fcTabProc}}" data-step="0">
+   <p class="fc-pane-head">{{fcProcHead}}</p>
+   <ul class="fc-procs">
+    <li class="fc-proc fc-leak">
+     <span class="fc-proc-name">{{fcProcLeakName}}</span>
+     <svg class="fc-spark" viewBox="0 0 120 32" preserveAspectRatio="none" aria-hidden="true"><path class="fc-spark-area" d="M0 32V27L120 27V32Z"/><path class="fc-spark-line" d="M0 27L120 27"/></svg>
+     <strong class="fc-proc-value"><span class="fc-leak-gb">0.6</span> GB</strong>
+     <span class="fc-flag"><b>{{fcLeakTitle}}</b>{{fcLeakDetail}}</span>
+    </li>
+    <li class="fc-proc fc-cpu">
+     <span class="fc-proc-name">{{fcProcCpuName}}</span>
+     <span class="fc-bar" aria-hidden="true"><i></i></span>
+     <strong class="fc-proc-value"><span class="fc-cpu-pct">92</span>%</strong>
+     <span class="fc-flag"><b>{{fcCpuTitle}}</b>{{fcCpuDetail}}</span>
+    </li>
+    <li class="fc-proc fc-orphan">
+     <span class="fc-proc-name">{{fcProcOrphanName}}</span>
+     <span class="fc-bar" aria-hidden="true"><i></i></span>
+     <strong class="fc-proc-value">340 MB</strong>
+     <span class="fc-flag"><b>{{fcOrphanTitle}}</b>{{fcOrphanDetail}}</span>
+    </li>
+    <li class="fc-proc fc-ok">
+     <span class="fc-proc-name">{{fcProcOkName}}</span>
+     <span class="fc-bar" aria-hidden="true"><i></i></span>
+     <strong class="fc-proc-value">210 MB</strong>
+    </li>
+   </ul>
+   <p class="fc-note">{{fcProcNote}}</p>
+  </section>
+  <section class="fc-pane" data-pane="clean" role="tabpanel" aria-label="{{fcTabClean}}" data-step="0">
+   <div class="fc-clean">
+    <div class="fc-windows" aria-hidden="true">
+     <span class="fc-win" style="--w:0"><i></i><b>{{fcWin1}}</b></span>
+     <span class="fc-win" style="--w:1"><i></i><b>{{fcWin2}}</b></span>
+     <span class="fc-win" style="--w:2"><i></i><b>{{fcWin3}}</b></span>
+     <span class="fc-win" style="--w:3"><i></i><b>{{fcWin4}}</b></span>
+     <span class="fc-cleared">{{fcClosedWins}}</span>
+    </div>
+    <ul class="fc-checks">
+     <li><i class="fc-tick" aria-hidden="true"></i><span>{{fcCleanFinder}}<small>{{fcCleanFinderD}}</small></span></li>
+     <li><i class="fc-tick" aria-hidden="true"></i><span>{{fcCleanApps}}<small>{{fcCleanAppsD}}</small></span></li>
+     <li><i class="fc-tick" aria-hidden="true"></i><span>{{fcCleanOrphans}}<small>{{fcCleanOrphansD}}</small></span></li>
+    </ul>
+   </div>
+   <div class="fc-clean-foot"><span class="fc-memline">{{fcMemUsed}} <strong><span class="fc-mem">21.4</span> GB</strong></span><button class="fc-clean-run" type="button">{{fcCleanRun}}</button></div>
+  </section>
+  <section class="fc-pane" data-pane="finder" role="tabpanel" aria-label="{{fcTabFinder}}" data-scene="img" data-step="0" data-made="">
+   <div class="fc-fw" aria-hidden="true">
+    <div class="fc-fw-bar"><b>{{fcFwTitle}}</b></div>
+    <div class="fc-fw-body">
+     <span class="fc-file fc-f-img"><i></i><b>cover.heic</b></span>
+     <span class="fc-file fc-f-zip"><i></i><b>{{fcFileZip}}</b></span>
+     <span class="fc-file fc-f-dir"><i></i><b>src</b></span>
+     <span class="fc-file fc-f-webp"><i></i><b>cover.webp</b></span>
+     <span class="fc-file fc-f-doc"><i></i><b>{{fcFileDoc}}</b></span>
+    </div>
+    <div class="fc-ctx" data-for="img">
+     <span>{{fcMOpen}}</span><span class="fc-hot">{{fcMConvert}}</span><span>{{fcMMore}}</span><span>{{fcMMove}}</span>
+     <div class="fc-sub"><span>JPEG</span><span>PNG</span><span>HEIC</span><span class="fc-pick">WebP</span><span>ICNS</span><span>AppIcon</span></div>
+    </div>
+    <div class="fc-ctx" data-for="bg">
+     <span class="fc-hot">{{fcMNew}}</span><span>{{fcMOpen}}</span><span>{{fcMMore}}</span>
+     <div class="fc-sub"><span>Markdown</span><span class="fc-pick">{{fcMWord}}</span><span>{{fcMExcel}}</span><span>Python</span></div>
+    </div>
+    <i class="fc-cursor"></i>
+    <span class="fc-hud" data-for="img">{{fcHudWebp}}</span>
+    <span class="fc-hud" data-for="bg">{{fcHudDoc}}</span>
+   </div>
+   <ul class="fc-fg">
+    <li><b>{{fcFgNew}}</b><small>{{fcFgNewD}}</small></li>
+    <li><b>{{fcFgOpen}}</b><small>{{fcFgOpenD}}</small></li>
+    <li><b>{{fcFgImg}}</b><small>{{fcFgImgD}}</small></li>
+    <li><b>{{fcFgTools}}</b><small>{{fcFgToolsD}}</small></li>
+   </ul>
+   <p class="fc-note">{{fcFinderNote}}</p>
+  </section>
+ </div>
+</div>

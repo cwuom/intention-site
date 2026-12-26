@@ -1,0 +1,10 @@
+<div class="vs" data-mode="mix">
+ <div class="vs-wave" role="img" aria-label="{{vsWave}}">
+  <svg class="vs-lane vs-voice" viewBox="0 0 640 120" preserveAspectRatio="none" aria-hidden="true"><!-- VS_VOICE --></svg>
+  <svg class="vs-lane vs-back" viewBox="0 0 640 120" preserveAspectRatio="none" aria-hidden="true"><!-- VS_BACK --></svg>
+  <span class="vs-name vs-name-voice" aria-hidden="true">{{vsVoiceLabel}}</span><span class="vs-name vs-name-back" aria-hidden="true">{{vsBackLabel}}</span>
+ </div>
+ <div class="vs-modes" role="group" aria-label="{{vsAria}}"><button type="button" data-mode="mix" aria-pressed="true">{{vsMix}}</button><button type="button" data-mode="back" aria-pressed="false">{{vsBack}}</button><button type="button" data-mode="voice" aria-pressed="false">{{vsVoice}}</button></div>
+ <p class="vs-caption">{{vsCaption}}</p>
+ <dl class="vs-speed"><div class="vs-npu"><dt>NPU</dt><dd><i></i><b class="hl">13.4×</b><small>0.21 J/s</small></dd></div><div class="vs-cpu"><dt>{{vsCpu}}</dt><dd><i></i><b class="hl">4.2×</b><small>0.51 J/s</small></dd></div></dl>
+</div>

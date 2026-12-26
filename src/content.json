@@ -1,0 +1,3870 @@
+{
+ "locales": {
+  "zh": {
+   "skip": "跳到主要内容",
+   "home": "INTENTION 首页",
+   "nav": "主导航",
+   "work": "作品",
+   "research": "逆向",
+   "blog": "近来",
+   "about": "关于",
+   "stackNav": "调用栈",
+   "contactNav": "联系",
+   "quick": "快捷导航",
+   "quickOpen": "打开快捷导航",
+   "themeDark": "切换到深色主题",
+   "themeLight": "切换到浅色主题",
+   "pause": "暂停动效",
+   "resume": "恢复动效",
+   "langLabel": "Switch to English",
+   "filters": "按项目类型筛选",
+   "all": "全部",
+   "android": "Android",
+   "systems": "系统底层",
+   "desktop": "桌面端",
+   "early": "早期项目",
+   "xposed": "Xposed",
+   "allRepos": "全部仓库",
+   "detailClose": "关闭项目详情",
+   "detailLink": "查看 GitHub 仓库",
+   "projectRead": "项目详情",
+   "topicsLabel": "主题标签",
+   "sourceReading": "源码阅读入口",
+   "galleryOpen": "查看桌面端截图",
+   "galleryClose": "关闭截图",
+   "playingAlt": "NeriPlayer 桌面端播放页，打开了卡拉 OK 面板：人声 0%，伴奏 100%，旁边是逐字点亮的大字歌词",
+   "avatarAlt": "INTENTION 的 GitHub 头像",
+   "profileLabel": "访问 cwuom 的 GitHub 主页",
+   "researchArea1": "Native 与运行时",
+   "researchArea1D": "用 IDA、Frida 和硬件断点分析 ARM64 程序，通常从结果写回的位置往回追。",
+   "researchArea2": "协议与数据流",
+   "researchArea2D": "登录流程、密钥协商和凭证结构。数据格式靠不住的时候，就直接在字节流里找特征。",
+   "researchArea3": "Kernel 与系统边界",
+   "researchArea3D": "写过 Windows WDM / WSK 驱动，排查过 Android USB 相关的内核崩溃，目前在学习 VT-x 和 VM-exit。",
+   "byteAria": "28 字节 ASCII 观察器",
+   "byteWord": "字节",
+   "blogAll": "全部文章",
+   "aboutLead": "我是 <strong>INTENTION</strong>，也叫 <strong>kano</strong>。<br>写客户端，做逆向和安全，也负责决定东西怎么做。",
+   "aboutP1": "做一个大功能之前，我会先把限制写下来：安装包能不能变大，许可证合不合，旧版本读到新数据会怎样。然后挑最可能走不通的地方先试，试完再定整条路怎么走。",
+   "aboutP2": "项目大了以后，花在结构上的时间更多。NeriPlayer 由主应用和 16 个自有模块组成，模块依赖、函数长度和可维护性都有上限，超了 CI 不让合并。架构文档和研究记录也放在仓库里，中英文各一份。",
+   "aboutP4": "项目和研究记录都是公开的。项目的问题请提 Issue，闲聊可以在 Telegram 找我。",
+   "copy": "复制 GitHub 地址",
+   "copied": "已复制",
+   "copyFail": "github.com/cwuom",
+   "backTop": "回到顶部",
+   "cmdPlaceholder": "搜索作品、文章、技术栈……",
+   "cmdAria": "搜索快捷操作",
+   "cmdEmpty": "没有匹配项。",
+   "cmdKeys": "↑ ↓ 选择 · Enter 确认",
+   "cmdClose": "关闭快捷导航",
+   "cmdTheme": "切换明暗主题",
+   "cmdMotion": "暂停 / 恢复动效",
+   "cmdLang": "切换到英文",
+   "cmdGo": "页面内跳转",
+   "statsTitle": "GitHub 和频道的数字",
+   "subchannelTitle": "项目更新频道",
+   "contactEmail": "邮箱，优先",
+   "contactTelegram": "Telegram，优先",
+   "contactChannel": "我的频道",
+   "contactDirectNote": "私聊受限？",
+   "contactDirect": "通过频道留言联系我",
+   "contactBusiness": "商业合作",
+   "contactQuote": "请先报价。",
+   "contactQuoteBody": "请同时附上具体需求、交付范围与时间安排，以便评估是否合适。",
+   "contactBoundary": "非商业合作，不交换大陆联系方式。",
+   "contactBoundaryTitle": "联系边界",
+   "contactResources": "代码与研究记录",
+   "p.neri.status": "持续迭代",
+   "p.neri.tagline": "Android 和 iPhone 上的音乐播放器",
+   "p.neri.summary": "本地歌曲、几个在线平台和自己架的音乐服务器，都排进同一个队列。歌词逐字点亮，人声在手机上实时去掉，家里几台设备对好时间一起出声。歌单和统计只写进用户自己的 GitHub 或 WebDAV。",
+   "p.neri.description": "Android 版用 Kotlin、Jetpack Compose 和 Media3 写成，由主应用和 16 个自有模块组成。iPhone 版还是预览，界面用 SwiftUI，同步、模组和一起听直接编译安卓的源码。安装包约 23 MB，去人声和逐字歌词要用的模型按需下载。",
+   "p.neri.features": [
+    [
+     "多源曲库",
+     "本地歌曲、平台 A、平台 B、平台 C 和 Navidrome / OpenSubsonic 服务器共用一套队列。服务器上的歌单能直接改，电台能听，喜欢的歌能互相同步。"
+    ],
+    [
+     "同步",
+     "歌单、收藏、播放历史和统计存进用户自己的 GitHub 仓库或 WebDAV。归档格式是第五版，基线加补丁，播放一首歌只上传不到 1 KB。"
+    ],
+    [
+     "歌词",
+     "支持 LRC、YRC、TTML、翻译和音译，可以调整偏移、点击跳转。普通歌词能在手机上对齐成逐字歌词。"
+    ],
+    [
+     "去人声",
+     "伴奏和人声实时分离，音量可以分别调。支持的骁龙手机跑在 NPU 上，其他手机用 CPU。"
+    ],
+    [
+     "USB 独占和音效",
+     "自己写的 USB 音频输出绕过系统混音，直接把声音交给外接解码器。另有均衡器、响度、声道平衡和淡入淡出。"
+    ],
+    [
+     "模组",
+     "JavaScript 模组可以接入一个新平台、加页面、换首页、处理声音、改歌词。脚本跑在没有任何系统权限的隔离进程里，没装模组就不会多出进程。"
+    ],
+    [
+     "iPhone 和 iPad",
+     "需要 iOS 18，折叠屏的合上、展开、半折各有一套布局。播放、逐字歌词、去人声、一起听、同步和模组都有。"
+    ],
+    [
+     "一起听",
+     "房间状态放在 Durable Objects，客户端处理时钟偏移、进度漂移和断线重连。"
+    ],
+    [
+     "结构和诊断",
+     "模块依赖和可维护性有预算，由 CI 检查。应用内记录崩溃、ANR 和日志，出问题时可以进安全模式。"
+    ]
+   ],
+   "p.neri.note": "Android 9 以上可用，界面有 15 种语言。iPhone 版还没有充分测试，目前只在模拟器里试过。在线音源需要对应平台的账号，音乐服务器还在预览。",
+   "p.knhv.status": "研究进行中",
+   "p.knhv.tagline": "Windows x64 / Intel VT-x 研究驱动",
+   "p.knhv.summary": "在已经启动的 Windows 上打开 Intel VT-x，观察处理器怎么进出虚拟机。",
+   "p.knhv.description": "KanoHypervisor 专注于 Windows x64 下的 Intel VT-x late-launch 虚拟化研究，涵盖处理器状态切换、VM-exit 分发、多核退出流程，以及嵌套 VMX、EPT 与时钟的软件契约模型。",
+   "p.knhv.features": [
+    [
+     "动态启动与多核退出",
+     "在已运行的 Windows x64 内核中执行 VT-x late-launch，管理各逻辑核心的 VMX 生命周期、宿主与客户机状态保存以及安全退出流程。"
+    ],
+    [
+     "VM-exit 与软件契约模型",
+     "拦截并分发 CPUID、MSR 等敏感指令引发的 VM-exit，围绕 VMCS 配置、EPT 内存映射、时钟与嵌套 VMX 建立可验证的软件契约模型。"
+    ],
+    [
+     "分层验证与实机调试",
+     "将主机侧逻辑测试、软件契约验证与隔离目标机上的双机联调分开组织，让底层指令行为与状态转换都有据可查。"
+    ]
+   ],
+   "p.knhv.note": "处于研究与 bring-up 阶段，需在开启虚拟化支持的隔离测试机与测试签名环境下加载验证。",
+   "p.ono.status": "开源项目",
+   "p.ono.tagline": "某 NT 架构客户端的 Xposed 扩展",
+   "p.ono.summary": "功能做在通信协议上：服务器推来的消息，赶在客户端处理之前拆开、改好、再装回去。",
+   "p.ono.description": "某 NT 架构客户端的 Xposed 扩展。大部分功能不碰界面，直接读写客户端收发的 Protobuf 报文：收到的推送、发出的请求、服务器的回包都能拦下来看，需要时改完再放行。",
+   "p.ono.features": [
+    [
+     "在客户端之前动手",
+     "拦在客户端内核接收推送的入口。撤回通知到了以后，先记下是谁撤回了哪一条，再把里面的消息序号改成 1，重新编码后放行。客户端照常处理，原来那条消息还在。"
+    ],
+    [
+     "两条通道都要管",
+     "撤回有两种来路：单独一条推送，或者夹在同步包里一批一起到。前一种改序号，后一种把那一批清空再放行。群撤回的 Protobuf 前面还多 7 个字节，要先切下来，改完再拼回去。"
+    ],
+    [
+     "不认识的字段不丢",
+     "解密群消息时按未知字段集拆包，只换正文那一段，其余元素逐个搬到新报文里。"
+    ],
+    [
+     "没有定义也能读",
+     "自己写了一个通用解析器，不需要 .proto：先把字节当子消息拆，失败再当 UTF-8 文本，还不行就以十六进制保留，最后转成 JSON 方便对照。"
+    ],
+    [
+     "宿主更新后再找一遍",
+     "被混淆的方法用 DexKit 按特征查找，结果按宿主版本缓存，版本变了就重新找。"
+    ]
+   ],
+   "p.ono.note": "需在兼容的 Xposed 框架环境中激活运行，具体功能表现视某 NT 架构客户端版本而定。",
+   "p.desktop.status": "持续迭代",
+   "p.desktop.tagline": "Windows、macOS 和 Linux 上的 NeriPlayer",
+   "p.desktop.summary": "界面用 Vue 3，声音用 Rust，一起装进 Tauri 2。大字歌词逐字点亮，也能浮在别的窗口上面。和手机共用一份歌单，能进同一个房间一起听。",
+   "p.desktop.description": "NeriPlayer 的电脑版，用 Tauri 2、Vue 3 和 Rust 写成。它分成两个进程：网页只管界面，平台请求、文件和播放全交给 Rust。在线平台、本地曲库、自己的音乐服务器、逐字歌词、卡拉 OK、一起听和同步都有，安装包大约 45 到 57 MB。",
+   "p.desktop.features": [
+    [
+     "声音不经过网页",
+     "常见格式用 Symphonia 解码，解不了的交给 FFmpeg，经过 C++ 写的 DSP，再由 cpal 输出。播放线程的优先级单独提高，插拔耳机会接到新设备上继续放。"
+    ],
+    [
+     "音效和独占",
+     "29 个预设、10 段均衡器，可以导入 AutoEQ 的耳机校正，耳机和音箱各记一套。Windows 上可以独占声卡。"
+    ],
+    [
+     "自己的服务器",
+     "接上 Navidrome 或兼容 OpenSubsonic 的服务器，就能按专辑、歌曲、歌手翻看，播放和下载用的都是原文件。"
+    ],
+    [
+     "和手机互通",
+     "去人声和逐字对齐的模型、C++ 与安卓版相同，歌曲的情绪跟着收听统计一起同步。同步文件的字段和安卓逐个对齐，遇到不认识的字段就停止同步，不会在写回时弄丢数据。"
+    ],
+    [
+     "出错有退路",
+     "显卡驱动有问题时换兼容渲染重启，网页组件意外退出后重新加载，更新中途断电，下次启动先恢复到能用的版本。"
+    ],
+    [
+     "三个系统的差别",
+     "每一处差别只写在一个模块里，优先直接调用系统接口。四个目标平台都在 CI 里编译。"
+    ],
+    [
+     "工程检查",
+     "crate 的依赖方向登记成白名单。命令的定义、注册和前端调用必须对得上，函数的 CRAP 值超过 9 就不通过。"
+    ]
+   ],
+   "p.desktop.note": "免费开源，GPL-3.0。安装包没有付费签名，第一次打开要手动放行。Linux 上的动态背景在切换时会闪烁，默认关闭；对闪烁敏感的人请不要打开。",
+   "p.wekit.status": "已归档",
+   "p.wekit.tagline": "某国民软件的 Xposed 模块框架",
+   "p.wekit.summary": "重点在架构。重复的活都收进框架，写一个新功能只需要写它自己的那几行。",
+   "p.wekit.description": "某国民软件的 Xposed 模块框架。加载、登记、查找、缓存、开关和出错隔离由框架统一做，功能只描述自己要找的方法和要做的事。仓库已经归档，代码留着供参考。",
+   "p.wekit.features": [
+    [
+     "功能只写自己的事",
+     "每个功能是一个类：标上注解，写清要找的方法有什么特征，再写找到以后做什么。阻止撤回的整个文件只有 33 行。"
+    ],
+    [
+     "编译时登记",
+     "编译时扫描注解，生成一份完整的功能清单。设置页按注解里的路径分组列出开关，加新功能不用改清单，也不用改设置页。"
+    ],
+    [
+     "缓存精确到每个功能",
+     "查找结果按功能分开存。宿主升级就全部作废；只是模块自己更新时，对比编译期算好的哈希，只重找查找代码变过的功能。"
+    ],
+    [
+     "出错不扩散",
+     "加载和每一次回调都由基类接住异常，记到对应的功能名下。缓存坏了或者方法找不到，只跳过这一个，其余照常加载。"
+    ],
+    [
+     "加载层单独一层",
+     "旧版 Xposed 和 LSPosed 的新接口各写一个适配，之后汇到同一个入口，上面的代码不用知道自己跑在哪一种环境里。"
+    ]
+   ],
+   "p.wekit.note": "仓库已归档，GPL-3.0，框架代码留着供参考。离线运行，不做热更新。",
+   "p.chiralgrid.status": "早期作品",
+   "p.chiralgrid.tagline": "分子结构与手性碳可视化",
+   "p.chiralgrid.summary": "读取 .mol 分子文件，画出结构和坐标网格，用来练习找手性碳。",
+   "p.chiralgrid.description": "使用 Python 编写的化学结构可视化与交互练习工具。读取标准 .mol 分子文件，解析原子坐标与共价键连接，通过 Pillow 渲染带网格的分子图像，并在 Tkinter 界面中核对玩家输入的手性碳网格编号。",
+   "p.chiralgrid.features": [
+    [
+     ".mol 结构解析与渲染",
+     "直接读取 .mol 格式中的原子三维坐标与键表信息，使用 Pillow 将复杂的有机分子平面结构清晰绘制在画布上。"
+    ],
+    [
+     "网格映射与手性碳核对",
+     "在分子图像上叠加编号网格，自动计算手性碳原子落入的网格区域，支持用户输入编号并即时检验作答结果。"
+    ],
+    [
+     "画面与导出参数调节",
+     "提供原子字号、化学键线宽、网格密度及输出分辨率等调节选项，方便生成不同难度的练习图卡。"
+    ]
+   ],
+   "p.chiralgrid.note": "早期桌面实验作品，依赖 Python 3、Tkinter 与 Pillow 运行。",
+   "p.chiralcaptcha.status": "早期作品",
+   "p.chiralcaptcha.tagline": "Android 分子结构验证码演示",
+   "p.chiralcaptcha.summary": "把找手性碳做成验证码：在分子图上点对了才能通过。",
+   "p.chiralcaptcha.description": "运行在 Android 上的图形与交互实验项目。读取内置的 .mol 分子结构数据，在 Canvas 上动态缩放绘制包含手性碳的有机分子，通过直接点选原子并比对手性碳集合来完成验证演示。",
+   "p.chiralcaptcha.features": [
+    [
+     "移动端分子图形绘制",
+     "将 .mol 分子文件解析逻辑迁移至 Android 端，根据屏幕尺寸动态缩放键长与原子布局，在 Canvas 上绘制分子结构验证题面。"
+    ],
+    [
+     "原子点选与集合校验",
+     "点击画布定位最近原子并记录选中 ID 集合，触发检查时直接与目标手性碳集合比对，完成从结构绘制到答案判定的交互闭环。"
+    ]
+   ],
+   "p.chiralcaptcha.note": "早期 Android 图形与交互概念演示项目。",
+   "stack.kernel.label": "驱动与内存",
+   "stack.kernel.body": "写过一个 Windows 驱动 MemoryAccessWDM：用 WSK 管理 TCP 会话，用 IRP 完成例程处理异步 I/O，实现了进程枚举、地址校验、跨进程读写和 PEB/LDR 模块遍历。",
+   "stack.kernel.note": "过程中比较注意对象引用计数、异常路径的清理和卸载时的资源释放。",
+   "stack.reverse.label": "二进制与运行时",
+   "stack.reverse.body": "ARM64 上主要用 IDA、硬件断点和 Frida 日志，遇到控制流平坦化时用 angr 辅助，从结果写回的地方往回追状态机；x64 上用过 Zydis、VEH 和 MASM 观察指令和寄存器。",
+   "stack.reverse.note": "尽量把静态分析、运行时快照和能复现的样本对照着看。",
+   "stack.usb-kernel.label": "USB 与崩溃排查",
+   "stack.usb-kernel.body": "排查音频独占播放时遇到过厂商内核的问题：在一个 APK 里让主进程和 :exclusive_holder 进程同时通过 Native bridge 抢占 USB 独占，沿着 QMI 工作队列和 xHCI sideband 的调用栈，定位到部分设备内核里的空指针崩溃。",
+   "stack.usb-kernel.note": "最后整理成了一个可以复现的最小样本。",
+   "stack.virtualization.label": "处理器状态",
+   "stack.virtualization.body": "KNHV 是我学习 Intel VT-x 的研究项目，在 Windows x64 上尝试 late-launch、VMCS 配置和 VM-exit 分发，也包括硬件能力检查、多核退出，以及嵌套 VMX、EPT 和时钟相关的软件模型。",
+   "stack.virtualization.note": "目前还在 bring-up 阶段，在隔离的测试机上调试。",
+   "stack.xposed.label": "宿主与扩展",
+   "stack.xposed.body": "WeKit 是一套模块框架，加载、登记、查找、缓存和出错隔离各写一次，功能只管自己的事。ONO 深入到某 NT 架构客户端的通信协议，收发的 Protobuf 报文都能拆开改完再装回去。",
+   "stack.xposed.note": "宿主更新很频繁，不少精力花在让扩展跟上版本变化。",
+   "stack.android.label": "播放、歌词和下载",
+   "stack.android.body": "NeriPlayer 用 Kotlin、Compose 和协程写成，由主应用和 16 个自有模块组成。播放基于 Media3，负责多音源队列和出错后的恢复；本地扫描、歌单、离线下载和缓存分开管理。",
+   "stack.android.note": "另外还有 USB 独占输出、隔离进程里的模组系统和崩溃诊断。iPhone 预览版的界面用 SwiftUI，核心直接编译安卓的源码。",
+   "stack.audio.label": "跨平台输出",
+   "stack.audio.body": "NeriPlayer 电脑版的界面用 Vue 3 和 TypeScript，通过 Tauri 2 调用 Rust 音频核心；解码用 Symphonia 和 FFmpeg，输出用 cpal，另外有 DSP 音效、歌词同步和系统媒体控制。",
+   "stack.audio.note": "网页崩了，声音也不停。Windows、macOS 和 Linux 都能用。",
+   "stack.sync.label": "同步与状态",
+   "stack.sync.body": "同步走用户自己的 GitHub 或 WebDAV。归档格式做到第五版，Protobuf 记录用 ZSTD 压缩，基线加补丁，替换清单是唯一的提交动作。一起听用 WebSocket 和 Durable Objects 协调房间队列、时钟偏移和断线重连。",
+   "stack.sync.note": "主要处理并发写入、删除记录和播放次数的合并。",
+   "stack.rendering.label": "画面与数据",
+   "stack.rendering.body": "NeriPlayer 用 GLSL/AGSL 根据音频电平和封面颜色渲染流体背景，逐字歌词跟随播放进度。早期还做过分子结构的二维网格绘制、x64 下的 PhysX 三角网格加载，以及一个 UE5/C++ 的游戏源码实验。",
+   "stack.rendering.note": "大多是边做边学的尝试。",
+   "siteTitle": "INTENTION — 逆向与安全、客户端工程",
+   "metaDescription": "INTENTION（kano）的个人网站。逆向工程与安全、客户端工程、技术路线和端侧模型，主要项目是开源播放器 NeriPlayer。",
+   "heroStatement": "我写客户端，<br>也拆客户端，<br><em>技术路线</em>我来定。",
+   "heroDesc": "从架构、协议一路到端侧模型和内核驱动，先想清楚怎么走，再把它做完。主要项目是开源播放器 NeriPlayer。",
+   "heroAlias": "INTENTION，也叫 kano",
+   "heroRole": "逆向工程与安全、客户端工程、技术路线",
+   "explore": "看作品",
+   "contactCta": "联系我",
+   "lensHint": "移动指针，看某一天，也看看字的背面",
+   "lensHintTouch": "长按圆圈可以拖动",
+   "workTitle": "作品",
+   "workEnd": "其余代码、Issue 和发布记录都在 GitHub。",
+   "showing": "显示",
+   "agOk": "隧道正常，出口已校验",
+   "agTripped": "已熔断，只放行本地区白名单",
+   "agRecover": "恢复中，健康心跳",
+   "agTrip": "模拟切换 Wi-Fi",
+   "agCaption": "每 2 秒一次心跳。网络一变，先断开，再确认。",
+   "agChart": "AIGuard 心跳与熔断示意",
+   "fcAria": "选择风扇档位",
+   "fcSystem": "系统",
+   "fcLibrary": "图书馆",
+   "fcQuiet": "安静",
+   "fcBalanced": "均衡",
+   "fcPerformance": "性能",
+   "fcMax": "最大",
+   "fcSystemD": "不碰风扇，交给 macOS",
+   "fcLibraryD": "上限 0.12，14 英寸 M5 约 2830 RPM",
+   "fcQuietD": "上限 0.30，宿舍和办公室够用",
+   "fcBalancedD": "60°C 以上跟随曲线，比系统更早降温",
+   "fcPerformanceD": "50°C 起提速，减少降频",
+   "fcMaxD": "全速，M5 实测 6574 RPM",
+   "fcCurve": "随温度",
+   "knhvRun": "执行 CPUID",
+   "knhvGuest": "客户机 Windows",
+   "knhvRoot": "VMX root 处理程序",
+   "knhvCpu": "处理器",
+   "knhvCaption": "敏感指令触发 VM-exit，交给中间这一层处理，处理完再让系统接着跑。",
+   "knhvExit": "VM-exit：CPUID",
+   "knhvHandle": "处理并写回寄存器",
+   "knhvResume": "VMRESUME，回到客户机",
+   "researchTitle": "逆向与安全",
+   "researchDesc": "拆过设备指纹、动态签名和登录协议，也给自己的项目做隔离和防漏。文章里都隐去了应用名。",
+   "byteHeading": "28 个字节",
+   "byteFoot": "往下滚，字节会变回字符。也可以点其中一个，看它的十六进制、二进制和字符。",
+   "byteScan": "逐字节扫描",
+   "readArticle": "阅读全文",
+   "blogTitle": "近来",
+   "aboutTitle": "关于",
+   "aboutP3": "最早是从写 Xposed 模块开始的，第一批关注者也是那时候来的。逆向一直做到现在，拆过设备指纹、动态签名和登录协议。拆的时候学到的东西，又用回自己的项目里，比如给模组做隔离，换网络时先断开。",
+   "stackTitle": "调用栈",
+   "stackIntro": "从画界面开始，一层调一层，最后落到处理器。栈往下长，越深颜色越深。点开一帧，看它用在哪里。",
+   "stackZone1": "应用层",
+   "stackZone2": "运行时",
+   "stackZone3": "内核",
+   "stackZone4": "虚拟化",
+   "stackSources": "相关源码",
+   "contactTitle": "来信",
+   "contactIntro": "邮箱和 Telegram 最快。说清楚想做什么，我会认真看。",
+   "cmdLab": "字节观察器",
+   "p.aiguard.status": "新项目，早期版本",
+   "p.aiguard.tagline": "让指定流量绝不走本地出口",
+   "p.aiguard.summary": "mihomo 和 TUN 接管流量，下面再压一层系统防火墙。换网络、合盖唤醒或核心崩溃时，一律先断开。",
+   "p.aiguard.description": "AIGuard 只做一件事：确保指定 AI 与云服务的流量永远不会经本地默认网卡直连出去。它内置 mihomo 核心，用 TUN 接管流量，再在下面放一层系统级防火墙（pf、iptables 或 WFP），即使核心崩溃或路由被劫持，也会失败即关闭。macOS 客户端是主力，Android（KernelSU）与 Windows 为早期版本。",
+   "p.aiguard.features": [
+    [
+     "熔断器",
+     "隧道里保持一条 TLS 连接，每 2 秒心跳一次并校验出口地区。连续两次失败、出口落入排除地区、公网 IPv6 可达，都会立即熔断：只放行本地区约 6000 段 IPv4 白名单，连续 4 次健康心跳后才解除。"
+    ],
+    [
+     "睡眠与网络切换",
+     "合盖前先全部切断，唤醒至少 8 秒后再走同样的检查；Wi-Fi 或 IP 变化不做防抖，立即进入白名单模式。核心退出或 TUN 路由丢失 8 秒后自动重建。"
+    ],
+    [
+     "DNS 与 IPv6 防漏",
+     "所有网络服务的 DNS 固定到 TUN 地址，指定 AI 域名只拿 fake-IP，从不在本地解析；试图绕过 TUN 的 53/853 明文 DNS 直接丢弃。IPv6 在每个网卡上关闭，防火墙拒绝全部 IPv6 出站，并每 30 秒探测一次。"
+    ],
+    [
+     "规则与进程",
+     "14 个类别、440 多条规则，覆盖主流 AI 服务、编程工具以及风控、认证、遥测端点，可以逐类开关。熔断时按整词匹配结束目标 AI 进程；对 node 和 python 只看实际执行的脚本，不会误伤 vim ~/.claude/x 这类参数。"
+    ]
+   ],
+   "p.aiguard.note": "macOS 26 以上（Apple Silicon）是主力客户端；Android 10 以上需要 KernelSU 或 Magisk，Windows 10 21H2 以上为早期版本。界面暂为中文，GPL-3.0 许可。",
+   "p.macsteward.status": "新项目，持续更新",
+   "p.macsteward.tagline": "Mac 风扇、进程、端口和访达右键菜单",
+   "p.macsteward.summary": "按场景控制风扇，标出内存泄漏、残留进程和忘了关的开发服务器，还给访达加了一套右键工具。",
+   "p.macsteward.description": "MacSteward（1.4.0 及以前叫 FansCtrl）控制 Apple Silicon 与 Intel Mac 的风扇，也照看长时间不关机时慢慢堆起来的内存、进程和本地服务，并通过访达扩展在右键菜单里加入一组文件工具。主窗口有概览、资源、端口与服务、右键助手、档位和设置，另有菜单栏面板；界面用原生 SwiftUI，在 macOS 26 上使用 Liquid Glass。风速按每台机器最小到最大转速的比例表达，同一档位在不同 Mac 上通用。MacBook Pro M5 上实测，最大档达到 6574 RPM。",
+   "p.macsteward.features": [
+    [
+     "六个档位和 Smart",
+     "系统、图书馆、安静、均衡、性能、最大，外加 Smart：按平滑后的 CPU 负载、电源和热压力在四档间切换，8 秒升档、45 秒降档。打开“安静优先”后只在图书馆和安静之间切换。"
+    ],
+    [
+     "压制 60 秒",
+     "风扇突然变吵时，立即降到本机最低转速并保持 60 秒，留出时间关掉占用 CPU 的程序。温度到 103°C 提前结束，之后有两倍时长、最多 120 秒的冷却期，不能连环压制。"
+    ],
+    [
+     "异常进程与一键整理",
+     "辅助进程归到所属应用后持续分析：后台持续高 CPU、10 分钟内内存增长超过 512 MB（可能泄漏）、没有窗口却占着内存，以及主程序退出后残留的后台进程都会标出来，每组进程还按开发、服务、日常等大类归类。一键整理可以关闭所有访达窗口、退出没有窗口的应用、结束残留进程，执行前会再次确认。访达、程序坞等系统进程始终受保护。"
+    ],
+    [
+     "端口与本地服务",
+     "列出所有监听中的 TCP 和 UDP 端口，标明进程、用途、运行时长和谁能访问：仅本机、指定网卡，还是同一网络下的所有设备。向本地端口发一次 GET / 识别 Vite、Next.js、Django、Jupyter、Ollama 等开发服务器并显示项目目录，探测不走系统代理、不带 Cookie。运行超过一天的开发服务会被标出来；输入端口号还能查是谁占着，并给出附近的空闲端口。"
+    ],
+    [
+     "访达右键助手",
+     "新建文件（Word、Excel、PowerPoint 是真正的空白文档，任何文件都能当模板）；在终端、iTerm2、Ghostty、VS Code、Cursor、Xcode、JetBrains 系列等 App 中打开；拷贝到、移动到、剪切后移到这里，重名不覆盖。图片转 JPEG、PNG、HEIC、WebP、ICNS 或生成 AppIcon；压缩为 ZIP 或 7z，解压 rar 等格式并修复 Windows 压缩包的乱码文件名；另有文件哈希、贴图到屏幕、文件夹图标、磁盘占用等工具。默认菜单很短，所有项目都能开关、改名和排序。"
+    ],
+    [
+     "扩展只负责出菜单",
+     "访达扩展运行在 App 沙盒里，只生成菜单；点击后通过 Mach 消息端口把动作和选中路径交给主程序执行。entitlements 只允许查找这一个端口名，其他沙盒 App 无法冒充扩展。iCloud 云盘、OneDrive 等目录不显示扩展菜单，可以改用鼠标中键或修饰键 + 右键。"
+    ],
+    [
+     "安全边界",
+     "只有守护进程写 SMC，本地 socket 只接受三条命令，并用 getpeereid 校验身份。108°C 或热压力达到 critical 时强制全速；读不到可信温度、睡眠前、进程退出或卸载时，都会恢复自动控制。"
+    ],
+    [
+     "几乎不占资源",
+     "守护进程约 8 MB 内存，CPU 接近零。系统档位不开定时器，其余档位每 2 秒采样一次；主窗口和菜单栏面板都关掉后，App 不再唤醒。"
+    ]
+   ],
+   "p.macsteward.note": "需要 macOS 15 及以上。已在 MacBook Pro M5 上实测；Intel Mac 按 SMC 规范实现并有单元测试覆盖，还没在真机上跑过。界面有中文和英文，默认跟随系统语言；从 FansCtrl 升级时会接管旧服务并搬走设置。MIT 许可。",
+   "dkCaption": "点开窗口看大图。截图里的封面和歌曲都是示例。",
+   "pbRun": "再演一遍",
+   "pbCaption": "示例是精简过的撤回通知。序号改成 1，客户端就不会删掉原来那条。",
+   "pbAria": "撤回通知的 21 个字节。把消息序号从 48213 改成 1 以后变成 19 个字节，外面四层长度依次重算",
+   "wkCaption": "宿主里的名字是编的，用来示意被混淆的方法。",
+   "wkAria": "WeKit 的三层：上面是功能，中间是框架，下面是宿主。宿主升级后方法名全换，框架重新查找，功能不用改",
+   "cgName": "2-溴-3-氯丁烷",
+   "cgAnswer": "手性碳所在格",
+   "cgCaption": ".mol 文件 → 分子结构 → 编号网格 → 手性碳所在格。",
+   "cgAria": "2-溴-3-氯丁烷的骨架式与编号网格，C3 和 D4 两格各有一个手性碳",
+   "ccPrompt": "点出所有手性碳",
+   "ccName": "2-溴-3-甲基戊烷",
+   "ccVerify": "验证",
+   "ccPass": "验证通过",
+   "ccFail": "不对，再试一次",
+   "ccAtom": "碳原子",
+   "ccHint": "自己点点看：选中的碳会高亮，选好后按验证。",
+   "agEgress": "地区已校验",
+   "agDirect": "本地默认网卡",
+   "fcTabsAria": "MacSteward 功能",
+   "fcTabFan": "风扇档位",
+   "fcTabProc": "异常进程",
+   "fcTabClean": "一键整理",
+   "fcProcHead": "辅助进程已归入所属应用，按持续占用和增长趋势排序",
+   "fcProcLeakName": "浏览器渲染进程 ×6",
+   "fcLeakTitle": "内存持续增长",
+   "fcLeakDetail": "10 分钟内增长 1.2 GB，可能存在内存泄漏",
+   "fcProcCpuName": "node（构建任务）",
+   "fcCpuTitle": "后台持续高 CPU",
+   "fcCpuDetail": "近 30 秒平均 92%，且不在前台使用",
+   "fcProcOrphanName": "更新助手 ×3",
+   "fcOrphanTitle": "主程序已退出",
+   "fcOrphanDetail": "所属应用已退出，这些后台进程仍在运行",
+   "fcProcOkName": "编辑器",
+   "fcProcNote": "访达、程序坞、WindowServer 等系统进程始终受保护，不会被建议结束。",
+   "fcCleanFinder": "关闭所有访达窗口",
+   "fcCleanFinderD": "不退出访达，桌面和文件不受影响",
+   "fcCleanApps": "退出没有窗口的应用（2/3）",
+   "fcCleanAppsD": "播放音乐、收发消息类应用默认不勾选",
+   "fcCleanOrphans": "结束主程序已退出的后台进程（1）",
+   "fcCleanOrphansD": "执行前会再次确认",
+   "fcCleanRun": "立即整理",
+   "fcCleanDone": "已整理",
+   "fcMemUsed": "已用内存",
+   "fcWin1": "下载",
+   "fcWin2": "文稿",
+   "fcWin3": "项目",
+   "fcWin4": "截图",
+   "fcClosedWins": "已关闭 4 个访达窗口",
+   "p.micbypass.status": "新项目",
+   "p.micbypass.tagline": "语音通话时，让蓝牙耳机保持 A2DP 音质",
+   "p.micbypass.summary": "应用一开语音通话，Android 就把耳机切到窄带。MicBypass 在系统框架里拦下这个请求，耳机继续放立体声，说话改用手机麦克风。",
+   "p.micbypass.description": "MicBypass 是需要 Root 的 Android 模块，拦住选中的应用，不让它们把蓝牙耳机切到通话 profile（HFP/SCO 或 LE Audio）。推荐的 Xposed 模式作用于“系统框架”，只在 A2DP 在线时生效，不注入目标应用；没有 LSPosed 时，常规模式在选中应用使用期间断开耳机的 HFP，离开后还原。运营商电话始终不介入，应用也没有申请联网权限。",
+   "p.micbypass.features": [
+    [
+     "拦在系统框架里",
+     "Hook AudioDeviceBroker.setCommunicationRouteForClient：A2DP 在线时把目标 UID 请求的设备置空，系统不建立 SCO，也不暂停 A2DP。startBluetoothSco、setSpeakerphoneOn、setCommunicationDevice 切到 SCO、LE Audio、扬声器或听筒的请求都会被丢弃。"
+    ],
+    [
+     "通话模式改写",
+     "在 AudioSystem.setPhoneState 的 Java 适配层和 native 层，把目标 UID 的 MODE_IN_COMMUNICATION 改写为 MODE_NORMAL。AOSP 在通话状态下会把 A2DP 从通话策略中剔除，改写后通话声音才能留在 A2DP。"
+    ],
+    [
+     "通话音量与压低媒体",
+     "通话音量 10%–500%，只作用在目标应用的通话轨道，超过 100% 的部分由带限幅的 LoudnessEnhancer 提供。通话期间用 VolumeShaper 压低音乐和游戏，刷到下一个视频时新出现的播放器也会压低，挂断后渐变回 100%。"
+    ],
+    [
+     "常规模式",
+     "不需要 LSPosed：目标应用活跃时把耳机的 HFP 连接策略设为 FORBIDDEN，修改前先把原策略写入磁盘，之后据此还原。系统化模块在应用内生成并安装，放进 /system/priv-app 并写入权限白名单。"
+    ],
+    [
+     "崩溃保护",
+     "system_server 里的每个回调都吞掉自身异常并放行原调用，最坏情况只是功能失效。风险操作前先在磁盘写入标记，系统若在 20 秒内崩溃，下次启动自动关闭该功能；也从不修改通信策略的首选设备，避免部分 ROM 上 Telecom 反复崩溃。"
+    ],
+    [
+     "配置与诊断",
+     "应用与 hook 之间用签名级权限保护的有序广播下发配置，hook 在广播结果里回传自身状态。一键生成诊断报告，可复制、分享或保存到“下载”；Android 13 及以上可单独设置应用语言。"
+    ]
+   ],
+   "p.micbypass.note": "Xposed 模式需要 Android 12–17 和 LSPosed（API 93+），常规模式支持 Android 10–17，都需要 Magisk、KernelSU 或 APatch。只在 A2DP 输出在线时生效。中英双语，MIT 许可，使用风险自负。",
+   "mbAria": "MicBypass 接管开关",
+   "mbOn": "开启接管",
+   "mbOff": "关闭接管",
+   "mbStateOn": "已接管 · 耳机保持 A2DP",
+   "mbStateOff": "未接管 · 耳机被切到 HFP",
+   "mbCodecOn": "立体声 · 媒体音质",
+   "mbCodecOff": "单声道 · 窄带",
+   "mbChart": "通路图：通话应用请求切换到蓝牙 SCO，MicBypass 在 system_server 中把请求的设备置空，耳机继续走 A2DP，手机麦克风收音。",
+   "mbApp": "通话应用",
+   "mbHeadset": "耳机",
+   "mbPhoneMic": "手机麦克风",
+   "mbHeadsetMic": "耳机麦克风",
+   "mbSpectrum": "耳机里的声音频宽",
+   "mbCaption": "A2DP 在线时，切到 SCO 的请求在 system_server 里被置空：耳机继续播放媒体音质，说话由手机麦克风收音。",
+   "fcTabFinder": "右键助手",
+   "fcFwTitle": "项目",
+   "fcFileZip": "素材.zip",
+   "fcFileDoc": "未命名.docx",
+   "fcMOpen": "在 App 中打开",
+   "fcMConvert": "转换图片",
+   "fcMMore": "更多操作",
+   "fcMMove": "移动到",
+   "fcMNew": "新建文件",
+   "fcMWord": "Word 文档",
+   "fcMExcel": "Excel 表格",
+   "fcHudWebp": "已转为 WebP，放在原图旁边",
+   "fcHudDoc": "已新建空白 Word 文档",
+   "fcFgNew": "新建文件",
+   "fcFgNewD": "Office 文档是真正的空白文档，任何文件都能当模板",
+   "fcFgOpen": "在 App 中打开",
+   "fcFgOpenD": "终端、iTerm2、Ghostty、VS Code、Cursor、Xcode、JetBrains…",
+   "fcFgImg": "图片与压缩",
+   "fcFgImgD": "转 WebP、HEIC、ICNS；解压时修复乱码文件名",
+   "fcFgTools": "文件工具",
+   "fcFgToolsD": "哈希、贴图到屏幕、文件夹图标、磁盘占用…",
+   "fcFinderNote": "扩展在沙盒里只负责出菜单，动作交给主程序执行。iCloud 云盘里没有扩展菜单时，可以改用中键或修饰键 + 右键。",
+   "legendCount": "过去一年，GitHub 上记了 <strong>{n}</strong> 次贡献。",
+   "legendLine": "每根线是一天，越高，那天做得越多。",
+   "legendPair": "每根线是两天，越高，做得越多。",
+   "dayCount": "{date}，{n} 次",
+   "numbersStars": "<strong>{n}</strong> 颗 Star",
+   "numbersFollowers": "<strong>{n}</strong> 人关注",
+   "numbersTelegram": "<strong>{n}</strong> 人订阅频道",
+   "updatedAt": "{time} 更新",
+   "postMinutes": "{n} 分钟",
+   "postNew": "刚发布",
+   "postLanguage": "",
+   "logTitle": "代码",
+   "logPush": "推了新提交",
+   "logRepo": "开了新仓库",
+   "logRelease": "发布 {tag}",
+   "logAll": "GitHub 主页",
+   "workDesc": "前面几个还在天天改，最后两个是早年做的小东西。",
+   "factStars": "{n} Star",
+   "factRelease": "{tag}，{date} 发布",
+   "factPush": "{date} 更新",
+   "ml": "端侧模型",
+   "route": "技术路线",
+   "routeTitle": "技术路线",
+   "routeIntro": "定路线，就是决定先试什么、什么时候停。下面这些都有公开记录，没走通的也写在里面。",
+   "routeMapTitle": "在手机上实时去人声",
+   "routeMapHint": "左右滑动看完整条路线",
+   "routeStop": "停",
+   "routeMapNote": "0.16 和 4.40 是验证集上的成绩，之后的 SDR 是 MUSDB18-HQ 50 首测试曲的平均，越高越好。线的高低只示意好坏，不按比例。",
+   "routeSources": "完整记录",
+   "routeRead": "阅读全文",
+   "rm.runtime.title": "先测运行库",
+   "rm.runtime.body": "模型还没练，先拿随机权重上手机跑。ExecuTorch 算一个窗口用 263 毫秒，多占 113 MB 内存，就用它了。",
+   "rm.onnx.title": "ONNX Runtime",
+   "rm.onnx.body": "同一个模型 447 毫秒，多占 530 MB。",
+   "rm.first.title": "0.16 dB",
+   "rm.first.body": "第一次训练等于什么都没学到。抽了 300 个样本来看，有人声的只占 45%。改了取样方式，同样的步数到了 4.40 dB。",
+   "rm.standard.title": "7.69 dB",
+   "rm.standard.body": "标准档，661 万参数，从零练了 9.5 小时，下载 26.6 MB。",
+   "rm.large.title": "更大的 L 档",
+   "rm.large.body": "1708 万参数。能练好，但训练量翻一倍才涨 1 dB，从零练追不上公开的好模型。",
+   "rm.switch.title": "10.80 dB",
+   "rm.switch.body": "换路线：从别人公开的剪枝模型接着练，1.05 亿参数，做成极致档。",
+   "rm.prune.title": "再裁小一点",
+   "rm.prune.body": "整首歌差了 0.25 dB，手机上只省 18% 的 CPU 时间。",
+   "rm.qnn.title": "高通 QNN",
+   "rm.qnn.body": "运行库不允许单独分发，和 GPL-3.0 的应用放不到一起。",
+   "rm.npu.title": "13.4 倍实时",
+   "rm.npu.body": "绕开 QNN，用 llama.cpp 的 Hexagon 后端上了 NPU。一加 15 上每秒音频耗电 0.21 焦，单线程 CPU 要 0.51 焦。",
+   "rm.retrain.title": "10.90 dB",
+   "rm.retrain.body": "伴奏听着发闷，又重练了四天。模型大小没变，伴奏缺失从 3.67 dB 降到 2.56 dB。",
+   "rs.align.title": "普通歌词自动变逐字",
+   "rs.align.p1": "让小模型直接听原曲，不先分离人声。第一轮只拿清唱来练，平均错 3.017 秒；第二轮跟着大得多的模型学，降到 0.346 秒。",
+   "rs.align.p2": "后来卡在一类错误上：放错了，模型却很有把握。在一个模型上试了六种办法都没解决，最后再练一个，让两个互相核对。",
+   "rs.align.rounds": "十轮训练，发布了三轮",
+   "rs.align.round": "第 {n} 轮",
+   "rs.align.released": "已发布",
+   "rs.align.kept": "没有发布",
+   "rs.sync.title": "同步不架服务器",
+   "rs.sync.p1": "数据放在用户自己的 GitHub 仓库或 WebDAV 里，几台设备的改动由客户端合并。",
+   "rs.sync.p2": "V4 按大块上传，动一条记录就要重传整块。V5 改成基线加补丁，旧格式照样能读；V3 和 V4 的客户端读到新格式会停下来，不去改它。",
+   "rs.sync.chart": "播放一首歌之后要上传多少",
+   "rs.sync.v5": "不到 1 KB",
+   "rs.sync.note": "同一份约 2,900 首歌的曲库，在模拟服务器上测的。",
+   "rs.quality.title": "可维护性写成分数",
+   "rs.quality.p1": "NeriPlayer 有 13 个什么都管的大对象，外面有 1,902 处能直接动到它们的内部。我把可维护性写成一个能算出来的分数，再一个 PR 一个 PR 地拆。",
+   "rs.quality.p2": "分数从 23.09 到 93.26。CI 每次都会重新算，比记录低 0.2 分以上就不让合并。",
+   "rs.quality.chart": "每根线是一次重构后的分数",
+   "rs.quality.step": "{pr} 之后 {score}",
+   "rs.quality.start": "开始时 {score}",
+   "rs.quality.end": "最近一次 {score}",
+   "stack.ml.label": "训练到上手机",
+   "stack.ml.body": "NeriPlayer 的去人声和逐字歌词都是自己训练的模型。数据筛选、蒸馏、训练和评测在一张消费级显卡上做，再导出到 ExecuTorch，或者用 ggml 重写推理图跑在高通 NPU 上。",
+   "stack.ml.note": "代码、训练日志和没做成的实验都公开了。",
+   "stack.engineering.label": "架构、质量门禁和发布",
+   "stack.engineering.body": "模块依赖有清单和预算，函数长度、复杂度和可维护性由脚本检查，CI 拦住变差的改动。发布用 GitHub Actions，桌面端覆盖 Windows、macOS 和 Linux。",
+   "stack.engineering.note": "架构文档、研究记录和基准数据跟代码放在同一个仓库。",
+   "p.vocal.status": "研究代码",
+   "p.vocal.tagline": "在手机上实时去人声",
+   "p.vocal.summary": "NeriPlayer 去人声功能背后的模型，手机和电脑都在用。数据、训练、评测、导出和推理代码都在。",
+   "p.vocal.description": "把一首歌实时分成人声和伴奏。模型只算人声，伴奏由原曲减去人声得到，两者加起来永远等于原曲。仓库里有数据筛选、训练、评测和导出代码，以及 CPU 和高通 NPU 两套手机推理代码。",
+   "p.vocal.features": [
+    [
+     "两个档位",
+     "标准档 661 万参数，27 MB，人声 SDR 7.69 dB。极致档 1.05 亿参数，CPU 版 109 MB，10.90 dB。测试集都是 MUSDB18-HQ 的 50 首歌。"
+    ],
+    [
+     "手机上的速度",
+     "极致档在一加 15 的 NPU 上是 13.4 倍实时，每秒音频耗电 0.21 焦；小米 14 Pro 的 NPU 是 9.5 倍实时。"
+    ],
+    [
+     "来历",
+     "极致档从别人公开的剪枝 Mel-Band RoFormer 接着练，标准档从零训练。"
+    ],
+    [
+     "没做成的也在",
+     "每个实验都有记录，包括停掉的。发布的模型可以用公开文件重新练出来。"
+    ]
+   ],
+   "p.vocal.note": "极致档的权重只能非商业使用。人声响、乐器轻的地方，伴奏里还会有一点残留。",
+   "p.align.status": "研究代码",
+   "p.align.tagline": "把普通歌词对齐成逐字歌词",
+   "p.align.summary": "听着原曲，给歌词里的每个字找到它响起的时间。普通话、粤语、日语和英语都行。",
+   "p.align.description": "输入一首歌和已有的歌词，输出每个字的时间。它不做听写，也不需要先分离人声。两个各 184 万参数的小模型一起听，拿不准的行就不逐字显示。",
+   "p.align.features": [
+    [
+     "小",
+     "两个模型各 2.3 MB，第二个只用来核对第一个。"
+    ],
+    [
+     "快",
+     "一加 15 单线程处理一首 4 分钟的歌用 1.3 秒，包括解码。"
+    ],
+    [
+     "没有时间也能对",
+     "歌词可以只有大概的行时间，也可以完全没有。"
+    ],
+    [
+     "发音表",
+     "4 MB 的表覆盖普通话、粤语、英语和日语，认得括号里的注音和数字。"
+    ]
+   ],
+   "p.align.note": "重复的无词哼唱容易对错。测试结果和调参用过哪些歌都写在 README 里。",
+   "p.kantodo.status": "新项目",
+   "p.kantodo.tagline": "说一句话就能记的待办",
+   "p.kantodo.summary": "写“每天下午五点 30 叫我吃饭”，它就知道是什么事、几点、多久一次。到了睡觉时间，还会把屏幕变灰、定时锁屏。",
+   "p.kantodo.description": "Android 待办应用。任务用一句话添加，口语、中英文数字混写和多余的空格都能识别。除了重复和提醒，还有专注计时和睡眠守护：到睡觉时间把屏幕变灰并定时锁屏，到起床时间恢复。",
+   "p.kantodo.features": [
+    [
+     "一句话添加",
+     "时间、重复、时长、提醒和标签写在一句里就行，支持十种语言。"
+    ],
+    [
+     "重复规则",
+     "可以排除工作日、休息日或节假日，遇到时跳过、顺延或提前。"
+    ],
+    [
+     "睡眠检测",
+     "不用手环，从亮屏、解锁和应用使用记录推算几点睡着、几点醒，数据只存在本机。"
+    ],
+    [
+     "两种守护方式",
+     "有 KernelSU 时由系统里的守护进程执行，没有时用应用自己的无障碍服务，规则相同。"
+    ]
+   ],
+   "p.kantodo.note": "需要 Android 12 以上的 arm64 手机。",
+   "vsCaption": "波形是示意图。模型只算人声，伴奏是原曲减去人声。下面是极致档在一加 15 上实测的速度（相对实时播放）和每秒音频的耗电。",
+   "vsAria": "选择听哪一部分",
+   "vsMix": "原曲",
+   "vsBack": "只听伴奏",
+   "vsVoice": "只听人声",
+   "vsVoiceLabel": "人声",
+   "vsBackLabel": "伴奏",
+   "vsCpu": "CPU 单线程",
+   "laAria": "歌词随播放逐字点亮的演示",
+   "laCaption": "上面是歌词文件里的行时间，下面是对齐后每个字的时间。示意图。",
+   "laLine": "整行",
+   "laWord": "逐字",
+   "ktCaption": "例子来自项目的 README。",
+   "ktNext": "换一句",
+   "ktTitle": "任务",
+   "ktTime": "时间",
+   "ktMore": "其他",
+   "blogSite": "博客",
+   "vsWave": "人声在上、伴奏在下的示意波形",
+   "factStar": "{n} Star",
+   "sound": "听感",
+   "researchArea4": "防守的一面",
+   "researchArea4D": "NeriPlayer 的模组关在没有系统权限的隔离进程里，AIGuard 一换网络就先断开。也排查过 Intel PTT 证书链错配造成的远程证明失败。",
+   "caseHard": "难在",
+   "caseHow": "做法",
+   "np.usb.name": "USB 独占输出",
+   "np.usb.hard": "手机和解码器，各走各的时钟",
+   "np.usb.why": "绕开系统混音器，就得自己对时。解码器按自己的晶振取数据，只差百万分之五十，放一小时也会错开 7,938 帧，大约 180 毫秒，缓冲不是溢出就是放空。",
+   "np.usb.how": "在应用进程里写了一个 UAC1 / UAC2 驱动，用 libusb 接管设备，按解码器发回来的反馈，随时调整每个数据包装多少帧。",
+   "np.usb.phone": "手机按 44.1 kHz 发",
+   "np.usb.dac": "解码器按自己的晶振取",
+   "np.usb.free": "不管它，放了 {m} 分钟，差 {n} 帧",
+   "np.usb.lock": "按反馈调整包长，重新对齐",
+   "np.usb.aria": "两排刻度的示意图：上排是手机，下排是解码器，不处理时越差越远，按反馈调整后重新对齐",
+   "np.vocal.name": "实时去人声",
+   "np.vocal.hard": "1.05 亿参数，要算得比歌放得快",
+   "np.vocal.how": "高通的运行库不能和 GPL 应用一起分发，就改用 llama.cpp 的 Hexagon 后端，跑在手机的 NPU 上。每秒音频只耗电 0.21 焦。",
+   "np.vocal.big": "13.4×",
+   "np.vocal.unit": "播放速度，一加 15",
+   "np.sync.name": "不架服务器的同步",
+   "np.sync.hard": "几台设备断着网，改了同一张歌单",
+   "np.sync.how": "网盘只会存文件，不会判断谁对。每次添加都带一个编号，删除只划掉自己见过的编号，晚到的旧删除抹不掉新加的歌。",
+   "np.sync.big": "544 → 1 KB",
+   "np.sync.unit": "每放一首歌要上传的量，现在不到 1 KB",
+   "np.mods.name": "模组",
+   "np.mods.hard": "要跑别人写的脚本，又不能信它",
+   "np.mods.how": "脚本关在隔离进程里，要做什么都得发消息请主进程代办。主进程每次重新核对授权，联网只能去清单里写明的域名，也拿不到平台的 Cookie。",
+   "np.mods.big": "0",
+   "np.mods.unit": "项系统权限",
+   "np.mods.script": "脚本",
+   "np.mods.host": "主进程",
+   "np.saf.name": "搬曲库",
+   "np.saf.hard": "搬一千首歌，随时可能被系统杀掉",
+   "np.saf.how": "Android 的目录接口没有事务，每一步都是跨进程调用。先核对全部新文件，写好日志，再删旧的。中途被杀，重新打开接着做完。",
+   "np.saf.big": "11:50 → 3:18",
+   "np.saf.unit": "搬完 1,000 首歌",
+   "p.vocal.hard": "分数高，不一定好听。上一版人声分数有 10.80 dB，钢琴和吉他听着还是闷。",
+   "p.vocal.how": "另做几把尺子，专门量伴奏少了什么，再照着重练。模型大小没变。",
+   "p.align.hard": "有些字放错了地方，模型却很有把握，没法自动挑出来。",
+   "p.align.how": "在一个模型上试了六种办法都没解决，又练了一个，让两个互相核对。",
+   "p.desktop.hard": "界面是网页，网页会卡、会崩。音乐不能跟着停。",
+   "p.desktop.how": "解码、音效和输出全放在 Rust 进程里，不经过网页。网页崩了就重新加载，回到原来的页面和进度；收进托盘时，还能把整个界面卸掉，歌接着放。",
+   "p.ono.hard": "协议没有公开文档，截到的只是一串字节。改一个数，外面每一层的长度都要重算；看不懂的字段也不能弄丢，否则客户端可能就不认这条消息了。",
+   "p.ono.how": "先按字段号拆成一棵树，再对着真实报文认出每个号的意思。只改要改的那一个，其余原样留着，重新编码后交还客户端。",
+   "p.wekit.hard": "宿主每升级一次，混淆过的方法名就重新打乱。如果每个功能都自己找方法、记缓存、防崩溃，升级一次就得把所有功能改一遍。",
+   "p.wekit.how": "把这些事收进框架，每件只写一次。功能只回答两个问题：要找的方法有什么特征，找到以后做什么。",
+   "p.knhv.hard": "Windows 已经在跑了，要把它整个装进虚拟机，中间不能重启，退出时还得完好无损。",
+   "p.knhv.how": "逐个处理器进入 VMX，先确认每个核心的资源和能力都合格才打开。逻辑先在普通主机上测，再上隔离的测试机。",
+   "p.aiguard.hard": "换网络、合盖、核心崩溃的那几秒，流量最容易漏出去。",
+   "p.aiguard.how": "先断开，再确认。每 2 秒一次心跳，连续 4 次正常才放行。",
+   "p.kantodo.hard": "不戴手环，也要知道几点睡着、几点醒。",
+   "p.kantodo.how": "从亮屏、解锁和应用使用记录里推算，数据只留在手机上。",
+   "p.macsteward.hard": "想更安静，可是 M5 在 90°C 时系统自己也只开到约 2,500 转，手写的安静曲线比不过它。",
+   "p.macsteward.how": "不写曲线，只加一个转速上限。快要严重降频，或者温度过线，上限自动解除。",
+   "p.micbypass.hard": "应用一进通话模式，系统就会停掉高音质通路，只拦设备切换不够。",
+   "p.micbypass.how": "在系统框架里把请求的设备清空，再把通话模式改回普通模式。",
+   "p.chiralgrid.hard": "文件里只有原子和化学键，没写哪个碳是手性的。",
+   "p.chiralgrid.how": "顺着每个碳的几条支链往下比，两两都不一样，才算手性碳。",
+   "p.chiralcaptcha.hard": "屏幕上的原子很小，手指点不准。",
+   "p.chiralcaptcha.how": "取离落点最近的原子，再和正确答案的集合比对。",
+   "soundTitle": "听感",
+   "soundIntro": "分数和耳朵经常对不上。下面三处写清楚了原因、改法和量出来的差别，没验证过的也标出来。",
+   "sd.why": "原因",
+   "sd.how": "改法",
+   "sd.dull.title": "去掉人声，伴奏发闷",
+   "sd.dull.why": "上一版的人声分数有 10.80 dB，可是钢琴和吉他不饱满，人声一唱，旁边拖着的长音跟着颤。问题在分数本身：一根很轻的泛音整个丢掉，总分大概只掉半 dB，耳朵却少听到一根音。",
+   "sd.dull.how": "另做几把尺子，专门量伴奏缺了多深、长音被削掉多少。训练时再加一项，专门罚“一个音突然被挖掉”。模型大小不变，重练了四天。",
+   "sd.dull.a": "伴奏缺了多深，50 首测试曲的平均，越低越好",
+   "sd.dull.b": "被明显削弱的长音，47 首的中位数",
+   "sd.dull.c": "盲听 12 首歌，新版赢 10 首，平 2 首",
+   "sd.dull.note": "盲听只有我一个人，听的是发布前一版。代价也有：伴奏里多出来的声音，从 1.65 dB 涨到 1.80 dB。",
+   "sd.dull.fig": "示意图。每条横线是一根泛音，缺口是被当成人声挖掉的部分，浅色是重练以后补回来的。",
+   "sd.bass.title": "开了低音，整首歌变小",
+   "sd.bass.why": "低音加 6 dB，第一版怕爆音，先把整首歌压低 5.1 dB。底鼓一降一抬，实际只多了 0.19 dB，人声和吉他倒是真的小了。",
+   "sd.bass.how": "把原声和加出来的低音分开算，超了只削加出来的那部分。整首歌只需要压低 1.25 dB，底鼓多出 1.69 dB。",
+   "sd.bass.a": "底鼓实际多出来多少",
+   "sd.bass.note": "48 kHz 合成信号上的结果，没有做过正式的听音测试。",
+   "sd.bass.old": "原来",
+   "sd.bass.new": "现在",
+   "sd.bass.aria": "选择低音的处理方式",
+   "sd.bass.fig": "示意图：左边是低频，虚影是原曲。",
+   "sd.rate.title": "换个采样率，高音少一截",
+   "sd.rate.why": "有些小尾巴只支持 48 kHz，44.1 kHz 的歌得先换算。第一版在相邻两个采样点之间直接连线，20 kHz 处少了 6.3 dB。",
+   "sd.rate.how": "换成多相滤波器，20 kHz 处只少 0.22 dB，代价是多等不到 1 毫秒。",
+   "sd.rate.a": "20 kHz 处的衰减",
+   "sd.rate.note": "两个数都是按公式算的，没有在设备上测。",
+   "sd.rate.fig": "44.1 kHz 转 48 kHz 的频率响应，下面是原来的，上面是现在的",
+   "eggDone": "全拆开了。",
+   "eggBack": "装回去",
+   "eggConsole": "会打开这里的人，多半也喜欢拆东西。页脚的九个字母可以点，⌘K 里可以试试 int3。",
+   "bpHit": "断点命中，页面已暂停",
+   "bpGo": "继续运行",
+   "bpHint": "按 C 也可以",
+   "retHint": "一层层返回",
+   "np.vocal.play": "播放",
+   "np.home.name": "概览",
+   "np.home.hard": "各处的歌，排进一个队列",
+   "np.home.aria": "NeriPlayer 的三张播放页截图，颜色跟着封面变，进度条上的彩色是这首歌的情绪",
+   "np.home.spec": [
+    [
+     "23 MB",
+     "安装包。模型用到时再下载"
+    ],
+    [
+     "15",
+     "种界面语言"
+    ],
+    [
+     "16",
+     "个自有模块，依赖方向由 CI 检查"
+    ],
+    [
+     "0",
+     "个广告、统计和崩溃分析 SDK"
+    ]
+   ],
+   "np.usb.more": [
+    [
+     "能接什么",
+     "UAC1 和 UAC2，自适应、同步和带反馈的异步端点。认不准的设备退回系统输出。"
+    ],
+    [
+     "采样率对不上",
+     "先换解码器支持的格式，还不行再用长滤波器重采样。"
+    ],
+    [
+     "不虚报",
+     "能核实的条件都满足，界面才写“比特完美”。"
+    ]
+   ],
+   "np.vocal.more": [
+    [
+     "伴奏不靠猜",
+     "模型只算人声，伴奏用原曲减出来，两边相加永远等于原曲。"
+    ],
+    [
+     "两个档位",
+     "标准档 27 MB，极致档 109 MB 起，用到才下载。"
+    ],
+    [
+     "没有 NPU 也行",
+     "退回 CPU。小米 14 Pro 用两个线程，也有 3.1 倍速。"
+    ]
+   ],
+   "np.sync.more": [
+    [
+     "次数不重复算",
+     "每台设备各记各的播放次数，合并时再相加，同步多少遍都不会多算。"
+    ],
+    [
+     "不互相覆盖",
+     "上传时带着版本条件。别的设备先写了，就重新读、重新合并。"
+    ],
+    [
+     "只传改动",
+     "主记录是一份基线加一个补丁，平时只传补丁。"
+    ]
+   ],
+   "np.mods.more": [
+    [
+     "能做的事不少",
+     "接入一个平台、加页面、换首页、处理声音、改歌词，都有现成的接口。"
+    ],
+    [
+     "每次都查权限",
+     "授权不缓存。用户一关，下一次请求就被拒。"
+    ],
+    [
+     "崩了找得出是谁",
+     "应用被模组弄崩后，下次打开只停用它，其他照常。"
+    ]
+   ],
+   "np.saf.more": [
+    [
+     "慢在锁上",
+     "去掉锁住整个目录的锁，每秒新建的文件从约 14 个涨到约 48 个。"
+    ],
+    [
+     "删也要快",
+     "逐个删改成带条件的批量删，约 3,650 个文件从 110 秒降到 37 秒。"
+    ],
+    [
+     "不碰别人的文件",
+     "回滚时，只处理能证明是自己写的那些。"
+    ]
+   ],
+   "p.desktop.points": [
+    [
+     "独占声卡",
+     "Windows 上能绕开系统混音，按歌曲原本的采样率输出。设备不支持就自动退回。"
+    ],
+    [
+     "卡拉 OK 也上了电脑",
+     "人声和伴奏实时分开，各调各的音量。C++ 和手机用的是同一份。"
+    ],
+    [
+     "驱动坏了也能打开",
+     "界面起不来时，自动换成兼容渲染再启动一次。"
+    ],
+    [
+     "边界由脚本守着",
+     "Rust 拆成 10 个 crate，业务代码不许碰 Tauri，越界过不了检查。"
+    ]
+   ],
+   "dkAria": "两条时间线：上面是界面，收进托盘时断开，再点开又接上；下面是声音，从头到尾没有断过",
+   "dkUi": "界面 · 网页",
+   "dkCore": "声音 · Rust",
+   "dkOpen": "窗口开着，歌在放",
+   "dkFree": "收进托盘，界面卸掉，歌还在放",
+   "dkBack": "重新打开，回到原来的页面和进度",
+   "dkGone": "界面已卸载",
+   "homeAlt": "NeriPlayer Desktop 首页：左边是歌单，中间是私人漫游、每日推荐和推荐的歌",
+   "soundAlt": "NeriPlayer Desktop 的音效设置：八个常用音色预设",
+   "galleryHome": "首页",
+   "galleryPlaying": "卡拉 OK",
+   "gallerySound": "音效",
+   "p.vocal.points": [
+    [
+     "两个档位",
+     "标准档 661 万参数，27 MB。极致档 1.05 亿参数，CPU 版 109 MB。"
+    ],
+    [
+     "相加等于原曲",
+     "模型只算人声，伴奏由原曲减去人声得到。"
+    ],
+    [
+     "跑得动，也不费电",
+     "一加 15 的 NPU 上 13.4 倍速，每秒音频 0.21 焦。"
+    ],
+    [
+     "能重新练出来",
+     "数据、训练和评测都在仓库里，RTX 5070 Ti 上约 8 小时。"
+    ]
+   ],
+   "p.align.points": [
+    [
+     "很小",
+     "两个模型各 184 万参数、2.3 MB，第二个只负责核对。"
+    ],
+    [
+     "很快",
+     "一首 4 分钟的歌，一加 15 单线程用 1.3 秒，包括解码。"
+    ],
+    [
+     "没有时间也能对",
+     "只有文字的歌词，直接拿去和整首歌对。"
+    ],
+    [
+     "拿不准就不逐字",
+     "两个模型说法不一的句子，保持整行显示。"
+    ]
+   ],
+   "p.ono.points": [
+    [
+     "收发都能接",
+     "推送、请求、回包各有一个监听点，功能按命令字订阅。"
+    ],
+    [
+     "没有定义也能拆",
+     "每段字节先当子消息拆，拆不动再当文本，都不是就留十六进制。"
+    ],
+    [
+     "密文藏在字段里",
+     "群消息加密后放进文本的扩展字段，没有密钥只看到一句普通的话。"
+    ],
+    [
+     "自己写报文",
+     "用 JSON 写，字段号当键，编码成 Protobuf 走客户端自己的通道发。"
+    ]
+   ],
+   "p.wekit.points": [
+    [
+     "33 行写完一个功能",
+     "阻止撤回的整个文件就这么长，其余的事都由框架做。"
+    ],
+    [
+     "只重找变了的",
+     "查找代码在编译时算好哈希，改了哪个功能，就只重找哪个。"
+    ],
+    [
+     "坏一个，停一个",
+     "找不到方法的先跳过，运行时出错也只记在它自己名下。"
+    ],
+    [
+     "两代接口，一个入口",
+     "旧版和新版 Xposed 的加载方式不同，进来以后走同一套代码。"
+    ]
+   ],
+   "p.knhv.points": [
+    [
+     "不用重启",
+     "系统跑着的时候装进去，退出时逐个核心还原。"
+    ],
+    [
+     "先验再进",
+     "每个核心的资源和能力都合格，才打开入口。"
+    ],
+    [
+     "虚拟机里再跑虚拟机",
+     "用硬件 VMCS02 进入第二层，默认关闭。"
+    ],
+    [
+     "分开验证",
+     "控制逻辑在普通电脑上测，硬件执行只上隔离的目标机。"
+    ]
+   ],
+   "p.aiguard.points": [
+    [
+     "两道闸",
+     "TUN 管路由，下面还有系统防火墙。核心崩了，防火墙照样拦。"
+    ],
+    [
+     "合盖先断",
+     "睡前全部切断，唤醒至少 8 秒后再逐项检查。"
+    ],
+    [
+     "DNS 和 IPv6 都堵上",
+     "DNS 固定走隧道，IPv6 出站全部拒绝，每 30 秒探测一次。"
+    ],
+    [
+     "三个客户端",
+     "macOS 26 以上是主力，Android 和 Windows 是早期版本。"
+    ]
+   ],
+   "p.kantodo.points": [
+    [
+     "十种语言",
+     "时间、重复、时长、提醒和标签，写在一句里就行。"
+    ],
+    [
+     "会躲开节假日",
+     "重复任务遇到休息日，可以跳过、顺延或提前。"
+    ],
+    [
+     "睡眠守护",
+     "到点把屏幕变灰、定时锁屏，七天里最多强制关两晚。"
+    ],
+    [
+     "没有 root 也能用",
+     "有 KernelSU 就由系统守护进程执行，没有就用无障碍服务。"
+    ]
+   ],
+   "p.macsteward.points": [
+    [
+     "按场景选",
+     "从图书馆到最大共五档，也可以让 Smart 按负载自己换。"
+    ],
+    [
+     "压制 60 秒",
+     "风扇突然响了，先降到最低转速，留时间关程序。"
+    ],
+    [
+     "找出忘关的服务",
+     "谁占着哪个端口都列出来，跑了一天以上的会标出来。"
+    ],
+    [
+     "只有一处写硬件",
+     "只有守护进程能写 SMC，睡眠、退出或读不到温度时交还系统。"
+    ]
+   ],
+   "p.micbypass.points": [
+    [
+     "只管选中的应用",
+     "运营商电话从不介入，也不往目标应用里注入。"
+    ],
+    [
+     "音量单独调",
+     "通话音量 10% 到 500%，通话时把音乐和游戏压低。"
+    ],
+    [
+     "崩了自己关掉",
+     "有风险的操作先留标记，20 秒内系统崩溃，下次启动就停用。"
+    ],
+    [
+     "不联网",
+     "没有申请联网权限。"
+    ]
+   ],
+   "p.chiralgrid.points": [
+    [
+     "自己解析 .mol",
+     "读出原子坐标和键表，不依赖化学库。"
+    ],
+    [
+     "网格带编号",
+     "答案写成 C3、D4 这样的格子，当场核对。"
+    ],
+    [
+     "难度能调",
+     "字号、线宽、网格密度和分辨率都可以改。"
+    ],
+    [
+     "运行环境",
+     "Python 3.7 以上，界面用 Tkinter，画图用 Pillow。"
+    ]
+   ],
+   "p.chiralcaptcha.points": [
+    [
+     "一万多个分子",
+     "题库来自 PubChem 的公开数据。"
+    ],
+    [
+     "手机上现画",
+     "在 Canvas 上按屏幕大小缩放键长和原子。"
+    ],
+    [
+     "答案是一组原子",
+     "多选、少选都不算过，先点哪个没有关系。"
+    ],
+    [
+     "开源",
+     "GPL-3.0，Android 演示项目。"
+    ]
+   ],
+   "cue.scrub": "左右移动",
+   "cue.word": "指到哪个字就唱到哪，点一下接着放",
+   "cue.fan": "拨一下",
+   "np.ios.name": "iPhone 版",
+   "np.ios.hard": "安卓的代码，直接编译到 iPhone 上",
+   "np.ios.how": "界面用 SwiftUI 重写，同步、模组和一起听只有一份实现，两端各编译一遍。代码里用到的 Java 接口苹果没有，就写一套同名的替身。",
+   "np.ios.big": "近 800",
+   "np.ios.unit": "个 Kotlin 文件，两端共用",
+   "np.ios.aria": "NeriPlayer 在折叠屏 iPhone 上的播放页：合上时是封面和按键，展开后左边封面、右边歌词，半折立在桌上时上面歌词、下面按键",
+   "np.ios.closed": "合上",
+   "np.ios.open": "展开",
+   "np.ios.half": "立在桌上",
+   "np.ios.more": [
+    [
+     "折叠屏单独排版",
+     "合上、展开、半折各有各的布局。开合时歌不断，还停在刚才那一页。"
+    ],
+    [
+     "着色器自动改写",
+     "模组里的 AGSL 着色器，到 iPhone 上自动改写成 Metal。"
+    ],
+    [
+     "还是预览版",
+     "需要 iOS 18。目前只在模拟器里试过，还没上过真机。"
+    ]
+   ],
+   "np.mods.a": "孔明灯",
+   "np.mods.b": "星空",
+   "np.mods.c": "极光",
+   "np.saf.count": "{n} / 1,000 首",
+   "officialSite": "官网",
+   "np.vocal.sec": "{n} 秒",
+   "np.mods.check": "核对授权",
+   "knhvBefore": "Windows 直接跑在处理器上",
+   "knhvIn": "虚拟化层插进中间，系统没有重启",
+   "pbS1": "收到推送",
+   "pbS2": "拆开",
+   "pbS3": "改序号",
+   "pbS4": "重算长度",
+   "pbS5": "交给客户端",
+   "pbMsg": "消息",
+   "pbKind": "类型",
+   "pbKindIs": "528 / 138，撤回通知",
+   "pbBody": "正文",
+   "pbOp": "操作",
+   "pbInfo": "详情",
+   "pbSeq": "消息序号",
+   "pbLen": "长度",
+   "wkRun": "升级宿主",
+   "wkItems": [
+    "设置入口",
+    "阻止撤回",
+    "消息发送",
+    "数据库",
+    "卡片发送",
+    "网络请求"
+   ],
+   "wkJobs": [
+    [
+     "登记",
+     "编译时列清单"
+    ],
+    [
+     "查找",
+     "只认特征"
+    ],
+    [
+     "缓存",
+     "每个功能一份"
+    ],
+    [
+     "开关",
+     "自动列出"
+    ],
+    [
+     "隔离",
+     "出错只停它"
+    ]
+   ],
+   "wkL1": "功能",
+   "wkL2": "框架",
+   "wkL3": "宿主",
+   "wkSay1": "功能标上注解，编译时登记进清单",
+   "wkSay2": "框架按特征去宿主里找方法",
+   "wkSay3": "找到的记进缓存，下次直接用",
+   "wkSay4": "宿主升级，名字全换，旧缓存作废",
+   "wkSay5": "框架重新找一遍，功能一行没改",
+   "wkSay6": "有一个没找到，只停它，其余照常"
+  },
+  "en": {
+   "skip": "Skip to content",
+   "home": "INTENTION home",
+   "nav": "Main navigation",
+   "work": "Work",
+   "research": "Reversing",
+   "blog": "Lately",
+   "about": "About",
+   "stackNav": "Call stack",
+   "contactNav": "Contact",
+   "quick": "Quick navigation",
+   "quickOpen": "Open quick navigation",
+   "themeDark": "Switch to dark theme",
+   "themeLight": "Switch to light theme",
+   "pause": "Pause animations",
+   "resume": "Resume animations",
+   "langLabel": "切换到中文",
+   "filters": "Filter projects",
+   "all": "All",
+   "android": "Android",
+   "systems": "Systems",
+   "desktop": "Desktop",
+   "early": "Early work",
+   "xposed": "Xposed",
+   "allRepos": "All repositories",
+   "detailClose": "Close project details",
+   "detailLink": "Open repository",
+   "projectRead": "Project details",
+   "topicsLabel": "TOPICS",
+   "sourceReading": "Source references",
+   "galleryOpen": "View desktop screenshots",
+   "galleryClose": "Close image viewer",
+   "playingAlt": "The NeriPlayer desktop now-playing screen with the karaoke panel open: vocals at 0%, accompaniment at 100%, beside large lyrics lighting up word by word",
+   "avatarAlt": "INTENTION’s GitHub avatar",
+   "profileLabel": "Visit cwuom on GitHub",
+   "researchArea1": "Native and runtime",
+   "researchArea1D": "Analysing ARM64 programs with IDA, Frida and hardware breakpoints, usually working back from where results are written.",
+   "researchArea2": "Protocols and data flow",
+   "researchArea2D": "Login flows, key exchange and credential structures. When the format cannot be trusted, I look for patterns in the byte stream itself.",
+   "researchArea3": "Kernel and system boundaries",
+   "researchArea3D": "I've written Windows WDM / WSK drivers and debugged an Android USB kernel crash; currently learning VT-x and VM-exits.",
+   "byteAria": "28-byte ASCII explorer",
+   "byteWord": "Byte",
+   "blogAll": "All posts",
+   "aboutLead": "I’m <strong>INTENTION</strong>, also known as <strong>kano</strong>.<br>I write clients, take software apart, and decide how things get built.",
+   "aboutP1": "Before a large feature I write the limits down first: may the download grow, do the licences fit, what happens when an old version meets new data. Then I try the part most likely to fail, and only after that settle on the route.",
+   "aboutP2": "As a project grows, more of the time goes into structure. NeriPlayer is the main app plus 16 modules of its own. Module dependencies, function length and maintainability all have limits, and CI blocks a merge that goes over. The architecture docs and research notes live in the same repository, in Chinese and English.",
+   "aboutP4": "The projects and notes are public. Please open an issue for project problems, or find me on Telegram to chat.",
+   "copy": "Copy GitHub profile",
+   "copied": "Copied",
+   "copyFail": "github.com/cwuom",
+   "backTop": "Back to top",
+   "cmdPlaceholder": "Search work, articles, skills…",
+   "cmdAria": "Search quick actions",
+   "cmdEmpty": "No matching results.",
+   "cmdKeys": "↑ ↓ Navigate · Enter Open",
+   "cmdClose": "Close quick navigation",
+   "cmdTheme": "Toggle light / dark theme",
+   "cmdMotion": "Pause / resume animations",
+   "cmdLang": "Switch to Chinese",
+   "cmdGo": "Jump to section",
+   "statsTitle": "GitHub and channel numbers",
+   "subchannelTitle": "Project update channels",
+   "contactEmail": "Email, preferred",
+   "contactTelegram": "Telegram, preferred",
+   "contactChannel": "My channel",
+   "contactDirectNote": "DMs restricted?",
+   "contactDirect": "Message me via channel",
+   "contactBusiness": "Commercial work",
+   "contactQuote": "Please lead with an offer.",
+   "contactQuoteBody": "Include your specific requirements, deliverables, and timeline so I can evaluate the fit.",
+   "contactBoundary": "No exchange of Mainland China contact methods for non-commercial inquiries.",
+   "contactBoundaryTitle": "Boundaries",
+   "contactResources": "Code and research notes",
+   "p.neri.status": "Actively developed",
+   "p.neri.tagline": "A music player for Android and iPhone",
+   "p.neri.summary": "Local files, several online sources and your own music server share one queue. Lyrics light up word by word, vocals are removed on the phone in real time, and several devices at home can play in step. Playlists and statistics are only written to the user’s own GitHub or WebDAV.",
+   "p.neri.description": "The Android app is written in Kotlin with Jetpack Compose and Media3, split into the main app and 16 modules of its own. The iPhone app is still a preview: its interface is SwiftUI, while sync, mods and Listen Together compile the Android source directly. The download is about 23 MB, and the models for vocal removal and word-timed lyrics come on demand.",
+   "p.neri.features": [
+    [
+     "Multiple sources",
+     "Local files, Platforms A, B and C, and Navidrome / OpenSubsonic servers share one queue. Playlists on a server can be edited in place, its radio stations play, and favourites sync both ways."
+    ],
+    [
+     "Sync",
+     "Playlists, favourites, history and statistics go into the user’s own GitHub repository or WebDAV. The archive format is in its fifth version, a base plus patches; playing one song uploads less than 1 KB."
+    ],
+    [
+     "Lyrics",
+     "LRC, YRC and TTML with translations and romanisation, adjustable offset and tap to seek. Plain lyrics can be aligned word by word on the phone."
+    ],
+    [
+     "Vocal removal",
+     "Vocals and accompaniment are separated in real time, each with its own volume. Supported Snapdragon phones use the NPU, others the CPU."
+    ],
+    [
+     "USB exclusive and effects",
+     "A USB audio output of its own bypasses the system mixer and talks to an external DAC directly. There is also an equaliser, loudness, channel balance and fades."
+    ],
+    [
+     "Mods",
+     "JavaScript mods can add a whole platform, new pages, a different home screen, sound processing and lyric edits. Scripts run in an isolated process with no system permissions, and without mods no extra process exists."
+    ],
+    [
+     "iPhone and iPad",
+     "Needs iOS 18, with separate layouts for a foldable that is closed, open or half folded. Playback, word-timed lyrics, vocal removal, Listen Together, sync and mods are all there."
+    ],
+    [
+     "Listen Together",
+     "Room state lives in Durable Objects; the client handles clock offset, drift and reconnects."
+    ],
+    [
+     "Structure and diagnostics",
+     "Module dependencies and maintainability have budgets checked by CI. The app records crashes, ANRs and logs, and has a safe mode."
+    ]
+   ],
+   "p.neri.note": "Runs on Android 9 and later, in 15 interface languages. The iPhone app is not fully tested yet and has only been tried in the simulator. Online sources need an account on the platform, and music servers are still a preview.",
+   "p.knhv.status": "Research in progress",
+   "p.knhv.tagline": "Windows x64 / Intel VT-x research driver",
+   "p.knhv.summary": "Turns on Intel VT-x in a Windows system that is already running, to watch the processor enter and leave the virtual machine.",
+   "p.knhv.description": "KanoHypervisor investigates Intel VT-x late-launch virtualization on Windows x64, covering processor state transitions, VM-exit dispatching, multi-processor teardown, and software contract models for nested VMX, EPT, and timing.",
+   "p.knhv.features": [
+    [
+     "Late-Launch & Multi-Core Teardown",
+     "Initiates VT-x virtualization dynamically from a running Windows x64 kernel, managing per-core VMX lifecycles, host/guest state snapshots, and clean multi-processor exit routines."
+    ],
+    [
+     "VM-Exit & Software Contract Models",
+     "Intercepts and dispatches VM-exits triggered by CPUID, MSR accesses, and control register events, pairing VMCS setup with verifiable software contract models for EPT, clocks, and nested VMX."
+    ],
+    [
+     "Layered Verification & Target Bring-Up",
+     "Separates host-side unit tests and software contract checks from live hardware debugging on isolated target machines, keeping low-level state transitions reproducible."
+    ]
+   ],
+   "p.knhv.note": "In research and bring-up phase; requires an isolated test machine with Intel VT-x enabled and test-signing configured.",
+   "p.ono.status": "Open source",
+   "p.ono.tagline": "Xposed extension for an NT-architecture client",
+   "p.ono.summary": "Features work on the protocol itself: a pushed message is opened, edited and packed again before the client gets to see it.",
+   "p.ono.description": "An Xposed extension for an NT-architecture client. Most features leave the interface alone and read or write the Protobuf messages the client exchanges: pushes, requests and responses can all be inspected, and edited when needed.",
+   "p.ono.features": [
+    [
+     "Ahead of the client",
+     "The hook sits where the client’s kernel receives pushes. When a recall notice arrives, ONO records who recalled which message, sets the sequence number inside to 1, encodes the notice again and lets it through. The client handles it as usual and the original message stays."
+    ],
+    [
+     "Two channels to cover",
+     "A recall arrives either as a push of its own or in a batch inside a sync packet. The first gets its number changed; the second has the batch emptied before it goes through. Group recalls also carry 7 bytes in front of the Protobuf that are cut off first and put back afterwards."
+    ],
+    [
+     "Unknown fields survive",
+     "Decrypting a group message works on the raw field set: only the text part is replaced and every other element is carried over into the new packet."
+    ],
+    [
+     "Reads without a schema",
+     "A small generic parser needs no .proto file. It tries each run of bytes as a nested message, then as UTF-8 text, keeps hex if both fail, and prints the result as JSON."
+    ],
+    [
+     "Looks again after host updates",
+     "Obfuscated methods are found by trait with DexKit. Results are cached per host version and looked up again when it changes."
+    ]
+   ],
+   "p.ono.note": "Requires activation within a compatible Xposed framework; feature availability depends on the specific client build.",
+   "p.desktop.status": "Actively developed",
+   "p.desktop.tagline": "NeriPlayer for Windows, macOS and Linux",
+   "p.desktop.summary": "The interface is Vue 3, the sound is Rust, and Tauri 2 holds them together. Large lyrics light up word by word and can float above other windows. It shares playlists with the phone and joins the same listening room.",
+   "p.desktop.description": "NeriPlayer for the computer, written with Tauri 2, Vue 3 and Rust. It runs as two processes: the page only draws the interface, while platform requests, files and playback belong to Rust. Online sources, the local library, your own music server, word-timed lyrics, karaoke, Listen Together and sync are all here, and the installers are about 45 to 57 MB.",
+   "p.desktop.features": [
+    [
+     "Sound never passes the page",
+     "Symphonia decodes common formats and FFmpeg takes the rest, then a C++ DSP chain, then cpal. The playback thread runs at raised priority and carries on when you swap headphones."
+    ],
+    [
+     "Effects and exclusive output",
+     "29 presets, a 10-band equaliser and AutoEQ headphone corrections, remembered separately for headphones and speakers. Windows can take over the sound card."
+    ],
+    [
+     "Your own server",
+     "Connect Navidrome or any OpenSubsonic server and browse by album, song or artist. Playback and downloads use the original files."
+    ],
+    [
+     "Shares with the phone",
+     "Vocal removal and word alignment use the same models and C++ as the Android app, and song moods travel with the listening statistics. Sync fields match Android one by one, and an unknown field stops the sync instead of being lost on write."
+    ],
+    [
+     "A way back from errors",
+     "Broken graphics drivers trigger a restart with compatible rendering, a dead web view reloads, and a power cut during an update restores a working version on the next start."
+    ],
+    [
+     "Three systems",
+     "Each difference lives in one module and calls the system directly where it can. All four targets compile in CI."
+    ],
+    [
+     "Engineering checks",
+     "Crate dependencies follow an allow-list. Command definitions, registration and front-end calls must agree, and a function with a CRAP score above 9 fails."
+    ]
+   ],
+   "p.desktop.note": "Free and open source under GPL-3.0. The installers carry no paid signature, so the first launch needs manual approval. On Linux the animated background flickers when it changes and is off by default; leave it off if you are sensitive to flicker.",
+   "p.wekit.status": "Archived",
+   "p.wekit.tagline": "Xposed module framework for a very widely used app",
+   "p.wekit.summary": "The point is the architecture. Repeated work lives in the framework, so a new feature is only the few lines that make it different.",
+   "p.wekit.description": "An Xposed module framework for a very widely used app. Loading, registration, lookup, caching, switches and error isolation are handled once; a feature only describes the method it needs and what to do with it. The repository is archived and stays up for reference.",
+   "p.wekit.features": [
+    [
+     "Features mind their own business",
+     "Each feature is one class: an annotation, the traits of the method it needs, and what to do once found. Keeping recalled messages takes a 33-line file."
+    ],
+    [
+     "Registered at build time",
+     "Annotations are scanned during the build to generate the full list. The settings page groups switches by the path in the annotation, so a new feature needs no change to either."
+    ],
+    [
+     "One cache per feature",
+     "Lookup results are stored feature by feature. A host update clears them all; when only the module changes, hashes computed at build time show which lookups have to run again."
+    ],
+    [
+     "Errors stay local",
+     "The base class catches exceptions at load time and in every callback and files them under the feature. A broken cache or a missing method skips that one feature while the others load."
+    ],
+    [
+     "A separate loading layer",
+     "The old Xposed API and the newer LSPosed one each get an adapter that leads to the same entry point. The code above does not need to know which one it runs on."
+    ]
+   ],
+   "p.wekit.note": "Archived, GPL-3.0; the framework stays up for reference. Runs offline, with no hot updates.",
+   "p.chiralgrid.status": "Early work",
+   "p.chiralgrid.tagline": "Molecular structure and chiral carbon viewer",
+   "p.chiralgrid.summary": "Reads .mol files, draws the molecule over a grid, and lets you practise finding chiral carbons.",
+   "p.chiralgrid.description": "An interactive chemistry visualization utility written in Python. It parses atom coordinates and bond tables from standard .mol files, renders gridded molecular diagrams via Pillow, and checks user answers for chiral carbon locations in a Tkinter GUI.",
+   "p.chiralgrid.features": [
+    [
+     ".mol Parsing & 2D Rendering",
+     "Reads atomic coordinates and bond connectivity directly from .mol files, using Pillow to draw clear 2D skeletal structures on the canvas."
+    ],
+    [
+     "Grid Mapping & Interactive Quizzing",
+     "Overlays numbered coordinate grids onto rendered molecules, maps chiral carbon centers to specific grid cells, and validates user input in real time."
+    ],
+    [
+     "Customizable Visual Parameters",
+     "Allows tuning of atom label sizes, bond stroke widths, grid density, and export resolution to generate practice sheets of varying difficulty."
+    ]
+   ],
+   "p.chiralgrid.note": "Early desktop utility; runs on Python 3 with Tkinter and Pillow.",
+   "p.chiralcaptcha.status": "Early work",
+   "p.chiralcaptcha.tagline": "A molecular captcha demo for Android",
+   "p.chiralcaptcha.summary": "A captcha about chiral carbons: tap the right atoms in the molecule to pass.",
+   "p.chiralcaptcha.description": "An early Android graphics and interaction experiment that parses embedded .mol molecular data, dynamically scales and draws organic structures on Canvas, and verifies users by comparing tapped atom IDs against the target chiral carbon set.",
+   "p.chiralcaptcha.features": [
+    [
+     "On-Device Molecular Rendering",
+     "Brings .mol file parsing to Android, dynamically scaling bond lengths and atomic layouts to draw molecular verification prompts on a mobile Canvas."
+    ],
+    [
+     "Atom Selection & Set Verification",
+     "Maps canvas taps to the nearest atoms to record selected atom IDs, comparing the selection directly against the molecule's chiral carbon set upon check."
+    ]
+   ],
+   "p.chiralcaptcha.note": "Early Android prototype exploring custom canvas drawing and verification interactions.",
+   "stack.kernel.label": "Drivers and memory",
+   "stack.kernel.body": "I wrote MemoryAccessWDM, a Windows driver that manages TCP sessions over WSK, handles asynchronous I/O with IRP completion routines, and implements process lookup, address validation, cross-process memory access and PEB/LDR module walking.",
+   "stack.kernel.note": "Along the way I paid attention to object reference counts, cleanup on error paths and releasing resources on unload.",
+   "stack.reverse.label": "Binaries and runtime",
+   "stack.reverse.body": "On ARM64 I mostly use IDA, hardware breakpoints and Frida logs, with angr to help with flattened control flow, working back from where results are written. On x64 I've used Zydis, VEH and MASM to look at instructions and registers.",
+   "stack.reverse.note": "I try to check static analysis, runtime snapshots and reproducible samples against each other.",
+   "stack.usb-kernel.label": "USB and crash debugging",
+   "stack.usb-kernel.body": "While debugging exclusive audio playback I ran into a vendor kernel issue: with the main process and an :exclusive_holder process both claiming exclusive USB access through the native bridge in one APK, the QMI workqueue and xHCI sideband call stacks led to a null-pointer crash in the kernel on some devices.",
+   "stack.usb-kernel.note": "It ended up as a minimal reproduction.",
+   "stack.virtualization.label": "Processor state",
+   "stack.virtualization.body": "KNHV is my research project for learning Intel VT-x: trying late-launch, VMCS setup and VM-exit dispatch on Windows x64, along with capability checks, multi-core teardown, and software models for nested VMX, EPT and timing.",
+   "stack.virtualization.note": "Still at the bring-up stage, debugged on an isolated test machine.",
+   "stack.xposed.label": "Hosts and extensions",
+   "stack.xposed.body": "WeKit is a module framework: loading, registration, lookup, caching and error isolation are each written once, and a feature minds its own business. ONO goes down to the protocol of an NT-architecture client, opening, editing and repacking its Protobuf messages.",
+   "stack.xposed.note": "The hosts update often, so a lot of the work is keeping the extensions working across versions.",
+   "stack.android.label": "Playback, lyrics and downloads",
+   "stack.android.body": "NeriPlayer is written in Kotlin with Compose and coroutines, split into the main app and 16 modules of its own. Playback runs on Media3, which handles multi-source queues and recovery after errors; local scanning, playlists, offline downloads and caching are managed separately.",
+   "stack.android.note": "It also has USB exclusive output, a mod system in an isolated process and crash diagnostics. The iPhone preview has a SwiftUI interface over a core compiled from the Android source.",
+   "stack.audio.label": "Cross-platform audio",
+   "stack.audio.body": "The desktop NeriPlayer uses Vue 3 and TypeScript for the interface and calls a Rust audio core through Tauri 2. Decoding uses Symphonia and FFmpeg and output goes through cpal, with DSP effects, synced lyrics and system media controls.",
+   "stack.audio.note": "The sound keeps going when the page crashes. Works on Windows, macOS and Linux.",
+   "stack.sync.label": "Sync and state",
+   "stack.sync.body": "Sync goes through the user’s own GitHub or WebDAV. The archive format is in its fifth version: Protobuf records compressed with ZSTD, a base plus patches, and replacing the manifest as the only commit step. Listen Together uses WebSockets and Durable Objects for room queues, clock offset and reconnects.",
+   "stack.sync.note": "The main problems are concurrent writes, deletion records and merging play counts.",
+   "stack.rendering.label": "Visuals and data",
+   "stack.rendering.body": "NeriPlayer renders a fluid background with GLSL/AGSL from audio levels and cover colors, and word-by-word lyrics follow playback. Earlier experiments include 2D grid drawings of molecules, loading PhysX triangle meshes on x64, and a UE5/C++ game source experiment.",
+   "stack.rendering.note": "Mostly things I tried while learning.",
+   "siteTitle": "INTENTION — reverse engineering, security and client engineering",
+   "metaDescription": "Personal site of INTENTION (kano): reverse engineering and security, client engineering, technical direction and on-device models. The main project is NeriPlayer, an open-source music player.",
+   "heroStatement": "I build apps,<br>I take them apart,<br>and I <em>set the direction</em>.",
+   "heroDesc": "From architecture and protocols down to on-device models and kernel drivers: I work out the route first, then see it through. My main project is NeriPlayer, an open-source music player.",
+   "heroAlias": "INTENTION, also kano",
+   "heroRole": "Reverse engineering and security, client engineering, technical direction",
+   "explore": "See the work",
+   "contactCta": "Contact me",
+   "lensHint": "Move the pointer to read a day and look behind the letters",
+   "lensHintTouch": "Press and hold the circle to drag it",
+   "workTitle": "Work",
+   "workEnd": "Everything else, from issues to releases, lives on GitHub.",
+   "showing": "Showing",
+   "agOk": "Tunnel up, egress verified",
+   "agTripped": "Fuse tripped: local allowlist only",
+   "agRecover": "Recovering, good heartbeats",
+   "agTrip": "Simulate a Wi-Fi switch",
+   "agCaption": "A heartbeat every 2 seconds. When the network changes, cut first and verify after.",
+   "agChart": "AIGuard heartbeat and fuse illustration",
+   "fcAria": "Choose a fan profile",
+   "fcSystem": "System",
+   "fcLibrary": "Library",
+   "fcQuiet": "Quiet",
+   "fcBalanced": "Balanced",
+   "fcPerformance": "Performance",
+   "fcMax": "Max",
+   "fcSystemD": "Hands off, macOS decides",
+   "fcLibraryD": "Capped at 0.12, about 2830 RPM on a 14\" M5",
+   "fcQuietD": "Capped at 0.30, fine for dorms and offices",
+   "fcBalancedD": "Follows a curve above 60°C, cooling earlier than macOS",
+   "fcPerformanceD": "Ramps up from 50°C to cut throttling",
+   "fcMaxD": "Full speed, 6574 RPM measured on M5",
+   "fcCurve": "by temp",
+   "knhvRun": "Run CPUID",
+   "knhvGuest": "Guest Windows",
+   "knhvRoot": "VMX root handler",
+   "knhvCpu": "Processor",
+   "knhvCaption": "A sensitive instruction causes a VM-exit. The layer in the middle handles it, then lets the system carry on.",
+   "knhvExit": "VM-exit: CPUID",
+   "knhvHandle": "Handled, registers written back",
+   "knhvResume": "VMRESUME, back to the guest",
+   "researchTitle": "Reversing & security",
+   "researchDesc": "I have taken apart device fingerprints, dynamic signatures and login protocols, and I build isolation and leak protection into my own projects. App names are removed from every write-up.",
+   "byteHeading": "28 bytes",
+   "byteFoot": "Scroll and the bytes turn back into characters. Or pick one to see its hex, binary and character.",
+   "byteScan": "Scan byte by byte",
+   "readArticle": "Read the write-up",
+   "blogTitle": "Lately",
+   "aboutTitle": "About",
+   "aboutP3": "I started out writing Xposed modules, which is where my first followers came from. I have kept at reverse engineering ever since: device fingerprints, dynamic signatures, login protocols. What I learn there goes back into my own projects, such as isolating mods and cutting traffic first when the network changes.",
+   "stackTitle": "Call stack",
+   "stackIntro": "It starts with drawing the interface and calls its way down to the processor. The stack grows downward and gets darker with depth. Open a frame to see where I used it.",
+   "stackZone1": "Application",
+   "stackZone2": "Runtime",
+   "stackZone3": "Kernel",
+   "stackZone4": "Virtualization",
+   "stackSources": "Sources",
+   "contactTitle": "Get in touch",
+   "contactIntro": "Email and Telegram are fastest. Tell me what you want to build and I’ll read it carefully.",
+   "cmdLab": "Byte inspector",
+   "p.aiguard.status": "New, early build",
+   "p.aiguard.tagline": "Keeps chosen traffic off the local connection",
+   "p.aiguard.summary": "mihomo and TUN take over the traffic with a system firewall underneath. On a network change, wake-up or core crash, it disconnects first.",
+   "p.aiguard.description": "AIGuard has one job: make sure traffic for designated AI and cloud services never leaves through the local default interface. It bundles the mihomo core, takes over traffic with a TUN device and puts an OS-level firewall (pf, iptables or WFP) underneath, so a crashed core or a hijacked route fails closed. macOS is the main client; Android (KernelSU) and Windows are early builds.",
+   "p.aiguard.features": [
+    [
+     "The fuse",
+     "A TLS connection stays open through the tunnel and is probed every 2 seconds, checking the egress region each time. Two failures in a row, an egress in an excluded region or reachable public IPv6 trips the fuse: only ~6,000 local IPv4 ranges stay reachable until 4 good heartbeats in a row."
+    ],
+    [
+     "Sleep and network changes",
+     "Everything is cut before the lid closes; at least 8 seconds after wake the same checks run. Wi-Fi or IP changes skip debouncing and go straight to the allowlist. If the core exits or the TUN route is lost, the core is rebuilt after 8 seconds."
+    ],
+    [
+     "No DNS or IPv6 leaks",
+     "Every network service resolves through the TUN address; designated AI domains only ever get fake IPs and are never resolved locally. Plain DNS on 53/853 trying to bypass the TUN is dropped. IPv6 is disabled on every interface, rejected at the firewall and probed every 30 seconds."
+    ],
+    [
+     "Rules and processes",
+     "14 categories and 440+ rules cover AI providers, coding tools and risk, auth and telemetry endpoints, each toggled on its own. On a trip, target AI processes are matched by whole words; for node and python only the running script counts, so arguments like vim ~/.claude/x are left alone."
+    ]
+   ],
+   "p.aiguard.note": "macOS 26+ on Apple Silicon is the main client; Android 10+ needs KernelSU or Magisk, and Windows 10 21H2+ is an early build. The UI is in Chinese for now. GPL-3.0.",
+   "p.macsteward.status": "New, actively updated",
+   "p.macsteward.tagline": "Mac fans, processes, ports and Finder menus",
+   "p.macsteward.summary": "Controls the fans by situation, points out memory leaks, leftover processes and forgotten dev servers, and adds a set of tools to the Finder context menu.",
+   "p.macsteward.description": "MacSteward (called FansCtrl up to 1.4.0) controls the fans on Apple Silicon and Intel Macs, keeps an eye on the memory, processes and local services that pile up on a Mac that stays on for days, and adds a set of file tools to Finder's context menu through a Finder Sync extension. The main window has overview, resources, ports and services, Finder menu, profiles and settings pages, plus a menu bar panel, built in stock SwiftUI with Liquid Glass on macOS 26. Speeds are fractions of each fan's min-to-max range, so one profile works across Macs. On a MacBook Pro M5 the Max profile measured 6574 RPM.",
+   "p.macsteward.features": [
+    [
+     "Six profiles plus Smart",
+     "System, Library, Quiet, Balanced, Performance and Max, plus Smart, which switches between four of them by smoothed CPU load, power source and thermal pressure, stepping up after 8 s and down after 45 s. \"Quiet first\" keeps Smart between Library and Quiet."
+    ],
+    [
+     "Suppress for 60 seconds",
+     "When the fans suddenly get loud, they drop to this Mac's minimum RPM for 60 seconds, giving you time to quit whatever is hogging the CPU. It ends early at 103°C, followed by a cooldown of twice the run time, up to 120 s, so suppressions can't be chained."
+    ],
+    [
+     "Runaway processes and one-click tidy",
+     "Helpers are grouped under their app and watched continuously. Sustained background CPU, memory growing by more than 512 MB within 10 minutes (a likely leak), windowless apps holding memory, and processes left behind after their app quit are flagged, and every group gets a category such as Development, Services or Everyday. One-click tidy closes every Finder window, quits apps with no windows and ends leftover processes, after you confirm. Finder, Dock and other system processes are always protected."
+    ],
+    [
+     "Ports and local services",
+     "Lists every listening TCP and UDP port with the process, purpose, uptime and who can reach it: this Mac only, one interface, or every device on the network. One GET / per local port recognizes Vite, Next.js, Django, Jupyter, Ollama and other dev servers and shows their project folder, without the system proxy or cookies. Dev servers running for more than a day are highlighted, and a port lookup shows who holds a port and the nearest free one."
+    ],
+    [
+     "Finder context menu",
+     "New File (Word, Excel and PowerPoint are real empty documents, and any file can be a template); open in Terminal, iTerm2, Ghostty, VS Code, Cursor, Xcode, the JetBrains IDEs and more; Copy To, Move To, Cut and Move Here, with no overwrites on name clashes. Convert images to JPEG, PNG, HEIC, WebP or ICNS, or make an AppIcon set; compress to ZIP or 7z, extract rar and others, and fix garbled names from Windows zips. File hashes, pin to screen, folder icons and disk usage are there too. The default menu is short, and every item can be toggled, renamed and reordered."
+    ],
+    [
+     "The extension only builds the menu",
+     "The Finder extension runs in the App Sandbox and only builds the menu; a click sends the action and selected paths to the app over a Mach message port, and the app does the work. Its entitlements allow looking up that one port name, so other sandboxed apps can't send actions on its behalf. Where Finder shows no extension menu, such as iCloud Drive or OneDrive, use middle-click or modifier + right-click instead."
+    ],
+    [
+     "Safety limits",
+     "Only the daemon writes to the SMC; its socket accepts three commands and checks every peer with getpeereid. At 108°C or critical thermal pressure the fans go to max. Without a trustworthy temperature, before sleep, on exit or on uninstall, automatic control comes back."
+    ],
+    [
+     "Close to zero cost",
+     "The daemon uses about 8 MB and almost no CPU. System runs no timer; other profiles sample every 2 seconds. Once the main window and menu bar panel are closed, the app stops waking up."
+    ]
+   ],
+   "p.macsteward.note": "Requires macOS 15 or later. Tested on a MacBook Pro M5; Intel support follows the SMC spec and is covered by unit tests but hasn't run on real Intel hardware yet. The UI comes in English and Chinese and follows the system language; upgrading from FansCtrl replaces the old service and carries your settings over. MIT.",
+   "dkCaption": "Open the window for full-size screenshots. Covers and songs shown are samples.",
+   "pbRun": "Play again",
+   "pbCaption": "A trimmed recall notice. With the number set to 1, the client keeps the original message.",
+   "pbAria": "The 21 bytes of a recall notice. Changing the message number from 48213 to 1 leaves 19 bytes, and four enclosing lengths are recomputed",
+   "wkCaption": "The names in the host are made up to stand for obfuscated methods.",
+   "wkAria": "WeKit in three layers: features on top, the framework in the middle, the host below. After a host update all method names change, the framework looks again and the features stay as they are",
+   "cgName": "2-bromo-3-chlorobutane",
+   "cgAnswer": "Chiral carbons in cells",
+   "cgCaption": ".mol file → structure → numbered grid → cells holding chiral carbons.",
+   "cgAria": "Skeletal formula of 2-bromo-3-chlorobutane on a numbered grid; cells C3 and D4 each hold a chiral carbon",
+   "ccPrompt": "Tap every chiral carbon",
+   "ccName": "2-bromo-3-methylpentane",
+   "ccVerify": "Verify",
+   "ccPass": "Verified",
+   "ccFail": "Not quite, try again",
+   "ccAtom": "Carbon atom",
+   "ccHint": "Try it: selected carbons light up, then press Verify.",
+   "agEgress": "region checked",
+   "agDirect": "default route",
+   "fcTabsAria": "MacSteward features",
+   "fcTabFan": "Fans",
+   "fcTabProc": "Processes",
+   "fcTabClean": "Tidy up",
+   "fcProcHead": "Helpers are grouped under their app, ranked by sustained use and growth",
+   "fcProcLeakName": "Browser renderer ×6",
+   "fcLeakTitle": "Memory keeps growing",
+   "fcLeakDetail": "Grew 1.2 GB in 10 minutes, possibly a leak",
+   "fcProcCpuName": "node (build)",
+   "fcCpuTitle": "Sustained CPU in the background",
+   "fcCpuDetail": "92% average over 30 s, not in the foreground",
+   "fcProcOrphanName": "Update helper ×3",
+   "fcOrphanTitle": "Parent app has quit",
+   "fcOrphanDetail": "The app is gone, its background processes are not",
+   "fcProcOkName": "Editor",
+   "fcProcNote": "Finder, Dock, WindowServer and other system processes are always protected and never suggested for quitting.",
+   "fcCleanFinder": "Close all Finder windows",
+   "fcCleanFinderD": "Finder keeps running; desktop and files are untouched",
+   "fcCleanApps": "Quit apps with no windows (2/3)",
+   "fcCleanAppsD": "Music and messaging apps stay unchecked by default",
+   "fcCleanOrphans": "End leftover background processes (1)",
+   "fcCleanOrphansD": "You confirm before anything runs",
+   "fcCleanRun": "Tidy up now",
+   "fcCleanDone": "Done",
+   "fcMemUsed": "Memory used",
+   "fcWin1": "Downloads",
+   "fcWin2": "Documents",
+   "fcWin3": "Projects",
+   "fcWin4": "Screenshots",
+   "fcClosedWins": "4 Finder windows closed",
+   "p.micbypass.status": "New",
+   "p.micbypass.tagline": "Keep Bluetooth headsets on A2DP during voice calls",
+   "p.micbypass.summary": "When an app starts a voice call, Android switches the headset to narrowband. MicBypass drops that request inside the system framework, so the headset keeps playing in stereo and the phone’s microphone picks up your voice.",
+   "p.micbypass.description": "MicBypass is a root module for Android that stops selected apps from switching a Bluetooth headset to its call profile (HFP/SCO or LE Audio). The recommended Xposed mode is scoped to System Framework, only acts while A2DP is connected and injects nothing into the target apps. Without LSPosed, Regular mode disconnects the headset's HFP while a selected app is in use and restores it afterwards. Cellular calls are never touched, and the app has no network permission.",
+   "p.micbypass.features": [
+    [
+     "Stopped in the framework",
+     "Hooks AudioDeviceBroker.setCommunicationRouteForClient: while A2DP is connected, the device requested by a target UID is dropped, so no SCO link is set up and A2DP is not paused. Requests from startBluetoothSco, setSpeakerphoneOn and setCommunicationDevice to SCO, LE Audio, speaker or earpiece all end there."
+    ],
+    [
+     "Call mode rewrite",
+     "In both the Java adapter and the native layer of AudioSystem.setPhoneState, MODE_IN_COMMUNICATION becomes MODE_NORMAL for target UIDs. AOSP removes A2DP from the phone strategy during a call, so this is what keeps call audio on A2DP."
+    ],
+    [
+     "Call volume and ducking",
+     "Call volume from 10% to 500% applies to the target's voice tracks only; above 100%, a limiter-backed LoudnessEnhancer adds gain. During a call, VolumeShaper ducks music and games, including the next short video's new player, and ramps them back to 100% after hang-up."
+    ],
+    [
+     "Regular mode",
+     "No LSPosed needed: while a target app is active, the headset's HFP connection policy is set to FORBIDDEN. The original policy is written to disk first and restored from there. The system module is built inside the app and installs into /system/priv-app with a permission allowlist."
+    ],
+    [
+     "Crash guard",
+     "Every callback in system_server swallows its own errors and lets the original call through; the worst case is that MicBypass stops working. Risky operations leave a marker on disk first, and if the system dies within 20 seconds the feature is off at the next boot. The preferred device of the communication strategy is never changed, since that crash-loops Telecom on some ROMs."
+    ],
+    [
+     "Config and diagnostics",
+     "The app talks to the hook through an ordered broadcast guarded by a signature permission, and the hook replies with its status. A one-tap diagnostic report can be copied, shared or saved to Downloads; on Android 13+ the app language can differ from the system."
+    ]
+   ],
+   "p.micbypass.note": "Xposed mode needs Android 12–17 and LSPosed (API 93+); Regular mode supports Android 10–17. Both need Magisk, KernelSU or APatch, and only act while an A2DP output is connected. English and Simplified Chinese, MIT, use at your own risk.",
+   "mbAria": "MicBypass takeover switch",
+   "mbOn": "Takeover on",
+   "mbOff": "Takeover off",
+   "mbStateOn": "Taken over · headset stays on A2DP",
+   "mbStateOff": "Not taken over · headset forced to HFP",
+   "mbCodecOn": "Stereo · media quality",
+   "mbCodecOff": "Mono · narrowband",
+   "mbChart": "Route diagram: a calling app asks for Bluetooth SCO, MicBypass drops the requested device inside system_server, the headset stays on A2DP and the phone mic records.",
+   "mbApp": "VoIP app",
+   "mbHeadset": "Headset",
+   "mbPhoneMic": "Phone mic",
+   "mbHeadsetMic": "Headset mic",
+   "mbSpectrum": "Audio bandwidth in the headset",
+   "mbCaption": "While A2DP is connected, the switch to SCO is dropped inside system_server: the headset keeps media quality and the phone mic picks up your voice.",
+   "fcTabFinder": "Finder",
+   "fcFwTitle": "Project",
+   "fcFileZip": "assets.zip",
+   "fcFileDoc": "Untitled.docx",
+   "fcMOpen": "Open in App",
+   "fcMConvert": "Convert Image",
+   "fcMMore": "More",
+   "fcMMove": "Move To",
+   "fcMNew": "New File",
+   "fcMWord": "Word Document",
+   "fcMExcel": "Excel Spreadsheet",
+   "fcHudWebp": "Converted to WebP, next to the original",
+   "fcHudDoc": "New blank Word document created",
+   "fcFgNew": "New File",
+   "fcFgNewD": "Real empty Office documents; any file can be a template",
+   "fcFgOpen": "Open in App",
+   "fcFgOpenD": "Terminal, iTerm2, Ghostty, VS Code, Cursor, Xcode, JetBrains…",
+   "fcFgImg": "Images and archives",
+   "fcFgImgD": "To WebP, HEIC, ICNS; garbled names fixed on extract",
+   "fcFgTools": "File tools",
+   "fcFgToolsD": "Hashes, pin to screen, folder icons, disk usage…",
+   "fcFinderNote": "The sandboxed extension only builds the menu; the app does the work. Where iCloud Drive shows no extension menu, use middle-click or modifier + right-click.",
+   "legendCount": "GitHub counted <strong>{n}</strong> contributions over the past year.",
+   "legendLine": "Each line is one day. The taller it is, the more I did that day.",
+   "legendPair": "Each line is two days. The taller it is, the more I did.",
+   "dayCount": "{date}: {n}",
+   "numbersStars": "<strong>{n}</strong> stars",
+   "numbersFollowers": "<strong>{n}</strong> followers",
+   "numbersTelegram": "<strong>{n}</strong> channel subscribers",
+   "updatedAt": "Updated {time}",
+   "postMinutes": "{n} min",
+   "postNew": "Just published",
+   "postLanguage": "In Chinese",
+   "logTitle": "Code",
+   "logPush": "pushed new commits",
+   "logRepo": "new repository",
+   "logRelease": "released {tag}",
+   "logAll": "GitHub profile",
+   "workDesc": "The first few change almost every day. The last two are small things from my early days.",
+   "factStars": "{n} stars",
+   "factRelease": "{tag}, released {date}",
+   "factPush": "updated {date}",
+   "ml": "On-device ML",
+   "route": "Direction",
+   "routeTitle": "Technical direction",
+   "routeIntro": "Setting a direction means deciding what to try first and when to stop. Everything below is on the public record, including the parts that did not work.",
+   "routeMapTitle": "Removing vocals in real time on a phone",
+   "routeMapHint": "Scroll sideways to follow the whole route",
+   "routeStop": "stopped",
+   "routeMapNote": "0.16 and 4.40 were measured on the validation set. Later SDR figures are means over the 50 test songs of MUSDB18-HQ; higher is better. The height of the line only hints at quality and is not to scale.",
+   "routeSources": "Full record",
+   "routeRead": "Read more",
+   "rm.runtime.title": "Test the runtime first",
+   "rm.runtime.body": "Before training anything, I ran a model with random weights on the phone. ExecuTorch took 263 ms per window and 113 MB of extra memory, so I went with it.",
+   "rm.onnx.title": "ONNX Runtime",
+   "rm.onnx.body": "447 ms for the same model, with 530 MB of extra memory.",
+   "rm.first.title": "0.16 dB",
+   "rm.first.body": "The first run learned nothing. I looked at 300 samples and only 45% had vocals in them. After changing how samples are drawn, the same number of steps reached 4.40 dB.",
+   "rm.standard.title": "7.69 dB",
+   "rm.standard.body": "The standard tier: 6.61 million parameters, trained from scratch in 9.5 hours, a 26.6 MB download.",
+   "rm.large.title": "A larger model",
+   "rm.large.body": "17.08 million parameters. It trained fine in the end, but doubling the training bought only 1 dB, and training from scratch would not catch up with the good public models.",
+   "rm.switch.title": "10.80 dB",
+   "rm.switch.body": "Change of direction: start from a pruned model someone had published and fine-tune it. With 105 million parameters it became the ultra tier.",
+   "rm.prune.title": "Pruning further",
+   "rm.prune.body": "0.25 dB worse on whole songs, and it saved only 18% of CPU time on the phone.",
+   "rm.qnn.title": "Qualcomm QNN",
+   "rm.qnn.body": "Its runtime may not be redistributed on its own, so it cannot ship with a GPL-3.0 app.",
+   "rm.npu.title": "13.4× real time",
+   "rm.npu.body": "I went around QNN and used the Hexagon backend from llama.cpp to reach the NPU. On a OnePlus 15 it uses 0.21 J per second of audio; a single CPU thread needs 0.51 J.",
+   "rm.retrain.title": "10.90 dB",
+   "rm.retrain.body": "The accompaniment sounded dull, so I spent four more days retraining. Same model size; the loss in the accompaniment went from 3.67 dB down to 2.56 dB.",
+   "rs.align.title": "Plain lyrics, timed word by word",
+   "rs.align.p1": "A small model listens to the original mix, with no vocal separation first. Trained on a cappella singing alone, the first round was off by 3.017 s on average. In the second round it learned from a much larger model and got down to 0.346 s.",
+   "rs.align.p2": "Then I got stuck on lines that were placed wrong with high confidence. Six fixes on a single model did not solve it, so I trained a second one and let the two check each other.",
+   "rs.align.rounds": "Ten training rounds, three released",
+   "rs.align.round": "Round {n}",
+   "rs.align.released": "released",
+   "rs.align.kept": "not released",
+   "rs.sync.title": "Sync without a server",
+   "rs.sync.p1": "Data lives in the user’s own GitHub repository or WebDAV folder, and the clients merge changes from several devices.",
+   "rs.sync.p2": "V4 uploads large chunks, so touching one record re-sends the whole chunk. V5 stores a base plus patches. It still reads the older formats, and a V3 or V4 client that meets the new one stops and leaves it alone.",
+   "rs.sync.chart": "Upload after playing one song",
+   "rs.sync.v5": "under 1 KB",
+   "rs.sync.note": "Measured against a mock server with the same library of about 2,900 songs.",
+   "rs.quality.title": "Maintainability as a number",
+   "rs.quality.p1": "NeriPlayer had 13 objects that did everything, with 1,902 places elsewhere reaching into them. I turned maintainability into a score that a script can compute, then took the objects apart one pull request at a time.",
+   "rs.quality.p2": "The score went from 23.09 to 93.26. CI recomputes it every time and blocks a merge that falls more than 0.2 below the record.",
+   "rs.quality.chart": "Each line is the score after one refactoring step",
+   "rs.quality.step": "{score} after {pr}",
+   "rs.quality.start": "{score} at the start",
+   "rs.quality.end": "{score} after the latest step",
+   "stack.ml.label": "From training to the phone",
+   "stack.ml.body": "Vocal removal and word-timed lyrics in NeriPlayer run on models I trained. Data selection, distillation, training and evaluation happen on one consumer GPU; the result is exported to ExecuTorch, or rewritten as a ggml graph for Qualcomm NPUs.",
+   "stack.ml.note": "The code, training logs and failed experiments are all public.",
+   "stack.engineering.label": "Architecture, quality gates and releases",
+   "stack.engineering.body": "Module dependencies have an allow-list and a budget. Scripts check function length, complexity and maintainability, and CI blocks changes that make them worse. Releases go through GitHub Actions; the desktop app covers Windows, macOS and Linux.",
+   "stack.engineering.note": "Architecture docs, research notes and benchmark data live in the same repository as the code.",
+   "p.vocal.status": "Research code",
+   "p.vocal.tagline": "Real-time vocal removal on a phone",
+   "p.vocal.summary": "The model behind vocal removal in NeriPlayer, on the phone and on the computer. Data, training, evaluation, export and inference code are all here.",
+   "p.vocal.description": "Splits a song into vocals and accompaniment in real time. The network only estimates the vocals; the accompaniment is the song minus the vocals, so the two always add up to the original. The repository has data selection, training, evaluation and export, plus runtimes for the CPU and for Qualcomm NPUs.",
+   "p.vocal.features": [
+    [
+     "Two tiers",
+     "The standard tier has 6.61 million parameters, is 27 MB and reaches 7.69 dB vocal SDR. The ultra tier has 105 million, 109 MB for the CPU, and reaches 10.90 dB. Both were tested on the 50 songs of MUSDB18-HQ."
+    ],
+    [
+     "Speed on a phone",
+     "The ultra tier runs at 13.4× real time on the NPU of a OnePlus 15 and uses 0.21 J per second of audio; on the NPU of a Xiaomi 14 Pro it runs at 9.5×."
+    ],
+    [
+     "Where it comes from",
+     "The ultra tier is fine-tuned from a published, pruned Mel-Band RoFormer. The standard tier was trained from scratch."
+    ],
+    [
+     "Failures included",
+     "Every experiment is on record, including the ones that were stopped. The released model can be rebuilt from public files."
+    ]
+   ],
+   "p.vocal.note": "The ultra-tier weights are for non-commercial use only. Where the voice is loud and the instruments are soft, small leftovers remain in the accompaniment.",
+   "p.align.status": "Research code",
+   "p.align.tagline": "Turns plain lyrics into word-timed ones",
+   "p.align.summary": "Listens to the original song and finds when each word of the lyrics is sung. Works for Mandarin, Cantonese, Japanese and English.",
+   "p.align.description": "Give it a song and the lyrics you already have, and it returns the time of every word. It does not transcribe, and it needs no vocal separation. Two small models of 1.84 million parameters each listen together, and lines they are unsure about are not shown word by word.",
+   "p.align.features": [
+    [
+     "Small",
+     "The models are 2.3 MB each. The second only checks the first."
+    ],
+    [
+     "Fast",
+     "On a OnePlus 15, one thread handles a four-minute song in 1.3 s, decoding included."
+    ],
+    [
+     "Works without times",
+     "The lyrics may have rough line times or none at all."
+    ],
+    [
+     "Pronunciation table",
+     "A 4 MB table covers Mandarin, Cantonese, English and Japanese, including readings in brackets and numbers."
+    ]
+   ],
+   "p.align.note": "Long wordless repeats are easy to misplace. The README lists the test results and which songs were used for tuning.",
+   "p.kantodo.status": "New project",
+   "p.kantodo.tagline": "To-dos you add in one sentence",
+   "p.kantodo.summary": "Type “remind me to call mom every Friday at 6pm” and it works out what, when and how often. At bedtime it turns the screen grey and locks it on schedule.",
+   "p.kantodo.description": "An Android to-do app. Tasks are added in one sentence; colloquial phrasing, mixed numerals and stray spaces are all fine. Besides repeats and reminders it has a focus timer and a sleep guard that turns the screen grey, locks it on schedule and restores it in the morning.",
+   "p.kantodo.features": [
+    [
+     "One sentence",
+     "Time, repeat, duration, reminder and tags all fit in one sentence, in ten languages."
+    ],
+    [
+     "Repeat rules",
+     "Working days, days off or holidays can be excluded, and the task skipped, postponed or moved earlier."
+    ],
+    [
+     "Sleep detection",
+     "No wristband: it works out when you fell asleep and woke up from screen, unlock and app-usage records, kept on the device."
+    ],
+    [
+     "Two ways to guard",
+     "With KernelSU a system daemon does the work; without it, the app’s own accessibility service does, under the same rules."
+    ]
+   ],
+   "p.kantodo.note": "Needs an arm64 phone with Android 12 or later.",
+   "vsCaption": "The waveform is an illustration. The model only estimates the vocals; the accompaniment is the song minus the vocals. Below: the ultra tier measured on a OnePlus 15, speed relative to real time and energy per second of audio.",
+   "vsAria": "Choose what to hear",
+   "vsMix": "Song",
+   "vsBack": "Accompaniment",
+   "vsVoice": "Vocals",
+   "vsVoiceLabel": "Vocals",
+   "vsBackLabel": "Accompaniment",
+   "vsCpu": "CPU, one thread",
+   "laAria": "Lyrics lighting up word by word as the song plays",
+   "laCaption": "Above, the line time from the lyrics file. Below, the time of each word after alignment. An illustration.",
+   "laLine": "Line",
+   "laWord": "Words",
+   "ktCaption": "Examples from the project’s README.",
+   "ktNext": "Another",
+   "ktTitle": "Task",
+   "ktTime": "Time",
+   "ktMore": "More",
+   "blogSite": "Blog",
+   "vsWave": "Illustrative waveform, vocals above, accompaniment below",
+   "factStar": "{n} star",
+   "sound": "Sound",
+   "researchArea4": "The defending side",
+   "researchArea4D": "Mods in NeriPlayer run in an isolated process with no system permissions, and AIGuard cuts traffic first whenever the network changes. I also traced a remote attestation failure to a mismatched Intel PTT certificate chain.",
+   "caseHard": "Hard part",
+   "caseHow": "Approach",
+   "np.usb.name": "USB exclusive output",
+   "np.usb.hard": "The phone and the DAC keep different time",
+   "np.usb.why": "Bypassing the system mixer means keeping time yourself. The DAC pulls data by its own crystal. At an offset of only 50 parts per million, one hour of playback drifts by 7,938 frames, about 180 ms, and the buffer either overflows or runs dry.",
+   "np.usb.how": "I wrote a UAC1 / UAC2 driver that lives inside the app process. It takes over the device through libusb and adjusts how many frames go into each packet from the feedback the DAC sends back.",
+   "np.usb.phone": "Phone sends at 44.1 kHz",
+   "np.usb.dac": "DAC pulls by its own crystal",
+   "np.usb.free": "Left alone, {m} min in: {n} frames apart",
+   "np.usb.lock": "Packet size follows the feedback, back in step",
+   "np.usb.aria": "Two rows of ticks, the phone above and the DAC below. Left alone they drift apart; with feedback they line up again",
+   "np.vocal.name": "Real-time vocal removal",
+   "np.vocal.hard": "105 million parameters, faster than the song plays",
+   "np.vocal.how": "Qualcomm’s runtime cannot ship with a GPL app, so I used the Hexagon backend of llama.cpp to run on the phone’s NPU. It costs 0.21 J per second of audio.",
+   "np.vocal.big": "13.4×",
+   "np.vocal.unit": "playback speed, OnePlus 15",
+   "np.sync.name": "Sync without a server",
+   "np.sync.hard": "Several devices edit one playlist while offline",
+   "np.sync.how": "Cloud storage only keeps files; it cannot decide who is right. Every addition carries an ID and a deletion only strikes the IDs it has seen, so a late deletion cannot erase a newer song.",
+   "np.sync.big": "544 → 1 KB",
+   "np.sync.unit": "uploaded per song played, now under 1 KB",
+   "np.mods.name": "Mods",
+   "np.mods.hard": "Run other people’s scripts without trusting them",
+   "np.mods.how": "Scripts sit in an isolated process and must ask the main process to act for them. It checks the permission every time, only connects to hosts named in the manifest, and never hands over platform cookies.",
+   "np.mods.big": "0",
+   "np.mods.unit": "system permissions",
+   "np.mods.script": "script",
+   "np.mods.host": "main process",
+   "np.saf.name": "Moving the library",
+   "np.saf.hard": "Move 1,000 songs while the system may kill you",
+   "np.saf.how": "Android’s folder interface has no transactions and every step crosses processes. I verify all the new files and write a journal before deleting the old ones, so a killed move carries on after reopening.",
+   "np.saf.big": "11:50 → 3:18",
+   "np.saf.unit": "to move 1,000 songs",
+   "p.vocal.hard": "A high score does not mean it sounds good. The previous model scored 10.80 dB on vocals, yet pianos and guitars still sounded dull.",
+   "p.vocal.how": "I built extra measures for what the accompaniment was missing and retrained against them, at the same model size.",
+   "p.align.hard": "Some words land in the wrong place while the model is sure of itself, so they cannot be picked out automatically.",
+   "p.align.how": "Six fixes on one model did not solve it. I trained a second one and let the two check each other.",
+   "p.desktop.hard": "The interface is a web page, and web pages stall and crash. The music must not stop with them.",
+   "p.desktop.how": "Decoding, effects and output all live in the Rust process and never pass through the page. If the page dies it reloads to the same screen and position; in the tray the whole interface can be unloaded while the song plays on.",
+   "p.ono.hard": "There is no public documentation, only a run of bytes. Change one number and every enclosing length must be recomputed. Drop a field you don’t understand and the client may reject the message.",
+   "p.ono.how": "Split the bytes into a tree by field number and learn from real traffic what each one means. Change only the one that matters, keep the rest, encode again and hand it back.",
+   "p.wekit.hard": "Every host update scrambles the obfuscated method names. If each feature did its own lookup, caching and crash handling, one update would mean editing them all.",
+   "p.wekit.how": "Move those jobs into the framework, each written once. A feature only says what its method looks like and what to do once it is found.",
+   "p.knhv.hard": "Windows is already running. It has to be moved into a virtual machine without a reboot, and come out intact.",
+   "p.knhv.how": "Each processor enters VMX on its own, and only after every core passes the resource and capability checks. The logic is tested on an ordinary host first, then on an isolated machine.",
+   "p.aiguard.hard": "Traffic leaks in the few seconds when the network changes, the lid closes or the core crashes.",
+   "p.aiguard.how": "Cut first, verify after. There is a heartbeat every 2 seconds, and traffic resumes only after 4 good ones in a row.",
+   "p.kantodo.hard": "Work out when you fell asleep and woke up, without a wristband.",
+   "p.kantodo.how": "It infers this from screen-on, unlock and app usage records, and the data stays on the phone.",
+   "p.macsteward.hard": "It should be quieter, yet macOS itself runs an M5 at only about 2,500 RPM at 90°C. A hand-tuned quiet curve cannot beat that.",
+   "p.macsteward.how": "No curve, just a cap on fan speed. The cap lifts by itself before heavy throttling or when the temperature crosses the limit.",
+   "p.micbypass.hard": "Once an app enters call mode the system drops the high-quality route, so blocking the device switch alone is not enough.",
+   "p.micbypass.how": "Inside the system framework it clears the requested device, then rewrites call mode back to normal.",
+   "p.chiralgrid.hard": "The file lists atoms and bonds. It does not say which carbon is chiral.",
+   "p.chiralgrid.how": "For each carbon it follows the branches and compares them pair by pair. Only when all of them differ is the carbon chiral.",
+   "p.chiralcaptcha.hard": "Atoms are tiny on a phone screen and fingers miss.",
+   "p.chiralcaptcha.how": "It takes the atom nearest to the tap and compares the chosen set with the answer.",
+   "soundTitle": "Sound",
+   "soundIntro": "Scores and ears often disagree. For three problems, here is the cause, the change and the measured difference, with anything unverified marked as such.",
+   "sd.why": "Cause",
+   "sd.how": "Change",
+   "sd.dull.title": "Vocals gone, music dull",
+   "sd.dull.why": "The previous model scored 10.80 dB on vocals, yet pianos and guitars sounded thin and held notes trembled whenever someone sang. The score itself was the problem: lose a quiet overtone completely and the total drops by about half a dB, but the ear is missing a note.",
+   "sd.dull.how": "I built separate measures for how much of the accompaniment is missing and how many held notes are cut, then added a training penalty for notes that suddenly vanish. Same model size, four days of retraining.",
+   "sd.dull.a": "How much of the accompaniment is missing, mean of 50 test songs, lower is better",
+   "sd.dull.b": "Held notes clearly weakened, median of 47 songs",
+   "sd.dull.c": "Blind test on 12 songs: the new one won 10 and tied 2",
+   "sd.dull.note": "I was the only listener, and I heard the build just before release. There was a cost too: extra sound left in the accompaniment rose from 1.65 to 1.80 dB.",
+   "sd.dull.fig": "Illustration. Each line is an overtone. The gaps were taken out along with the vocals; the lighter parts came back after retraining.",
+   "sd.bass.title": "Bass up, everything else down",
+   "sd.bass.why": "With bass at +6 dB the first version feared clipping and lowered the whole song by 5.1 dB. The kick went down and up again for a gain of just 0.19 dB, while vocals and guitars really did get quieter.",
+   "sd.bass.how": "Keep the original and the added bass apart, and trim only the added part when it goes over. The song needs just 1.25 dB of headroom and the kick gains 1.69 dB.",
+   "sd.bass.a": "What the kick actually gained",
+   "sd.bass.note": "Measured on synthetic 48 kHz signals. There has been no formal listening test.",
+   "sd.bass.old": "Before",
+   "sd.bass.new": "Now",
+   "sd.bass.aria": "Choose how bass is handled",
+   "sd.bass.fig": "Illustration: low frequencies on the left, the original song as a ghost.",
+   "sd.rate.title": "Change the rate, lose the treble",
+   "sd.rate.why": "Some USB dongles only accept 48 kHz, so a 44.1 kHz song has to be converted. The first version drew a straight line between neighbouring samples and lost 6.3 dB at 20 kHz.",
+   "sd.rate.how": "A polyphase filter loses only 0.22 dB at 20 kHz, at the cost of less than 1 ms of extra delay.",
+   "sd.rate.a": "Loss at 20 kHz",
+   "sd.rate.note": "Both figures are calculated, not measured on a device.",
+   "sd.rate.fig": "Frequency response from 44.1 to 48 kHz: the old one below, the new one above",
+   "eggDone": "All taken apart.",
+   "eggBack": "Put it back",
+   "eggConsole": "If you opened this, you probably like taking things apart too. The nine letters in the footer can be clicked, and ⌘K knows int3.",
+   "bpHit": "Breakpoint hit, page paused",
+   "bpGo": "Continue",
+   "bpHint": "or press C",
+   "retHint": "Return, frame by frame",
+   "np.vocal.play": "Playback",
+   "np.home.name": "Overview",
+   "np.home.hard": "Songs from everywhere, one queue",
+   "np.home.aria": "Three NeriPlayer player screens. The colour follows the cover, and the coloured part of the progress bar is the mood of the song",
+   "np.home.spec": [
+    [
+     "23 MB",
+     "to download. Models come when needed"
+    ],
+    [
+     "15",
+     "interface languages"
+    ],
+    [
+     "16",
+     "modules of its own, dependencies checked by CI"
+    ],
+    [
+     "0",
+     "ads, analytics or crash-reporting SDKs"
+    ]
+   ],
+   "np.usb.more": [
+    [
+     "What it takes",
+     "UAC1 and UAC2 with adaptive, synchronous or feedback asynchronous endpoints. Anything it cannot identify falls back to system output."
+    ],
+    [
+     "Rates that do not match",
+     "It tries the formats the DAC supports first, then resamples with a long filter."
+    ],
+    [
+     "No false claims",
+     "The screen only says “bit-perfect” once every condition that can be checked holds."
+    ]
+   ],
+   "np.vocal.more": [
+    [
+     "Nothing is guessed",
+     "The model only computes the vocals. The accompaniment is the song minus them, so the two always add up."
+    ],
+    [
+     "Two tiers",
+     "Standard is 27 MB, Ultra starts at 109 MB, fetched on first use."
+    ],
+    [
+     "Works without an NPU",
+     "It falls back to the CPU: two threads on a Xiaomi 14 Pro still reach 3.1×."
+    ]
+   ],
+   "np.sync.more": [
+    [
+     "Counts stay honest",
+     "Each device keeps its own play counts and they are added when merging, so syncing twice never counts twice."
+    ],
+    [
+     "No overwriting",
+     "Uploads carry a version condition. If another device wrote first, it reads and merges again."
+    ],
+    [
+     "Only the change travels",
+     "The main record is a base plus a patch, and normally only the patch is sent."
+    ]
+   ],
+   "np.mods.more": [
+    [
+     "Plenty to build on",
+     "A new platform, extra pages, a different home screen, sound processing, lyric edits: each has an interface."
+    ],
+    [
+     "Checked every time",
+     "Permissions are never cached. Once the user turns one off, the next request is refused."
+    ],
+    [
+     "Crashes have a name",
+     "If a mod takes the app down, the next start turns off that mod and nothing else."
+    ]
+   ],
+   "np.saf.more": [
+    [
+     "The lock was slow",
+     "Dropping the lock on the whole folder raised new files per second from about 14 to about 48."
+    ],
+    [
+     "Deleting counts too",
+     "Conditional batch deletes took about 3,650 files from 110 to 37 seconds."
+    ],
+    [
+     "Hands off other files",
+     "A rollback only touches files it can prove it wrote."
+    ]
+   ],
+   "p.desktop.points": [
+    [
+     "Exclusive output",
+     "On Windows it can bypass the system mixer and play at the song’s own sample rate, falling back when the device refuses."
+    ],
+    [
+     "Karaoke on the computer",
+     "Vocals and accompaniment split in real time, each with its own volume, using the same C++ as the phone."
+    ],
+    [
+     "Opens with a broken driver",
+     "If the interface cannot start, it retries once with compatible rendering."
+    ],
+    [
+     "Boundaries kept by scripts",
+     "Rust is split into 10 crates. Domain code may not touch Tauri, and a check blocks any that does."
+    ]
+   ],
+   "dkAria": "Two timelines. The interface above breaks off in the tray and returns when reopened; the sound below never breaks",
+   "dkUi": "Interface · web page",
+   "dkCore": "Sound · Rust",
+   "dkOpen": "Window open, song playing",
+   "dkFree": "In the tray, interface unloaded, song still playing",
+   "dkBack": "Reopened at the same screen and position",
+   "dkGone": "Interface unloaded",
+   "homeAlt": "NeriPlayer Desktop home: playlists on the left, private radio, daily mix and suggestions in the middle",
+   "soundAlt": "NeriPlayer Desktop effects settings with eight common presets",
+   "galleryHome": "Home",
+   "galleryPlaying": "Karaoke",
+   "gallerySound": "Effects",
+   "p.vocal.points": [
+    [
+     "Two tiers",
+     "Standard has 6.61 M parameters in 27 MB. Ultra has 105 M, 109 MB for the CPU."
+    ],
+    [
+     "Adds up to the song",
+     "The model only computes the vocals; the accompaniment is the song minus them."
+    ],
+    [
+     "Fast and frugal",
+     "13.4× real time on the OnePlus 15 NPU, 0.21 J per second of audio."
+    ],
+    [
+     "Reproducible",
+     "Data, training and evaluation are in the repository; about 8 hours on an RTX 5070 Ti."
+    ]
+   ],
+   "p.align.points": [
+    [
+     "Small",
+     "Two models of 1.84 M parameters, 2.3 MB each. The second only checks the first."
+    ],
+    [
+     "Fast",
+     "A four-minute song takes 1.3 s on one OnePlus 15 thread, decoding included."
+    ],
+    [
+     "No times needed",
+     "Plain text lyrics are aligned against the whole song."
+    ],
+    [
+     "Quiet when unsure",
+     "Lines the two models disagree on stay line by line."
+    ]
+   ],
+   "p.ono.points": [
+    [
+     "Both directions",
+     "Pushes, requests and responses each have one listening point; features subscribe by command."
+    ],
+    [
+     "Readable without a schema",
+     "Bytes are tried as a nested message, then as text, and kept as hex if neither fits."
+    ],
+    [
+     "Ciphertext inside a field",
+     "Encrypted group text sits in an extension field. Without the key you see an ordinary sentence."
+    ],
+    [
+     "Writes its own packets",
+     "Written as JSON with field numbers as keys, encoded to Protobuf, sent through the client’s own channel."
+    ]
+   ],
+   "p.wekit.points": [
+    [
+     "A feature in 33 lines",
+     "That is the whole file for keeping recalled messages. The framework does the rest."
+    ],
+    [
+     "Only what changed",
+     "Lookup code is hashed at build time, so only the features that changed are searched again."
+    ],
+    [
+     "One fails, one stops",
+     "A feature without its method is skipped; runtime errors are logged under its own name."
+    ],
+    [
+     "Two APIs, one entry",
+     "Old and new Xposed load modules differently. After the entry point the code is the same."
+    ]
+   ],
+   "p.knhv.points": [
+    [
+     "No reboot",
+     "It loads under a running system and restores every core on exit."
+    ],
+    [
+     "Checked before entry",
+     "Entry opens only once every core passes on resources and capabilities."
+    ],
+    [
+     "A VM inside the VM",
+     "A hardware VMCS02 enters the second level; off by default."
+    ],
+    [
+     "Tested in two places",
+     "Control logic runs on an ordinary PC, hardware execution only on an isolated target."
+    ]
+   ],
+   "p.aiguard.points": [
+    [
+     "Two gates",
+     "TUN handles routing and a system firewall sits below it, still blocking if the core dies."
+    ],
+    [
+     "Cut before sleep",
+     "Everything is cut before sleep and checked again at least 8 s after waking."
+    ],
+    [
+     "DNS and IPv6 closed",
+     "DNS is pinned to the tunnel, outbound IPv6 is rejected and probed every 30 s."
+    ],
+    [
+     "Three clients",
+     "macOS 26+ is the main one; Android and Windows are early builds."
+    ]
+   ],
+   "p.kantodo.points": [
+    [
+     "Ten languages",
+     "Time, repeats, length, reminders and tags all fit in one sentence."
+    ],
+    [
+     "Avoids holidays",
+     "Repeating tasks can skip a day off, move back or move forward."
+    ],
+    [
+     "Sleep guard",
+     "Greys the screen and locks it on schedule; it can be forced off two nights in seven."
+    ],
+    [
+     "Root is optional",
+     "KernelSU runs a system daemon; without it an accessibility service does the job."
+    ]
+   ],
+   "p.macsteward.points": [
+    [
+     "Pick by situation",
+     "Five profiles from Library to Max, or let Smart switch by load."
+    ],
+    [
+     "Suppress for 60 s",
+     "When the fans suddenly get loud, drop to the minimum and close what is busy."
+    ],
+    [
+     "Finds forgotten servers",
+     "Lists who holds each port and marks anything running for more than a day."
+    ],
+    [
+     "One writer to hardware",
+     "Only the daemon writes the SMC, and it hands back control on sleep, exit or a missing reading."
+    ]
+   ],
+   "p.micbypass.points": [
+    [
+     "Only the apps you pick",
+     "Cellular calls are never touched and nothing is injected into the target apps."
+    ],
+    [
+     "Separate volume",
+     "Call volume from 10% to 500%, with music and games lowered during a call."
+    ],
+    [
+     "Turns itself off after a crash",
+     "Risky steps leave a marker; if the system dies within 20 s, the feature stays off next time."
+    ],
+    [
+     "No network",
+     "It does not request the internet permission."
+    ]
+   ],
+   "p.chiralgrid.points": [
+    [
+     "Its own .mol parser",
+     "Reads atom positions and the bond table without a chemistry library."
+    ],
+    [
+     "A numbered grid",
+     "Answers are cells such as C3 or D4, checked on the spot."
+    ],
+    [
+     "Adjustable difficulty",
+     "Font size, line width, grid density and resolution can all change."
+    ],
+    [
+     "What it needs",
+     "Python 3.7 or later, Tkinter for the window and Pillow for drawing."
+    ]
+   ],
+   "p.chiralcaptcha.points": [
+    [
+     "Over 10,000 molecules",
+     "The set comes from public PubChem data."
+    ],
+    [
+     "Drawn on the phone",
+     "Bond length and atoms scale to the screen on a Canvas."
+    ],
+    [
+     "The answer is a set",
+     "Too many or too few both fail; the order does not matter."
+    ],
+    [
+     "Open source",
+     "GPL-3.0, an Android demo project."
+    ]
+   ],
+   "cue.scrub": "Move left and right",
+   "cue.word": "Point at a word, click to play on",
+   "cue.fan": "Give it a spin",
+   "np.ios.name": "iPhone app",
+   "np.ios.hard": "Compile the Android code for the iPhone",
+   "np.ios.how": "The interface is new SwiftUI. Sync, mods and Listen Together have one implementation, compiled once for each side. Where the code needs Java classes that Apple does not have, stand-ins with the same names fill the gap.",
+   "np.ios.big": "≈ 800",
+   "np.ios.unit": "Kotlin files shared by both",
+   "np.ios.aria": "The NeriPlayer now-playing screen on a foldable iPhone: cover and buttons when closed, cover beside lyrics when open, lyrics above buttons when half folded on a table",
+   "np.ios.closed": "Closed",
+   "np.ios.open": "Open",
+   "np.ios.half": "On a table",
+   "np.ios.more": [
+    [
+     "Laid out for the fold",
+     "Closed, open and half folded each have their own layout. The song plays on and the page stays put."
+    ],
+    [
+     "Shaders translated",
+     "AGSL shaders in mods are rewritten as Metal on the iPhone."
+    ],
+    [
+     "Still a preview",
+     "Needs iOS 18. Only tried in the simulator so far, not on a real device."
+    ]
+   ],
+   "np.mods.a": "Sky lanterns",
+   "np.mods.b": "Starfield",
+   "np.mods.c": "Aurora",
+   "np.saf.count": "{n} / 1,000 songs",
+   "officialSite": "Website",
+   "np.vocal.sec": "{n} s",
+   "np.mods.check": "Checks permission",
+   "knhvBefore": "Windows runs straight on the processor",
+   "knhvIn": "The hypervisor slides in between, with no restart",
+   "pbS1": "Arrives",
+   "pbS2": "Open",
+   "pbS3": "Edit",
+   "pbS4": "Fix lengths",
+   "pbS5": "Hand over",
+   "pbMsg": "Message",
+   "pbKind": "Type",
+   "pbKindIs": "528 / 138, a recall",
+   "pbBody": "Body",
+   "pbOp": "Action",
+   "pbInfo": "Detail",
+   "pbSeq": "Message no.",
+   "pbLen": "length",
+   "wkRun": "Update the host",
+   "wkItems": [
+    "Settings entry",
+    "Keep recalled",
+    "Send message",
+    "Database",
+    "Send card",
+    "Network"
+   ],
+   "wkJobs": [
+    [
+     "Register",
+     "at build time"
+    ],
+    [
+     "Find",
+     "by trait"
+    ],
+    [
+     "Cache",
+     "per feature"
+    ],
+    [
+     "Switch",
+     "in settings"
+    ],
+    [
+     "Isolate",
+     "per feature"
+    ]
+   ],
+   "wkL1": "Features",
+   "wkL2": "Framework",
+   "wkL3": "Host",
+   "wkSay1": "Annotated features are listed at build time",
+   "wkSay2": "The framework finds methods by their traits",
+   "wkSay3": "Results go into the cache for next time",
+   "wkSay4": "The host updates: new names, stale cache",
+   "wkSay5": "The framework looks again, no feature edited",
+   "wkSay6": "One is missing, so only that one stops"
+  }
+ },
+ "projects": [
+  {
+   "id": "neri",
+   "name": "NeriPlayer",
+   "category": "android",
+   "url": "https://github.com/cwuom/NeriPlayer",
+   "tags": [
+    "Kotlin",
+    "Jetpack Compose",
+    "SwiftUI",
+    "Kotlin Multiplatform",
+    "Media3",
+    "C++ / USB",
+    "AGSL",
+    "ExecuTorch",
+    "WebDAV"
+   ],
+   "branch": "master",
+   "categories": [
+    "android"
+   ],
+   "topics": [
+    "android",
+    "equalizer",
+    "exoplayer",
+    "glsl",
+    "jetpack-compose",
+    "karaoke-lyrics",
+    "listen-together",
+    "media3",
+    "music",
+    "native-apps",
+    "player",
+    "privacy-focused",
+    "self-hosted",
+    "shaders",
+    "usb-exclusive",
+    "webdav",
+    "websocket"
+   ],
+   "sources": [
+    [
+     "Architecture",
+     "https://github.com/cwuom/NeriPlayer/blob/master/docs/architecture/README.md"
+    ],
+    [
+     "Sync design",
+     "https://github.com/cwuom/NeriPlayer/blob/master/docs/research/data-sync.md"
+    ],
+    [
+     "Mod system",
+     "https://github.com/cwuom/NeriPlayer/blob/master/docs/architecture/mod-system.md"
+    ],
+    [
+     "iOS / README",
+     "https://github.com/cwuom/NeriPlayer/blob/master/ios/README.md"
+    ]
+   ],
+   "repo": "NeriPlayer",
+   "run": 500,
+   "tone": "ink",
+   "site": "https://neri.kano.kim"
+  },
+  {
+   "id": "vocal",
+   "name": "neri-vocal-separation",
+   "category": "ml",
+   "url": "https://github.com/cwuom/neri-vocal-separation",
+   "tags": [
+    "PyTorch",
+    "ExecuTorch",
+    "ggml / Hexagon",
+    "C++"
+   ],
+   "branch": "main",
+   "categories": [
+    "ml"
+   ],
+   "topics": [
+    "vocal-separation",
+    "karaoke",
+    "on-device",
+    "roformer",
+    "distillation",
+    "executorch",
+    "npu",
+    "musdb18"
+   ],
+   "sources": [
+    [
+     "Technical report",
+     "https://github.com/cwuom/neri-vocal-separation/blob/main/docs/report.md"
+    ],
+    [
+     "Experiments",
+     "https://github.com/cwuom/neri-vocal-separation/blob/main/docs/experiments.md"
+    ]
+   ],
+   "repo": "neri-vocal-separation",
+   "run": 120,
+   "tone": "mist"
+  },
+  {
+   "id": "align",
+   "name": "neri-lyric-alignment",
+   "category": "ml",
+   "url": "https://github.com/cwuom/neri-lyric-alignment",
+   "tags": [
+    "PyTorch",
+    "ExecuTorch",
+    "C++17",
+    "IPA"
+   ],
+   "branch": "main",
+   "categories": [
+    "ml"
+   ],
+   "topics": [
+    "lyrics-alignment",
+    "forced-alignment",
+    "karaoke",
+    "ipa",
+    "on-device",
+    "ttml",
+    "executorch"
+   ],
+   "sources": [
+    [
+     "Experiments",
+     "https://github.com/cwuom/neri-lyric-alignment/blob/main/docs/experiments.md"
+    ],
+    [
+     "Data",
+     "https://github.com/cwuom/neri-lyric-alignment/blob/main/docs/data.md"
+    ]
+   ],
+   "repo": "neri-lyric-alignment",
+   "run": 130,
+   "tone": "blue"
+  },
+  {
+   "id": "desktop",
+   "name": "NeriPlayer Desktop",
+   "category": "desktop",
+   "url": "https://github.com/cwuom/NeriPlayer-Desktop",
+   "tags": [
+    "Tauri 2",
+    "Vue 3",
+    "Rust",
+    "C++17",
+    "cpal",
+    "Symphonia",
+    "FFmpeg",
+    "ExecuTorch",
+    "Protobuf"
+   ],
+   "branch": "main",
+   "categories": [
+    "desktop"
+   ],
+   "topics": [
+    "Tauri 2",
+    "Vue 3",
+    "Rust",
+    "C++17",
+    "cpal",
+    "Symphonia",
+    "FFmpeg",
+    "ExecuTorch",
+    "Protobuf"
+   ],
+   "sources": [
+    [
+     "Implementation",
+     "https://github.com/cwuom/NeriPlayer-Desktop/blob/main/docs/implementation.md"
+    ],
+    [
+     "Playback crate",
+     "https://github.com/cwuom/NeriPlayer-Desktop/tree/main/src-tauri/crates/neri-playback"
+    ],
+    [
+     "User guide",
+     "https://github.com/cwuom/NeriPlayer-Desktop/blob/main/docs/user-guide.md"
+    ]
+   ],
+   "repo": "NeriPlayer-Desktop",
+   "run": 170,
+   "tone": "light",
+   "site": "https://neri.kano.kim"
+  },
+  {
+   "id": "ono",
+   "name": "ONO",
+   "category": "xposed",
+   "url": "https://github.com/cwuom/ono",
+   "tags": [
+    "Xposed",
+    "NT client",
+    "Protobuf",
+    "DexKit",
+    "Hook runtime",
+    "Java / Kotlin"
+   ],
+   "branch": "main",
+   "categories": [
+    "android",
+    "xposed"
+   ],
+   "topics": [
+    "Xposed",
+    "NT client",
+    "Protobuf",
+    "DexKit",
+    "Hook runtime",
+    "Java / Kotlin"
+   ],
+   "sources": [
+    [
+     "Recall notice / HoldRevokeMsg.kt",
+     "https://github.com/cwuom/ono/blob/main/app/src/main/java/moe/ono/hooks/item/chat/HoldRevokeMsg.kt"
+    ],
+    [
+     "Protobuf / QPacketHelper.kt",
+     "https://github.com/cwuom/ono/blob/main/app/src/main/java/moe/ono/hooks/protocol/QPacketHelper.kt"
+    ],
+    [
+     "Hook runtime",
+     "https://github.com/cwuom/ono/tree/main/app/src/main/java/moe/ono/hooks"
+    ]
+   ],
+   "repo": "ono",
+   "run": 120,
+   "tone": "ink"
+  },
+  {
+   "id": "wekit",
+   "name": "WeKit",
+   "category": "xposed",
+   "url": "https://github.com/cwuom/WeKit",
+   "tags": [
+    "Xposed",
+    "Kotlin",
+    "DexKit",
+    "KSP",
+    "MMKV",
+    "Compose"
+   ],
+   "branch": "master",
+   "categories": [
+    "android",
+    "xposed"
+   ],
+   "topics": [
+    "Xposed",
+    "Kotlin",
+    "DexKit",
+    "KSP",
+    "MMKV",
+    "Compose"
+   ],
+   "sources": [
+    [
+     "Framework / CONTRIBUTING.md",
+     "https://github.com/cwuom/WeKit/blob/master/CONTRIBUTING.md"
+    ],
+    [
+     "One feature / AntiRevokeMsg.kt",
+     "https://github.com/cwuom/WeKit/blob/master/app/src/main/java/moe/ouom/wekit/hooks/item/chat/msg/AntiRevokeMsg.kt"
+    ],
+    [
+     "Cache / DexCacheManager.kt",
+     "https://github.com/cwuom/WeKit/blob/master/app/src/main/java/moe/ouom/wekit/dexkit/cache/DexCacheManager.kt"
+    ]
+   ],
+   "repo": "WeKit",
+   "run": 90,
+   "tone": "mist"
+  },
+  {
+   "id": "knhv",
+   "name": "KNHV",
+   "category": "systems",
+   "url": "https://github.com/cwuom/KNHV",
+   "tags": [
+    "C++17",
+    "MASM",
+    "Intel VT-x",
+    "VMCS",
+    "VM-exit",
+    "EPT models",
+    "Windows x64"
+   ],
+   "branch": "master",
+   "categories": [
+    "systems"
+   ],
+   "topics": [
+    "C++17",
+    "MASM",
+    "Intel VT-x",
+    "VMCS",
+    "VM-exit",
+    "EPT models",
+    "Windows x64"
+   ],
+   "sources": [
+    [
+     "Scope / validation profile",
+     "https://github.com/cwuom/KNHV/blob/master/README.md"
+    ]
+   ],
+   "repo": "KNHV",
+   "run": 95,
+   "tone": "blue"
+  },
+  {
+   "id": "aiguard",
+   "name": "AIGuard",
+   "category": "systems",
+   "categories": [
+    "systems",
+    "desktop",
+    "android"
+   ],
+   "url": "https://github.com/cwuom/AIGuard",
+   "branch": "main",
+   "year": 2026,
+   "tags": [
+    "Go",
+    "SwiftUI",
+    "mihomo",
+    "TUN",
+    "pf / iptables / WFP",
+    "KernelSU"
+   ],
+   "topics": [
+    "egress-routing",
+    "fail-closed",
+    "firewall",
+    "mihomo",
+    "tun",
+    "dns-leak",
+    "ipv6",
+    "macos",
+    "windows",
+    "android",
+    "kernelsu"
+   ],
+   "sources": [
+    [
+     "README",
+     "https://github.com/cwuom/AIGuard/blob/main/README.md"
+    ],
+    [
+     "Sources",
+     "https://github.com/cwuom/AIGuard/tree/main/Sources"
+    ]
+   ],
+   "repo": "AIGuard",
+   "run": 95,
+   "tone": "ink"
+  },
+  {
+   "id": "kantodo",
+   "name": "Kantodo",
+   "category": "android",
+   "url": "https://github.com/cwuom/Kantodo",
+   "tags": [
+    "Kotlin",
+    "Compose",
+    "KernelSU",
+    "Accessibility"
+   ],
+   "branch": "main",
+   "categories": [
+    "android"
+   ],
+   "topics": [
+    "android",
+    "todo",
+    "natural-language",
+    "reminders",
+    "focus",
+    "sleep",
+    "kernelsu"
+   ],
+   "sources": [
+    [
+     "README",
+     "https://github.com/cwuom/Kantodo/blob/main/README.md"
+    ]
+   ],
+   "repo": "Kantodo",
+   "run": 95,
+   "tone": "light"
+  },
+  {
+   "id": "macsteward",
+   "name": "MacSteward",
+   "category": "desktop",
+   "categories": [
+    "desktop",
+    "systems"
+   ],
+   "url": "https://github.com/cwuom/MacSteward",
+   "branch": "main",
+   "year": 2026,
+   "tags": [
+    "Swift",
+    "SwiftUI",
+    "Liquid Glass",
+    "AppleSMC",
+    "Finder Sync",
+    "launchd"
+   ],
+   "topics": [
+    "macos",
+    "fan-control",
+    "smc",
+    "apple-silicon",
+    "swiftui",
+    "liquid-glass",
+    "menu-bar",
+    "finder-extension",
+    "context-menu",
+    "launchd"
+   ],
+   "sources": [
+    [
+     "FanCore",
+     "https://github.com/cwuom/MacSteward/tree/main/Sources/FanCore"
+    ],
+    [
+     "FinderKit",
+     "https://github.com/cwuom/MacSteward/tree/main/Sources/FinderKit"
+    ],
+    [
+     "README",
+     "https://github.com/cwuom/MacSteward/blob/main/README.md"
+    ]
+   ],
+   "repo": "MacSteward",
+   "run": 150,
+   "tone": "mist"
+  },
+  {
+   "id": "micbypass",
+   "name": "MicBypass",
+   "category": "xposed",
+   "categories": [
+    "android",
+    "xposed"
+   ],
+   "url": "https://github.com/cwuom/MicBypass",
+   "branch": "main",
+   "year": 2026,
+   "tags": [
+    "Kotlin",
+    "LSPosed",
+    "system_server",
+    "A2DP / HFP",
+    "Compose",
+    "KernelSU / Magisk"
+   ],
+   "topics": [
+    "a2dp",
+    "android",
+    "bluetooth",
+    "kernelsu",
+    "lsposed",
+    "magisk",
+    "root",
+    "xposed"
+   ],
+   "sources": [
+    [
+     "AudioHooks.kt",
+     "https://github.com/cwuom/MicBypass/blob/main/app/src/main/java/dev/micbypass/hook/AudioHooks.kt"
+    ],
+    [
+     "README",
+     "https://github.com/cwuom/MicBypass/blob/main/README.md"
+    ]
+   ],
+   "repo": "MicBypass",
+   "run": 85,
+   "tone": "ink"
+  },
+  {
+   "id": "chiralgrid",
+   "name": "ChiralGrid",
+   "category": "early",
+   "url": "https://github.com/cwuom/ChiralGrid",
+   "tags": [
+    "Python",
+    "Tkinter",
+    "Pillow"
+   ],
+   "branch": "master",
+   "categories": [
+    "early"
+   ],
+   "topics": [
+    "Python",
+    "Tkinter",
+    "Pillow"
+   ],
+   "repo": "ChiralGrid",
+   "tone": "mist",
+   "run": 85
+  },
+  {
+   "id": "chiralcaptcha",
+   "name": "ChiralCaptcha",
+   "category": "early",
+   "url": "https://github.com/cwuom/ChiralCaptcha",
+   "tags": [
+    "Android",
+    "Molecular graphics"
+   ],
+   "branch": "master",
+   "categories": [
+    "early",
+    "android"
+   ],
+   "topics": [
+    "Android",
+    "Molecular graphics"
+   ],
+   "repo": "ChiralCaptcha",
+   "tone": "light",
+   "run": 85
+  }
+ ],
+ "research": {
+  "tag": "逆向工程",
+  "urls": [
+   "https://blog.kano.kim/posts/%E6%92%95%E5%BC%80-28-%E5%AD%97%E8%8A%82%E5%8A%A8%E6%80%81%E7%9F%AD%E7%AD%BE%E5%90%8D/",
+   "https://blog.kano.kim/posts/nt-%E6%9E%B6%E6%9E%84%E5%85%A8%E5%8A%A8%E6%80%81%E7%99%BB%E5%BD%95%E5%8D%8F%E8%AE%AE%E9%80%86%E5%90%91%E5%AE%9E%E8%B7%B5/"
+  ]
+ },
+ "stacks": [
+  {
+   "id": "android",
+   "title": "Android / Native Audio",
+   "tags": [
+    "Kotlin",
+    "Jetpack Compose",
+    "SwiftUI",
+    "Kotlin Multiplatform",
+    "Coroutines / Flow",
+    "Media3",
+    "Room",
+    "JNI",
+    "USB exclusive",
+    "QuickJS mods",
+    "Download / cache",
+    "ANR diagnostics"
+   ],
+   "featured": true,
+   "sources": [
+    {
+     "label": "NeriPlayer · architecture",
+     "url": "https://github.com/cwuom/NeriPlayer/blob/master/docs/architecture/README.md"
+    },
+    {
+     "label": "Mod system",
+     "url": "https://github.com/cwuom/NeriPlayer/blob/master/docs/architecture/mod-system.md"
+    },
+    {
+     "label": "iOS app",
+     "url": "https://github.com/cwuom/NeriPlayer/blob/master/ios/README.md"
+    }
+   ],
+   "call": "play_next"
+  },
+  {
+   "id": "reverse",
+   "title": "Reverse Engineering / Native",
+   "tags": [
+    "ARM64",
+    "x86-64",
+    "IDA",
+    "Frida",
+    "angr",
+    "KSU · HW breakpoints",
+    "Zydis",
+    "PE",
+    "VEH",
+    "MASM",
+    "SIMD / YMM",
+    "Pointer recovery",
+    "Control-flow analysis",
+    "Python traces"
+   ],
+   "featured": true,
+   "sources": [
+    {
+     "label": "Native · 28-byte trace",
+     "url": "https://blog.kano.kim/posts/%E6%92%95%E5%BC%80-28-%E5%AD%97%E8%8A%82%E5%8A%A8%E6%80%81%E7%9F%AD%E7%AD%BE%E5%90%8D/"
+    },
+    {
+     "label": "x64 · instruction study",
+     "url": "https://github.com/cwuom/OwODeviceIoControl/blob/main/DeviceIoControl/GameLogic.cpp"
+    }
+   ],
+   "call": "trace_back"
+  },
+  {
+   "id": "usb-kernel",
+   "title": "Linux / Android Kernel",
+   "tags": [
+    "Linux Kernel",
+    "Android USB Host",
+    "C++",
+    "JNI",
+    "USBFS",
+    "ioctl",
+    "Isochronous URB",
+    "xHCI",
+    "QMI",
+    "snd_usb_audio_qmi",
+    "Workqueue",
+    "Kernel panic",
+    "Context lifetime"
+   ],
+   "featured": false,
+   "sources": [
+    {
+     "label": "OPlusUsbInterfacePOC",
+     "url": "https://github.com/cwuom/OPlusUsbInterfacePOC"
+    },
+    {
+     "label": "Native USBFS",
+     "url": "https://github.com/cwuom/OPlusUsbInterfacePOC/blob/master/app/src/main/cpp/usb_exclusive_poc.cpp"
+    }
+   ],
+   "call": "submit_urb"
+  },
+  {
+   "id": "virtualization",
+   "title": "Hypervisor / Intel VT-x",
+   "tags": [
+    "C++17",
+    "MASM",
+    "Intel VT-x",
+    "Late launch",
+    "VMXON",
+    "VMCS",
+    "VM-exit",
+    "Nested VMX models",
+    "EPT policy models",
+    "TSC / QPC",
+    "WHP capability probe",
+    "CMake / Ninja"
+   ],
+   "featured": false,
+   "sources": [
+    {
+     "label": "KNHV · scope & validation",
+     "url": "https://github.com/cwuom/KNHV"
+    }
+   ],
+   "call": "handle_vmexit"
+  },
+  {
+   "id": "xposed",
+   "title": "Runtime / Xposed",
+   "tags": [
+    "Kotlin / Java",
+    "Xposed",
+    "LibXposed",
+    "DexKit",
+    "KSP",
+    "JNI",
+    "MMKV",
+    "ClassLoader",
+    "MemoryDexLoader",
+    "HookItem",
+    "Kotlin DSL",
+    "Protobuf",
+    "Version adaptation"
+   ],
+   "featured": false,
+   "sources": [
+    {
+     "label": "ONO · Protobuf",
+     "url": "https://github.com/cwuom/ono/blob/main/app/src/main/java/moe/ono/hooks/protocol/QPacketHelper.kt"
+    },
+    {
+     "label": "WeKit · framework",
+     "url": "https://github.com/cwuom/WeKit/blob/master/CONTRIBUTING.md"
+    }
+   ],
+   "call": "hook_method"
+  },
+  {
+   "id": "kernel",
+   "title": "Windows Kernel / WDM",
+   "tags": [
+    "C",
+    "WDM",
+    "Windows Kernel",
+    "WDK",
+    "NTIFS",
+    "WSK",
+    "IRP",
+    "KEVENT",
+    "Kernel TCP",
+    "PEPROCESS",
+    "PEB / LDR",
+    "MmCopyVirtualMemory",
+    "NonPagedPoolNx",
+    "SEH"
+   ],
+   "featured": false,
+   "sources": [
+    {
+     "label": "MemoryAccessWDM · main.c",
+     "url": "https://github.com/cwuom/MemoryAccessWDM/blob/master/MemoryAccessWDM/main.c"
+    }
+   ],
+   "call": "complete_irp"
+  },
+  {
+   "id": "audio",
+   "title": "Desktop / Rust Audio",
+   "tags": [
+    "Rust",
+    "Tauri 2",
+    "Vue 3",
+    "TypeScript",
+    "IPC",
+    "cpal",
+    "symphonia",
+    "FFmpeg",
+    "Tokio",
+    "reqwest",
+    "lofty",
+    "prost",
+    "souvlaki",
+    "AMLL"
+   ],
+   "featured": false,
+   "sources": [
+    {
+     "label": "NeriPlayer Desktop · Rust",
+     "url": "https://github.com/cwuom/NeriPlayer-Desktop/blob/main/src-tauri/Cargo.toml"
+    }
+   ],
+   "call": "decode"
+  },
+  {
+   "id": "sync",
+   "title": "Sync / Protocols",
+   "tags": [
+    "Protobuf",
+    "ZSTD",
+    "Base + patches",
+    "Merkle tree",
+    "GitHub API",
+    "WebDAV",
+    "ETag",
+    "Tombstones",
+    "Three-way merge",
+    "WebSocket",
+    "Durable Objects",
+    "Clock drift"
+   ],
+   "featured": false,
+   "sources": [
+    {
+     "label": "Sync design",
+     "url": "https://github.com/cwuom/NeriPlayer/blob/master/docs/research/data-sync.md"
+    },
+    {
+     "label": "NeriPlayer Desktop",
+     "url": "https://github.com/cwuom/NeriPlayer-Desktop"
+    }
+   ],
+   "call": "merge"
+  },
+  {
+   "id": "rendering",
+   "title": "Graphics / Visualization",
+   "tags": [
+    "GLSL / AGSL",
+    "RuntimeShader",
+    "WebGL",
+    "Audio-reactive shaders",
+    "Cover colors",
+    "LRC / YRC / TTML",
+    "PhysX",
+    "Triangle mesh cooking",
+    "Pillow",
+    "Canvas",
+    "Unreal Engine 5.8",
+    "C++ gameplay"
+   ],
+   "featured": false,
+   "sources": [
+    {
+     "label": "NeriPlayer · shaders & lyrics",
+     "url": "https://github.com/cwuom/NeriPlayer"
+    },
+    {
+     "label": "ChiralGrid · rendering",
+     "url": "https://github.com/cwuom/ChiralGrid"
+    },
+    {
+     "label": "CampusOps · UE5 / C++",
+     "url": "https://github.com/cwuom/CampusOps"
+    }
+   ],
+   "call": "draw_frame"
+  },
+  {
+   "id": "ml",
+   "title": "On-device ML",
+   "tags": [
+    "PyTorch",
+    "ExecuTorch",
+    "XNNPACK",
+    "ggml / Hexagon",
+    "Mel-Band RoFormer",
+    "Distillation",
+    "CTC alignment",
+    "Pruning",
+    "8-bit weights",
+    "SDR / MUSDB18-HQ"
+   ],
+   "sources": [
+    {
+     "label": "neri-vocal-separation",
+     "url": "https://github.com/cwuom/neri-vocal-separation"
+    },
+    {
+     "label": "neri-lyric-alignment",
+     "url": "https://github.com/cwuom/neri-lyric-alignment"
+    }
+   ],
+   "call": "separate_vocals"
+  },
+  {
+   "id": "engineering",
+   "title": "Engineering",
+   "tags": [
+    "Module boundaries",
+    "Dependency budget",
+    "Maintainability score",
+    "CRAP gate",
+    "Stacked PRs",
+    "GitHub Actions",
+    "Gradle",
+    "CMake",
+    "Python tooling",
+    "Bilingual docs"
+   ],
+   "sources": [
+    {
+     "label": "Maintainability",
+     "url": "https://github.com/cwuom/NeriPlayer/blob/master/docs/architecture/maintainability.md"
+    },
+    {
+     "label": "Module graph",
+     "url": "https://github.com/cwuom/NeriPlayer/blob/master/docs/architecture/module-graph.md"
+    },
+    {
+     "label": "CONTRIBUTING",
+     "url": "https://github.com/cwuom/NeriPlayer/blob/master/CONTRIBUTING.md"
+    }
+   ],
+   "call": "check_budget"
+  }
+ ],
+ "byteQuote": "Freedom is the most powerful weapon in the world.",
+ "live": {
+  "user": "cwuom",
+  "blog": "https://blog.kano.kim/",
+  "feed": "https://blog.kano.kim/feed.xml",
+  "channels": [
+   "ouom_pub",
+   "neriplayer_ci",
+   "wekit_ci",
+   "ono_ci"
+  ],
+  "hide": [
+   "blog",
+   "cwuom",
+   "intention-site",
+   "NeriPlayer-Website",
+   "neriplayer-ltw-new"
+  ],
+  "track": [
+   "NeriPlayer",
+   "NeriPlayer-Desktop",
+   "neri-vocal-separation",
+   "neri-lyric-alignment",
+   "Kantodo",
+   "AIGuard",
+   "MacSteward",
+   "MicBypass",
+   "ono",
+   "WeKit",
+   "KNHV",
+   "ChiralGrid",
+   "ChiralCaptcha"
+  ],
+  "release": {
+   "NeriPlayer": "^NeriPlayer-"
+  }
+ },
+ "postText": {
+  "https://blog.kano.kim/posts/%E5%8E%BB%E6%8E%89%E4%BA%BA%E5%A3%B0%E4%BB%A5%E5%90%8E%E7%9A%84%E4%BC%B4%E5%A5%8F/": {
+   "en": {
+    "title": "Why the accompaniment sounds dull without the vocals",
+    "subtitle": "Retraining a separation model of the same size",
+    "summary": "The ultra tier left pianos and electric guitars dull and shaky. This is the full record of four days of retraining at the same model size: how to measure what is missing, why the score rose while the ear heard nothing, a blind test with 12 songs, and the experiments that failed."
+   }
+  },
+  "https://blog.kano.kim/posts/%E6%89%8B%E6%9C%BA%E4%B8%8A%E7%9A%84%E9%80%90%E5%AD%97%E6%AD%8C%E8%AF%8D%E5%AF%B9%E9%BD%90/": {
+   "en": {
+    "title": "Plain lyrics, timed word by word",
+    "subtitle": "Training a lyric alignment model for phones",
+    "summary": "How two 2.3 MB models listen to the original mix and find when each word is sung: the teacher they learned from, ten training rounds, and why a second model was needed to check the first."
+   }
+  },
+  "https://blog.kano.kim/posts/%E6%89%8B%E6%9C%BA%E4%B8%8A%E7%9A%84%E5%AE%9E%E6%97%B6%E4%BA%BA%E5%A3%B0%E5%88%86%E7%A6%BB/": {
+   "en": {
+    "title": "Removing vocals in real time on a phone",
+    "subtitle": "Training an on-device separation model",
+    "summary": "From a first run that learned nothing to 13.4× real time on a phone NPU, including the runtime tests, the change of direction and what did not work."
+   }
+  },
+  "https://blog.kano.kim/posts/%E4%BB%8E%E5%9B%9B%E5%B1%82%E5%B5%8C%E5%A5%97%E7%A5%A8%E6%8D%AE%E5%88%B0%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F%E7%BA%B3%E7%A7%92%E5%BF%AB%E7%85%A7-%E4%B8%80%E6%AC%A1%E7%A7%BB%E5%8A%A8%E7%AB%AF-native-%E8%AE%BE%E5%A4%87%E6%8C%87%E7%BA%B9-sdk-%E7%9A%84%E8%84%B1%E6%95%8F%E9%80%86%E5%90%91%E4%B8%8E%E8%AF%81%E4%BC%AA%E5%AE%9E%E5%BD%95/": {
+   "en": {
+    "title": "From nested tickets to nanosecond file timestamps",
+    "subtitle": "Taking apart a mobile device-fingerprint SDK",
+    "summary": "A sanitised reverse-engineering record of a native device-fingerprint SDK, with the hypotheses that turned out to be wrong."
+   }
+  },
+  "https://blog.kano.kim/posts/%E5%BD%93-ai-%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%83%8F%E8%AE%B8%E6%84%BF%E6%9C%BA%E5%99%A8/": {
+   "en": {
+    "title": "When AI starts to feel like a wish machine",
+    "subtitle": "Notes on where a developer stands",
+    "summary": "How trust and understanding are coming apart, which walls scaling hits first, and why checking the answer is worth more as AI gets stronger."
+   }
+  },
+  "https://blog.kano.kim/posts/%E4%BF%AE%E5%A4%8D-cod-secure-attestation-%E9%AA%8C%E8%AF%81%E5%A4%B1%E8%B4%A5-intel-ptt-%E8%AF%81%E4%B9%A6%E9%93%BE%E9%94%99%E9%85%8D%E7%9A%84%E6%8E%92%E6%9F%A5%E4%B8%8E%E4%BF%AE%E5%A4%8D/": {
+   "en": {
+    "title": "Fixing COD Secure Attestation failures",
+    "subtitle": "An Intel PTT certificate chain mismatch",
+    "summary": "TPM 2.0 and Secure Boot both pass, yet attestation keeps failing. The trail leads to a mismatched Intel PTT intermediate certificate."
+   }
+  },
+  "https://blog.kano.kim/posts/neriplayer-%E7%9A%84%E5%8E%BB%E4%B8%AD%E5%BF%83%E5%8C%96%E5%90%8C%E6%AD%A5/": {
+   "en": {
+    "title": "Decentralised sync in NeriPlayer",
+    "subtitle": "Merging playlists, deletions and play counts",
+    "summary": "Syncing state through the user’s own GitHub or WebDAV: concurrent writes, deletion tombstones, shard counters, and the limits of the merge rules."
+   }
+  },
+  "https://blog.kano.kim/posts/ai-%E7%AB%9E%E4%BA%89%E9%87%8C%E6%9C%80%E9%9A%BE%E5%A4%8D%E5%88%B6%E7%9A%84%E5%85%B6%E5%AE%9E%E6%98%AF%E9%97%AD%E7%8E%AF/": {
+   "en": {
+    "title": "Stronger models, more users",
+    "subtitle": "The feedback loop behind AI competition",
+    "summary": "How real usage, complex contexts and execution traces form a feedback loop that is harder to replicate than a benchmark."
+   }
+  },
+  "https://blog.kano.kim/posts/%E6%92%95%E5%BC%80-28-%E5%AD%97%E8%8A%82%E5%8A%A8%E6%80%81%E7%9F%AD%E7%AD%BE%E5%90%8D/": {
+   "zh": {
+    "title": "撕开 28 字节动态短签名",
+    "subtitle": "一次 Native 黑盒的脱敏逆向实录"
+   },
+   "en": {
+    "title": "Unpacking a 28-byte dynamic short signature",
+    "subtitle": "A sanitised native black-box write-up",
+    "summary": "Tracing backward from the output through material preparation, state machines and framing layers, with false hotspots and clock hooks along the way."
+   }
+  },
+  "https://blog.kano.kim/posts/nt-%E6%9E%B6%E6%9E%84%E5%85%A8%E5%8A%A8%E6%80%81%E7%99%BB%E5%BD%95%E5%8D%8F%E8%AE%AE%E9%80%86%E5%90%91%E5%AE%9E%E8%B7%B5/": {
+   "zh": {
+    "title": "记一次 NT 架构登录协议的逆向过程",
+    "subtitle": "密钥协商、动态盐值和凭证构造"
+   },
+   "en": {
+    "title": "Reversing an NT-architecture login protocol",
+    "subtitle": "Key negotiation, dynamic salts and credentials",
+    "summary": "Untangling the login flow with static analysis and memory inspection."
+   }
+  }
+ },
+ "scores": [
+  [
+   "",
+   23.09
+  ],
+  [
+   "#810 #811",
+   25.98
+  ],
+  [
+   "#813",
+   27.47
+  ],
+  [
+   "#814",
+   29.29
+  ],
+  [
+   "#816",
+   32.25
+  ],
+  [
+   "#817",
+   38.32
+  ],
+  [
+   "#818",
+   39.44
+  ],
+  [
+   "#819",
+   41.48
+  ],
+  [
+   "#820",
+   43.43
+  ],
+  [
+   "#821",
+   44.91
+  ],
+  [
+   "#822",
+   47.36
+  ],
+  [
+   "#824",
+   54.88
+  ],
+  [
+   "#825",
+   64.4
+  ],
+  [
+   "#826",
+   67.51
+  ],
+  [
+   "#827",
+   71.39
+  ],
+  [
+   "#828",
+   72.44
+  ],
+  [
+   "#829",
+   75.76
+  ],
+  [
+   "#830",
+   78.37
+  ],
+  [
+   "#831",
+   82.25
+  ],
+  [
+   "#832",
+   83.33
+  ],
+  [
+   "#833",
+   87.82
+  ],
+  [
+   "",
+   93.26
+  ]
+ ],
+ "lines": [
+  {
+   "lang": "zh-CN",
+   "text": [
+    [
+     "今",
+     0
+    ],
+    [
+     "晚",
+     0.32
+    ],
+    [
+     "的",
+     0.7
+    ],
+    [
+     "风",
+     0.92
+    ],
+    [
+     "吹",
+     1.6
+    ],
+    [
+     "过",
+     1.95
+    ],
+    [
+     "旧",
+     2.35
+    ],
+    [
+     "窗",
+     2.7
+    ],
+    [
+     "台",
+     3.05
+    ]
+   ],
+   "end": 4.1
+  },
+  {
+   "lang": "en",
+   "text": [
+    [
+     "every ",
+     0
+    ],
+    [
+     "word ",
+     0.62
+    ],
+    [
+     "lands ",
+     1.05
+    ],
+    [
+     "where ",
+     1.7
+    ],
+    [
+     "it ",
+     2.1
+    ],
+    [
+     "is ",
+     2.35
+    ],
+    [
+     "sung",
+     2.75
+    ]
+   ],
+   "end": 4.1
+  },
+  {
+   "lang": "yue",
+   "text": [
+    [
+     "逐",
+     0
+    ],
+    [
+     "个",
+     0.38
+    ],
+    [
+     "字",
+     0.72
+    ],
+    [
+     "跟",
+     1.35
+    ],
+    [
+     "住",
+     1.7
+    ],
+    [
+     "声",
+     2.1
+    ],
+    [
+     "音",
+     2.5
+    ],
+    [
+     "行",
+     3.0
+    ]
+   ],
+   "end": 4.1
+  },
+  {
+   "lang": "ja",
+   "text": [
+    [
+     "ひ",
+     0
+    ],
+    [
+     "と",
+     0.3
+    ],
+    [
+     "つ",
+     0.6
+    ],
+    [
+     "ず",
+     1.0
+    ],
+    [
+     "つ",
+     1.3
+    ],
+    [
+     "灯",
+     1.75
+    ],
+    [
+     "る",
+     2.3
+    ],
+    [
+     "こ",
+     2.8
+    ],
+    [
+     "と",
+     3.1
+    ],
+    [
+     "ば",
+     3.4
+    ]
+   ],
+   "end": 4.2
+  }
+ ],
+ "tasks": [
+  {
+   "zh": [
+    [
+     "每天",
+     "t"
+    ],
+    [
+     "下午五点 30",
+     "t"
+    ],
+    [
+     "叫我"
+    ],
+    [
+     "吃饭",
+     "n"
+    ]
+   ],
+   "zhOut": [
+    "吃饭",
+    "每天 17:30",
+    ""
+   ],
+   "en": [
+    [
+     "remind me to "
+    ],
+    [
+     "call mom",
+     "n"
+    ],
+    [
+     " "
+    ],
+    [
+     "every Friday",
+     "t"
+    ],
+    [
+     " at "
+    ],
+    [
+     "6pm",
+     "t"
+    ]
+   ],
+   "enOut": [
+    "call mom",
+    "Fridays 18:00",
+    ""
+   ]
+  },
+  {
+   "zh": [
+    [
+     "每隔三天",
+     "t"
+    ],
+    [
+     "晚上8点",
+     "t"
+    ],
+    [
+     " "
+    ],
+    [
+     "背单词",
+     "n"
+    ],
+    [
+     " "
+    ],
+    [
+     "30分钟",
+     "m"
+    ],
+    [
+     " "
+    ],
+    [
+     "提前10分钟提醒",
+     "m"
+    ],
+    [
+     " "
+    ],
+    [
+     "#英语",
+     "m"
+    ]
+   ],
+   "zhOut": [
+    "背单词",
+    "每 3 天 20:00",
+    "30 分钟，提前 10 分钟提醒，#英语"
+   ],
+   "en": [
+    [
+     "每隔三天",
+     "t"
+    ],
+    [
+     "晚上8点",
+     "t"
+    ],
+    [
+     " "
+    ],
+    [
+     "背单词",
+     "n"
+    ],
+    [
+     " "
+    ],
+    [
+     "30分钟",
+     "m"
+    ],
+    [
+     " "
+    ],
+    [
+     "提前10分钟提醒",
+     "m"
+    ],
+    [
+     " "
+    ],
+    [
+     "#英语",
+     "m"
+    ]
+   ],
+   "enOut": [
+    "背单词",
+    "every 3 days, 20:00",
+    "30 min, remind 10 min before, #英语"
+   ]
+  },
+  {
+   "zh": [
+    [
+     "早上七点",
+     "t"
+    ],
+    [
+     "和"
+    ],
+    [
+     "晚上七点",
+     "t"
+    ],
+    [
+     "提醒我"
+    ],
+    [
+     "吃药",
+     "n"
+    ]
+   ],
+   "zhOut": [
+    "吃药",
+    "7:00、19:00",
+    "分成两件"
+   ],
+   "en": [
+    [
+     "早上七点",
+     "t"
+    ],
+    [
+     "和"
+    ],
+    [
+     "晚上七点",
+     "t"
+    ],
+    [
+     "提醒我"
+    ],
+    [
+     "吃药",
+     "n"
+    ]
+   ],
+   "enOut": [
+    "吃药",
+    "7:00 and 19:00",
+    "split into two tasks"
+   ]
+  }
+ ],
+ "cases": {
+  "https://blog.kano.kim/posts/%E4%BB%8E%E5%9B%9B%E5%B1%82%E5%B5%8C%E5%A5%97%E7%A5%A8%E6%8D%AE%E5%88%B0%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F%E7%BA%B3%E7%A7%92%E5%BF%AB%E7%85%A7-%E4%B8%80%E6%AC%A1%E7%A7%BB%E5%8A%A8%E7%AB%AF-native-%E8%AE%BE%E5%A4%87%E6%8C%87%E7%BA%B9-sdk-%E7%9A%84%E8%84%B1%E6%95%8F%E9%80%86%E5%90%91%E4%B8%8E%E8%AF%81%E4%BC%AA%E5%AE%9E%E5%BD%95/": {
+   "zh": {
+    "big": "60+",
+    "unit": "轮实验",
+    "hard": "应用卸载重装、手机重启以后，还能认出是同一台手机。模拟器也会骗人：它跳过了初始化，编码表是空的，程序就悄悄换成标准表，算出来的结果看着全对。",
+    "how": "以真机为准，把系统目录的时间戳逐个比到纳秒，找到了它认手机的依据。中间推翻了自己十几条结论。"
+   },
+   "en": {
+    "big": "60+",
+    "unit": "rounds of experiments",
+    "hard": "It still recognised the same phone after a reinstall and a reboot. The emulator lied too: it skipped initialisation, left the encoding table empty, and the code quietly fell back to the standard table, so every result looked right.",
+    "how": "I trusted only the real device, compared directory timestamps down to the nanosecond and found what it keys on, after overturning a dozen conclusions of my own."
+   }
+  },
+  "https://blog.kano.kim/posts/%E6%92%95%E5%BC%80-28-%E5%AD%97%E8%8A%82%E5%8A%A8%E6%80%81%E7%9F%AD%E7%AD%BE%E5%90%8D/": {
+   "zh": {
+    "big": "28",
+    "unit": "字节",
+    "hard": "签名每次都不一样，中间隔着一层虚拟机。最热的函数不是算法，离结果最近的函数也不是。",
+    "how": "从结果写回内存的地方往回追，把 12 + 12 + 4 三段分别算出来，再和真实样本逐字节核对。"
+   },
+   "en": {
+    "big": "28",
+    "unit": "bytes",
+    "hard": "The signature changes on every call and passes through a virtual machine. The hottest function is not the algorithm, and neither is the one closest to the result.",
+    "how": "I worked back from where the result is written to memory, computed the 12 + 12 + 4 byte parts separately and checked them byte by byte against real samples."
+   }
+  },
+  "https://blog.kano.kim/posts/nt-%E6%9E%B6%E6%9E%84%E5%85%A8%E5%8A%A8%E6%80%81%E7%99%BB%E5%BD%95%E5%8D%8F%E8%AE%AE%E9%80%86%E5%90%91%E5%AE%9E%E8%B7%B5/": {
+   "zh": {
+    "big": "2",
+    "unit": "层 AES-GCM",
+    "hard": "服务端返回的数据结构经常变，按结构解析，隔几天就取不到后面要用的盐值。",
+    "how": "不再按结构解析，直接在解密后的字节流里找盐值的特征。结构再变，也不受影响。"
+   },
+   "en": {
+    "big": "2",
+    "unit": "layers of AES-GCM",
+    "hard": "The structure the server returns keeps changing. A normal parser loses the salt within days, and everything after it fails.",
+    "how": "I stopped parsing the structure and looked for the salt’s pattern in the decrypted byte stream, so changes in the format no longer matter."
+   }
+  }
+ }
+}

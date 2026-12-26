@@ -1,0 +1,108 @@
+/* 逆向与安全：首屏的圆圈张开，露出下面的字节，字节再变回标题
+   默认是普通的一段；浏览器支持滚动时间线且允许动效时，才固定在屏幕里演完 */
+.research{position:relative;z-index:1;color:var(--on-block);--accent:#a5a7ff;--fg-2:var(--on-block-2);--line:var(--block-rule)}
+.research :focus-visible{outline-color:var(--accent)}
+.dive{position:relative;background:var(--block);border-radius:var(--r-sheet) var(--r-sheet) 0 0}
+.dive-tone{position:absolute;inset:0;pointer-events:none}
+.dive-disc,.dive-bytes{display:none}
+.dive-copy{padding:clamp(96px,18vh,200px) var(--gutter) clamp(24px,5vh,60px);text-align:center}
+.dive-copy h2{font-size:min(17vw,40vh);line-height:1}
+:lang(en) .dive-copy h2{font-size:min(12.4vw,25vh)}
+.dive-copy p{max-width:36em;margin:clamp(18px,3.4vh,36px) auto 0;font-size:1.12rem;color:var(--on-block-2);text-wrap:balance}
+.dc-line{display:flex;flex-wrap:wrap;justify-content:center;gap:0 .26em}
+.dc-word{display:inline-flex}
+.dc{display:grid;place-items:center}
+.dc>span{grid-area:1/1}
+.dc-hx{display:grid;gap:.18em;font:500 .24em/1 var(--font-mono);color:var(--accent);opacity:0}
+.dc-hx i{font-style:normal}
+.research-body{position:relative;background:var(--block);padding:clamp(20px,4vh,48px) max(var(--gutter),(100% - var(--max)) / 2) calc(clamp(72px,12vh,140px) + var(--r-sheet))}
+
+/* 三次拆解，每次先说难在哪 */
+.case{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.15fr) minmax(0,1.35fr);gap:20px clamp(24px,4vw,72px);align-items:start;padding:clamp(28px,5vh,56px) 0;border-top:1px solid var(--block-rule)}
+.case-figure{display:flex;align-items:baseline;gap:.5em;line-height:1}
+.case-figure strong{font-size:clamp(5rem,11.5vw,12.5rem);line-height:.86;color:var(--accent);font-variant-numeric:tabular-nums;transition:color .3s}
+.case-figure span{font-weight:600;color:var(--on-block-2)}
+.case h3{font-size:clamp(1.7rem,2.6vw,2.8rem);line-height:1.16;margin-top:10px;text-wrap:balance}
+.case h3 a::after{content:"";position:absolute;inset:0}
+.article-date{font-size:.92rem;color:var(--on-block-2)}
+.article{position:relative;padding:clamp(24px,4vh,44px) 0;border-top:1px solid var(--block-rule)}
+.article h3{font-size:clamp(1.5rem,2.2vw,2.3rem);margin:8px 0}
+.article h3 a::after{content:"";position:absolute;inset:0}
+
+/* 字节观察器 */
+.byte-lab{scroll-margin-top:calc(var(--header) + 24px);margin-top:clamp(28px,6vh,72px);padding-top:clamp(28px,6vh,72px);border-top:1px solid var(--block-rule)}
+.byte-grid{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px}
+.byte-grid button{position:relative;aspect-ratio:1;display:grid;place-items:center;overflow:hidden;background:var(--block-2);border-radius:var(--r-s);transition:background-color .25s,color .25s}
+.byte-grid button>span{grid-area:1/1}
+.byte-hx{font:400 clamp(.9rem,2vw,2.1rem)/1 var(--font-mono)}
+.byte-ch{font-size:clamp(1.8rem,4.9vw,5.2rem);line-height:1;opacity:0}
+.byte-grid button[aria-pressed="true"]{background:var(--blue);color:var(--on-blue)}
+.byte-grid button[aria-pressed="true"] .byte-hx{opacity:0}
+.byte-grid button[aria-pressed="true"] .byte-ch{opacity:1!important;animation:none!important}
+.byte-foot{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px clamp(24px,4vw,64px);align-items:center;padding-top:22px}
+.byte-inspector{display:flex;align-items:center;gap:20px;font:400 1rem/1 var(--font-mono);font-variant-numeric:tabular-nums}
+#byte-char{font-size:3rem;min-width:.9em;text-align:center}
+.byte-foot p{max-width:34em;font-size:.98rem;line-height:1.65;color:var(--on-block-2)}
+#byte-scan:disabled{opacity:.6}
+.research-areas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px clamp(24px,2.8vw,48px);margin-top:clamp(56px,9vh,96px)}
+.area h3{font-size:1.5rem;margin-bottom:8px}
+.area p{font-size:.98rem;line-height:1.7;color:var(--on-block-2)}
+@media (hover:hover){.research .button{--fill:var(--on-block)}.research .button:hover:not(:disabled){border-color:var(--on-block);color:var(--block)}}
+@media (max-width:1000px){
+ .case{grid-template-columns:1fr}
+ .research-areas{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px){
+ .byte-grid{grid-template-columns:repeat(7,minmax(0,1fr))}
+ .byte-ch{font-size:9vw}.byte-hx{font-size:4vw}
+ .byte-foot{grid-template-columns:1fr}
+ .byte-foot .button{justify-self:start}
+}
+@media (max-width:560px){.research-areas{grid-template-columns:1fr}}
+
+@supports (animation-timeline:view()){
+ @media (prefers-reduced-motion:no-preference){
+  /* 轨道比屏幕多出 190vh，往上提一屏盖在首屏上；锚点落在标题已经出现的位置 */
+  html:not(.paused) .research{scroll-margin-top:-172vh;pointer-events:none}
+  html:not(.paused) .research-body{pointer-events:auto}
+  html:not(.paused) .dive{height:290vh;margin-top:-100vh;background:none;border-radius:0;view-timeline:--dive block}
+  html:not(.paused) .dive-tone{inset:66vh 0 0}
+  html:not(.paused) .dive-stage{position:sticky;top:0;height:100vh;overflow:hidden;overflow:clip;display:grid;place-items:center}
+  html:not(.paused) .dive-stage>*{grid-area:1/1}
+  html:not(.paused) .dive-copy{position:relative;padding:var(--header) var(--gutter) 0;width:100%}
+  html:not(.paused) .dive-disc{display:block;position:absolute;left:calc(var(--ox,70vw) - 20vmax);top:calc(var(--oy,60vh) - 20vmax);width:40vmax;height:40vmax;border-radius:50%;background:var(--block);animation:dive-open linear both;animation-timeline:--dive;animation-range:contain 0% contain 46%;will-change:transform}
+  html:not(.paused) .dive-bytes{position:absolute;inset:0;display:grid;align-content:space-evenly;font:500 clamp(3.4rem,9.6vw,10rem)/1 var(--font-mono);white-space:nowrap;color:#20242f;animation:dive-show linear both;animation-timeline:--dive;animation-range:contain 38% contain 52%}
+  html:not(.paused) .dive-bytes p{width:max-content;animation:dive-left linear both;animation-timeline:--dive;animation-range:contain 30% exit 100%;will-change:transform}
+  html:not(.paused) .dive-bytes p:nth-child(even){animation-name:dive-right}
+  html:not(.paused) .dc{animation:dive-near linear both;animation-timeline:--dive;animation-range:contain calc(36% + var(--i) * .5%) contain calc(50% + var(--i) * .5%)}
+  html:not(.paused) .dc-hx{animation:dive-byte linear both;animation-timeline:--dive;animation-range:contain calc(40% + var(--i) * .6%) contain calc(66% + var(--i) * 1.1%)}
+  html:not(.paused) .dc-ch{animation:dive-char linear both;animation-timeline:--dive;animation-range:contain calc(57% + var(--i) * 1.1%) contain calc(67% + var(--i) * 1.1%)}
+  html:not(.paused) .dive-copy>p{animation:rise linear both;animation-timeline:--dive;animation-range:contain 74% contain 86%}
+  /* 首屏的字朝圆圈里推进去 */
+  html:not(.paused) .hero-body{animation:hero-leave linear both;animation-timeline:scroll(root);animation-range:calc(0px - var(--pin,0px)) calc(36vh - var(--pin,0px))}
+  html:not(.paused) .hero>.hero-art{transform-origin:var(--ax,70%) var(--ay,50%);animation:hero-near linear both;animation-timeline:scroll(root);animation-range:calc(0px - var(--pin,0px)) calc(88vh - var(--pin,0px))}
+  html:not(.paused) .lens-view{animation:hero-near linear both;animation-timeline:scroll(root);animation-range:calc(0px - var(--pin,0px)) calc(88vh - var(--pin,0px))}
+  html:not(.paused) .case{view-timeline:--case block}
+  html:not(.paused) .case-figure strong{display:inline-block;transform-origin:0 100%;animation:case-in linear both;animation-timeline:--case;animation-range:entry 0% cover 34%}
+  html:not(.paused) .case :is(.case-copy,.hard){animation:rise linear both;animation-timeline:--case;animation-range:entry 4% cover 30%}
+  html:not(.paused) .byte-grid{view-timeline:--bytes block}
+  html:not(.paused) .byte-hx{animation:byte-out linear both;animation-timeline:--bytes;animation-range:cover calc(26% + var(--i,0) * 1%) cover calc(31% + var(--i,0) * 1%)}
+  html:not(.paused) .byte-ch{animation:byte-in linear both;animation-timeline:--bytes;animation-range:cover calc(27% + var(--i,0) * 1%) cover calc(33% + var(--i,0) * 1%)}
+ }
+ @media (prefers-reduced-motion:no-preference) and (min-width:901px){
+  /* 圆圈张开时顶栏保持透明，不把它切掉一块 */
+  html:not(.paused) .site-header:is([data-tone="over"],[data-tone="deep"]){background:transparent}
+ }
+}
+@keyframes dive-open{from{transform:scale(0);animation-timing-function:cubic-bezier(.62,.02,.86,.62)}to{transform:scale(7.3)}}
+@keyframes dive-show{from{opacity:0}}
+@keyframes dive-left{to{transform:translateX(-48%)}}
+@keyframes dive-right{from{transform:translateX(-48%)}}
+@keyframes dive-near{from{transform:scale(1.5)}}
+@keyframes dive-byte{0%{opacity:0}30%{opacity:1;transform:none}72%{opacity:1;transform:none}to{opacity:0;transform:translateY(-55%)}}
+@keyframes dive-char{from{opacity:0;transform:translateY(45%)}to{opacity:1}}
+@keyframes hero-leave{to{opacity:0;transform:translateY(-2vh)}}
+@keyframes hero-near{to{transform:scale(1.5)}}
+@keyframes case-in{from{opacity:0;transform:translateX(-.35em) scale(.6)}}
+@keyframes byte-out{to{opacity:0;transform:translateY(-60%)}}
+@keyframes byte-in{from{opacity:0;transform:translateY(60%)}to{opacity:1}}

@@ -1,0 +1,215 @@
+/* 作品：每个占满一整屏。.plate 是滚动的轨道，.plate-card 是看得见的那一屏：
+   左边文字，右边演示，底下一排细节。颜色由 data-tone 决定，顶栏也跟着换成同一个颜色 */
+.plates{--side:max(var(--gutter),(100% - 1760px) / 2);padding-top:var(--r-sheet)}
+/* 每一屏底下多留一条同色的边，给下一屏的圆角垫底，不会盖住文字 */
+.plate{position:relative;min-width:0;margin-top:calc(-1 * var(--r-sheet));padding-bottom:var(--r-sheet);background:linear-gradient(to top,var(--bg) calc(var(--r-sheet) + 1px),transparent 0);--bg:var(--paper-2);--fg:var(--ink);--fg-2:var(--ink-2);--line:var(--rule-strong);--accent:var(--blue-text)}
+.plate[hidden]{display:none!important}
+.plate[data-tone="ink"]{--bg:var(--block);--fg:var(--on-block);--fg-2:var(--on-block-2);--line:var(--block-rule);--accent:#a5a7ff}
+.plate[data-tone="blue"]{--bg:var(--blue);--fg:var(--on-blue);--fg-2:var(--on-blue-2);--line:var(--blue-rule);--accent:var(--on-blue)}
+.plate[data-tone="light"]{--bg:var(--paper-3)}
+.plate-card{position:relative;min-height:100vh;min-height:100svh;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:minmax(0,1fr) auto;gap:clamp(20px,3.2vh,40px) clamp(32px,4.4vw,84px);align-items:center;padding:calc(var(--header) + clamp(16px,3vh,40px)) var(--side) clamp(20px,3.6vh,44px);border-radius:var(--r-sheet) var(--r-sheet) 0 0;background:var(--bg);color:var(--fg);overflow:hidden;overflow:clip}
+.plate-copy{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.plate-visual{min-width:0;display:flex}
+/* 底下的细节：四条，平分整个屏宽 */
+.plate-points{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px clamp(20px,2.4vw,44px)}
+.plate-points div{padding-top:12px;border-top:1px solid var(--line)}
+.plate-points dt{font-weight:600;line-height:1.5}
+.plate-points dd{margin-top:2px;font-size:.94rem;line-height:1.6;color:var(--fg-2);text-wrap:pretty}
+.plate-visual>*{flex:1;min-width:0}
+.plate-facts{display:flex;flex-wrap:wrap;gap:2px 18px;font-size:.92rem;color:var(--fg-2);font-variant-numeric:tabular-nums}
+.plate-status{color:var(--accent);font-weight:600}
+.plate h3{font-size:clamp(2.6rem,5.3vw,6rem);line-height:1;margin:12px 0 14px -.02em;overflow-wrap:anywhere}
+.plate:is([data-project="vocal"],[data-project="align"]) h3{font-size:clamp(2.3rem,4.1vw,4.7rem)}
+.plate[data-project="neri"] h3{font-size:clamp(3.4rem,7.4vw,8.2rem)}
+.plate-tagline{font-size:clamp(1.1rem,1.5vw,1.35rem);font-weight:600;line-height:1.45}
+.plate-summary{max-width:34em;margin-top:8px;color:var(--fg-2)}
+.plate-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:22px}
+.plate-icon{width:60px;height:60px;border-radius:14px;margin-bottom:18px}
+.plate :focus-visible{outline-color:var(--accent)}
+.np-rail{display:none}
+@media (hover:hover){
+ .plate :is(.button,.ag-trip,.pb-run,.wk-run,.kn-run,.cc-verify,.fc-clean-run){--fill:var(--fg)}
+ .plate .button:hover{border-color:var(--fg);color:var(--bg)}
+ .plate-facts a:hover{text-decoration:underline;text-underline-offset:4px}
+}
+@media (max-width:1000px){
+ .plate-card{display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:34px;padding-bottom:36px}
+ .plate-points{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+/* 不停屏时 NeriPlayer 的七张卡片排得很长，左边的介绍跟着走 */
+@media (min-width:1001px){
+ .plate[data-project="neri"] .plate-copy{align-self:start;position:sticky;top:calc(var(--header) + 40px)}
+}
+/* 停屏：轨道比卡片长出来的部分就是演示走的路程。屏幕太矮放不下整张卡片时不停 */
+@media (min-width:1001px) and (min-height:700px) and (prefers-reduced-motion:no-preference){
+ .js:not(.paused) .plate[data-run]{height:calc(100vh + (var(--run) + var(--lead,0)) * 1vh + var(--r-sheet))}
+ .js:not(.paused) .plate[data-run] .plate-card{position:sticky;top:0;height:100vh}
+ /* NeriPlayer 的七张卡片叠在同一个位置，由脚本推动；右边和底边贴着屏幕，只留一条缝 */
+ .js:not(.paused) .plate[data-project="neri"] .plate-card{grid-template-columns:minmax(0,4.3fr) minmax(0,7.7fr);grid-template-rows:minmax(0,1fr);gap:clamp(28px,3.4vw,64px);padding:var(--header) var(--gap) var(--gap) var(--side)}
+ .js:not(.paused) .plate[data-project="neri"] .plate-copy{align-self:center;position:static}
+ .js:not(.paused) .plate[data-project="neri"] .plate-visual{display:block;align-self:stretch}
+ .js:not(.paused) .np{position:relative;display:block;height:100%}
+ .js:not(.paused) .np-rest{display:contents}
+ .js:not(.paused) :is(.np-home,.np-usb,.np-card){position:absolute;inset:0;border-radius:var(--r-l);padding:clamp(24px,2.8vw,52px);will-change:transform}
+ .js:not(.paused) .np-card{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:minmax(0,1fr) auto auto auto auto;gap:0 32px;border:0;background:var(--bg);color:var(--fg)}
+ .js:not(.paused) .np-card>:is(.np-art,.np-name,h4,.np-more){grid-column:1/-1}
+ .js:not(.paused) :is(.np-home,.np-usb,.np-card) h4{font-size:clamp(2rem,3.4vw,4rem);line-height:1.08;margin:6px 0 14px -.02em}
+ .js:not(.paused) .np-card .np-how{font-size:1rem;max-width:34em;align-self:end}
+ .js:not(.paused) .np-num{flex-direction:column;align-items:flex-end;gap:4px;margin:0;padding:0;text-align:right;align-self:end}
+ .js:not(.paused) .np-num strong{font-size:clamp(2.6rem,4.2vw,4.8rem);line-height:1}
+ .js:not(.paused) .np-num span{max-width:18em}
+ .js:not(.paused) .np-more{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(16px,2.6vh,30px)}
+ .js:not(.paused) .np-phones{flex:1;height:auto;min-height:0}
+ .js:not(.paused) .np-phone{width:min(32%,46vh);margin-left:calc(min(32%,46vh) / -2)}
+ .js:not(.paused) .np-spec{margin-top:clamp(8px,1.6vh,20px)}
+ .js:not(.paused) .np-clock{flex:1;display:flex;flex-direction:column;justify-content:center;margin-bottom:10px}
+ .js:not(.paused) .np-art{height:auto;margin:0;font-size:1.05rem}
+ .js:not(.paused) .np-race{align-content:stretch;grid-template-rows:repeat(3,minmax(0,1fr));gap:clamp(6px,1.6vh,18px);padding-bottom:clamp(14px,3vh,34px)}
+ .js:not(.paused) .np-race p{grid-template-columns:4.4rem minmax(0,1fr) 5.4rem;gap:14px}
+ .js:not(.paused) .np-race p>:is(span,b:not(.dk-fill)){font-size:1.12rem}
+ .js:not(.paused) .np-race i,.js:not(.paused) .np-race i svg{height:100%}
+ .js:not(.paused) .np-merge{gap:14px}
+ .js:not(.paused) .np-merge p{grid-template-columns:2em repeat(3,minmax(0,1fr));gap:12px}
+ .js:not(.paused) .np-merge i{padding:clamp(12px,2.1vh,22px) 0;border-radius:var(--r-m)}
+ .js:not(.paused) .np-box{align-content:stretch;align-items:stretch;min-height:0;font-size:1.2rem;grid-template-rows:minmax(0,1fr);grid-template-columns:auto minmax(14px,1fr) auto minmax(14px,1fr) clamp(140px,17vw,290px)}
+ .js:not(.paused) .np-box>:not(.np-screen){align-self:center}
+ .js:not(.paused) .np-cell{gap:12px;padding:28px 30px}
+ .js:not(.paused) .np-host{padding:40px 28px}
+ .js:not(.paused) .np-screen{width:auto;height:auto;margin:calc(-1 * clamp(24px,2.8vw,52px) + 14px) 0 clamp(10px,2vh,24px);border-radius:22px 22px 0 0;-webkit-mask-image:linear-gradient(to top,transparent 2px,#000 30%);mask-image:linear-gradient(to top,transparent 2px,#000 30%)}
+ .js:not(.paused) .np-pipe i{top:-7px;height:15px}
+ .js:not(.paused) .np-pipe i::before{width:15px;height:15px;border-radius:4px}
+ .js:not(.paused) .np-move{grid-template-rows:minmax(0,1fr) auto;align-content:stretch;padding-bottom:clamp(12px,2.6vh,30px)}
+ .js:not(.paused) .np-track svg{height:100%}
+ .js:not(.paused) .np-track em{padding:10px 22px;font-size:clamp(1.3rem,2vw,2.1rem)}
+ .js:not(.paused) .np-count{font-size:1.12rem}
+ .js:not(.paused) .np-ios{--bg:#171a63;--fg:#f1f2f8;--fg-2:#c3c6ee;--line:#41459c;--accent:#c3c6ee}
+ .js:not(.paused) .np-ios .np-art{grid-template:minmax(0,1fr)/auto minmax(0,1fr);align-content:stretch;align-items:center;gap:0;height:auto;min-height:0;padding-bottom:clamp(8px,1.8vh,22px)}
+ .js:not(.paused) .duo{height:min(100%,34vw);min-height:0}
+ .js:not(.paused) .duo-says{flex-direction:column;gap:.24em;font-size:clamp(1.5rem,2.3vw,2.7rem)}
+ .js:not(.paused) .np-rest .np-card:nth-child(1){--bg:#a5a7ff;--fg:#151821;--fg-2:#2b2f52;--accent:#2a2ef0;--line:#7d80e6}
+ .js:not(.paused) .np-rest .np-card:nth-child(1) .np-name{color:var(--fg)}
+ .js:not(.paused) .np-rest .np-card:nth-child(2){--bg:var(--paper-3);--fg:var(--ink);--fg-2:var(--ink-2);--accent:var(--blue-text);--line:var(--rule-strong);--chip:var(--paper);--chip-new:var(--blue-soft);--chip-on:var(--on-blue)}
+ .js:not(.paused) .np-rest .np-card:nth-child(3){--bg:var(--block-2)}
+ .js:not(.paused) .np-rest .np-card:nth-child(4){--bg:var(--blue);--fg:var(--on-blue);--fg-2:var(--on-blue-2);--accent:var(--on-blue);--line:var(--blue-rule)}
+ .js:not(.paused) .np-rest .np-card:nth-child(4) .np-track svg{fill:var(--blue-rule)}
+ .js:not(.paused) .np-rest .np-card:nth-child(4) .np-fill svg{fill:var(--on-blue)}
+ .js:not(.paused) .np-rest .np-card:nth-child(4) .np-track em{background:var(--on-blue);color:var(--blue)}
+ .js:not(.paused) .np-rail{display:grid;width:100%;max-width:22rem;margin-top:clamp(20px,3.6vh,40px)}
+ /* 演示占满卡片的高度，尺寸同时受宽和高限制 */
+ .js:not(.paused) .vs-lane{height:clamp(96px,18.6vh,230px)}
+ .js:not(.paused) .dk-stage{width:min(100%,calc((100vh - 390px) * 1.55))}
+ .js:not(.paused) .mb-map{max-height:calc(100vh - 470px)}
+ .js:not(.paused) .ag-map{max-height:calc(100vh - 330px)}
+ .js:not(.paused) .vs{gap:clamp(16px,2.6vh,28px)}
+ .js:not(.paused) .la-line{font-size:min(4.1vw,9vh,4.4rem)}
+ .js:not(.paused) .la-line:is(:lang(ja),:lang(yue)){font-size:min(3.8vw,8vh,4rem)}
+ .js:not(.paused) .la{gap:clamp(18px,3.4vh,38px)}
+ .js:not(.paused) .la-row :is(i,b){height:22px}
+ .js:not(.paused) .pb-bytes span{padding:.56em 0;font-size:min(2.1vw,3.7vh)}
+ .js:not(.paused) .pb-seq{min-height:min(14vh,150px,8vw)}
+ .js:not(.paused) .pb-value{font-size:min(3.1vw,6vh)}
+ .js:not(.paused) .wk-map{height:min(100vh - 350px,43vw,620px);grid-template-rows:minmax(max-content,.86fr) minmax(max-content,1fr) minmax(0,2.2fr)}
+ .js:not(.paused) .wk-items li{min-height:0;gap:8px;font-size:clamp(.95rem,1.15vw,1.25rem)}
+ .js:not(.paused) .wk-host{grid-template-rows:repeat(4,minmax(0,1fr))}
+ .js:not(.paused) .kn-art{width:min(62%,(100vh - 350px) * .75)}
+ .js:not(.paused) .kn-layer{left:calc(min(62%,(100vh - 350px) * .75) + 14px);padding-left:20px}
+ .js:not(.paused) .kn-layer::before{left:0}
+ .js:not(.paused) .kn-layer span{font-size:clamp(1.15rem,1.5vw,1.6rem)}
+ .js:not(.paused) .kn-layer code{font-size:1.02rem}
+ .js:not(.paused) .kt-input{font-size:min(4.4vw,8vh)}
+ .js:not(.paused) .kt-task dl div{padding:14px 0;font-size:1.08rem}
+ .js:not(.paused) .cg{grid-template-columns:minmax(0,1fr) auto}
+ .js:not(.paused) .cg-svg{width:min(100%,(100vh - 350px) * 1.2)}
+ .js:not(.paused) :is(.cc-stage,.cc-foot){max-width:min(100%,(100vh - 425px) * 1.3)}
+ .js:not(.paused) .cc-atom::after{width:30px;height:30px;border-width:5px}
+ .js:not(.paused) .cc-prompt{font-size:clamp(2rem,3.4vw,3.6rem)}
+ .np-rail button{position:relative;width:100%;padding:9px 0;text-align:left;font-size:.98rem;line-height:1.3;color:var(--fg-2);border-top:1px solid var(--line);transition:color .3s}
+ .np-rail button::before{content:"";position:absolute;left:0;top:-1px;width:100%;height:2px;background:var(--accent);transform:scaleX(var(--q,0));transform-origin:0 50%}
+ .np-rail button[aria-current="true"]{color:var(--fg);font-weight:600}
+}
+/* 竖着的平板：手机不用裁掉，整台放在中间 */
+@media (min-width:1001px) and (max-width:1240px) and (max-height:840px){
+ .js:not(.paused) .pb-bytes span{padding:.42em 0}
+ .js:not(.paused) .pb-seq{min-height:0;padding-block:7px}
+ .pb-box:not(.pb-seq){gap:5px;padding-block:6px}
+ .plate .pb{gap:12px}
+}
+@media (min-width:1001px) and (max-aspect-ratio:1/1){
+ .js:not(.paused) .duo{height:min(100%,29vw)}
+ .js:not(.paused) .np-screen{align-self:center;aspect-ratio:560/1247;margin:0;border-radius:22px;-webkit-mask-image:none;mask-image:none}
+}
+@media (min-width:1001px) and (min-height:700px) and (max-height:840px){
+ .plate .plate-icon{display:none}
+ .plate-card{padding-top:calc(var(--header) + 12px);padding-bottom:18px;row-gap:16px}
+ .plate-points dt{font-size:.98rem}
+ .plate-points dd{font-size:.88rem;line-height:1.5}
+ .plate .hard{margin-top:14px}
+ .plate .hard div{padding:9px 0}
+ .plate-actions{margin-top:14px}
+ .plate :is(.ag,.fc,.mb,.kn,.dk,.pb,.wk,.cc,.vs,.la,.kt){gap:14px}
+ .plate h3{font-size:clamp(2.6rem,4.6vw,5rem)}
+ .plate[data-project="neri"] h3{font-size:clamp(3.2rem,6vw,6.4rem)}
+ .np-rail button{padding:7px 0}
+}
+@media (min-width:1001px) and (min-height:700px) and (max-height:770px){
+ .plate :is(.plate-summary,.hard dd,.np-two,.np-how){font-size:.96rem;line-height:1.5}
+ .plate .hard dt{line-height:1.6}
+ .plate-tagline{font-size:1.08rem}
+ .plate-summary{margin-top:4px}
+ .js:not(.paused) :is(.np-home,.np-usb,.np-card){padding:22px 26px}
+ .js:not(.paused) :is(.np-home,.np-usb,.np-card) h4{font-size:clamp(1.8rem,2.9vw,2.6rem);margin-bottom:8px}
+ .np-more dd{font-size:.88rem;line-height:1.45}
+ .plate .plate-visual :is([class$="-caption"],[class$="-foot"] p,.demo-note){font-size:.86rem;line-height:1.45}
+ .plate :is(.vs,.fc){gap:9px}
+ .js:not(.paused) .vs-lane{height:clamp(92px,17.6vh,130px)}
+ .plate .fc-pane{gap:12px}
+ .plate .fc-fw{height:176px}
+ .plate-card{padding-bottom:12px;row-gap:12px}
+}
+/* 又窄又矮的屏幕上，英文正文收小一档才放得下 */
+@media (min-width:1001px) and (max-width:1180px) and (min-height:700px) and (max-height:840px){
+ :lang(en) .plate :is(.plate-summary,.hard dd){font-size:.9rem;line-height:1.42}
+ :lang(en) .plate .hard dt{line-height:1.5}
+ :lang(en) .plate .hard div{padding:7px 0}
+ :lang(en) .plate-tagline{font-size:1.02rem}
+ :lang(en) .plate :is(.hard,.plate-actions){margin-top:10px}
+}
+@media (min-width:1001px) and (max-width:1180px) and (min-height:700px) and (max-height:750px){
+ :lang(en) .plate :is(.plate-summary,.hard dd){font-size:.86rem;line-height:1.36}
+ :lang(en) .plate .hard div{padding:5px 0}
+ :lang(en) .plate h3{font-size:2.3rem}
+ .js:not(.paused) .pb-bytes span{padding:.28em 0}
+ .pb-box:not(.pb-seq){gap:4px;padding-block:4px}
+ :lang(en) .plate :is(.hard,.plate-actions){margin-top:8px}
+}
+@supports (animation-timeline:view()){
+ @media (prefers-reduced-motion:no-preference){
+  html:not(.paused) .plate{view-timeline:--plate block}
+  html:not(.paused) .plate-card{transform-origin:50% 0;animation:plate-in linear both;animation-timeline:--plate;animation-range:entry 0% entry 92%}
+ }
+}
+/* 开场：名字先占满整屏，滚过 --lead 这一段缩回标题的位置，正文和演示跟着亮出来，之后停稳给人读。
+   键盘走到里面的按钮时直接显示正文 */
+.plate-big{display:none}
+.pb-line{display:block}
+.pb-line i{display:inline-block;font-style:normal;transform-origin:50% 92%}
+@supports (animation-timeline:view()){
+ @media (min-width:1001px) and (min-height:700px) and (prefers-reduced-motion:no-preference){
+  html.js:not(.paused) .plate.titled{--lead:52}
+  html:not(.paused) .titled .plate-big{display:block;position:absolute;z-index:3;left:0;top:0;margin:0;font-family:var(--font-head);font-weight:400;line-height:1;white-space:nowrap;cursor:default;transform-origin:0 0;will-change:transform;animation:big-land linear both;animation-timeline:--plate;animation-range:contain 0% contain 40vh}
+  html:not(.paused) .titled h3{animation:title-land linear both;animation-timeline:--plate;animation-range:contain 0% contain 40vh}
+  html:not(.paused) .titled .plate-copy>:not(h3){animation:copy-in linear both;animation-timeline:--plate;animation-range:contain 24vh contain 42vh}
+  html:not(.paused) .titled .plate-visual{animation:visual-in linear both;animation-timeline:--plate;animation-range:contain 16vh contain 46vh}
+  html:not(.paused) .titled .plate-points{animation:copy-in linear both;animation-timeline:--plate;animation-range:contain 30vh contain 48vh}
+  html:not(.paused) .titled:has(.plate-card :focus-visible) :is(h3,.plate-copy>*,.plate-visual,.plate-points){animation:none}
+  html:not(.paused) .titled:has(.plate-card :focus-visible) .plate-big{display:none}
+ }
+}
+@keyframes big-land{0%{transform:translate(var(--x0),var(--y0));animation-timing-function:cubic-bezier(.5,0,.16,1)}99.9%{visibility:visible}100%{transform:translate(var(--x1),var(--y1)) scale(var(--k));visibility:hidden}}
+@keyframes title-land{0%,99.8%{opacity:0}100%{opacity:1}}
+@keyframes copy-in{from{opacity:0}}
+@keyframes visual-in{from{opacity:0;transform:translateY(16vh)}60%{opacity:1}}
+/* 从下面升上来时小一圈，到位正好铺满整屏 */
+@keyframes plate-in{from{transform:scale(.9)}}
+@media (max-width:560px){.plate-points{gap:16px 18px}.plate-points dd{font-size:.88rem;line-height:1.55}}

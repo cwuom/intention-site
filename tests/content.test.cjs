@@ -145,7 +145,9 @@ test('all pages are free of floating notifications, obsolete links and private d
   for (const name of ['index.html', 'en.html']) {
     const page = fs.readFileSync(path.join(root, name), 'utf8');
     assert.doesNotMatch(page, /toast\s*\(|id=["']toast|class=["']toast|drag-label|ono-toggle/i);
-    assert.doesNotMatch(page, /(?<!blog\.|neri\.)kano\.kim|学校|学院|selfUid|groupCard|"uin"|"nickname"/);
+    // 绑定域名以后，网址只该出现在 canonical、hreflang 和 og 标签里
+    const body = page.replace(/<link rel="(?:canonical|alternate)"[^>]*>|<meta property="og:(?:url|image)"[^>]*>/g, '');
+    assert.doesNotMatch(body, /(?<!blog\.|neri\.)kano\.kim|学校|学院|selfUid|groupCard|"uin"|"nickname"/);
   }
 });
 test('filters stay bounded and the rendered counts match the data', () => {
